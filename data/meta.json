@@ -1,1 +1,443 @@
-{"_note":"Populated by the first engine run. Frontend must show 'engine has not run yet' while last_run_at is null — never substitute demo data. See FRONTEND-CONTRACT.md.","alerts":[],"companies":{},"last_run_at":null,"last_run_ist":null,"new_changes_this_run":0,"rotation_day":null,"schema_version":1,"total_changes_in_history":0}
+{
+ "schema_version": 1,
+ "last_run_at": "2026-12-17T03:22:38.284562Z",
+ "last_run_ist": "2026-12-17 08:52 IST",
+ "rotation_day": 3,
+ "new_changes_this_run": 0,
+ "total_changes_in_history": 0,
+ "companies": {
+  "idfc-first": {
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "sitemap_urls": [
+    "https://www.idfcfirst.bank.in/sitemap-index.xml",
+    "https://www.idfcfirst.bank.in/sitemap.xml",
+    "https://www.idfcfirst.bank.in/blog-sitemap.xml",
+    "https://www.idfcfirst.bank.in/webstories-sitemap.xml"
+   ],
+   "sitemap_entry_count": 3952,
+   "priority_pages_configured": 3,
+   "priority_pages_checked": 3,
+   "priority_pages_failed": 0,
+   "rotation_pages_checked": 77,
+   "changes_found": 0,
+   "baseline_run": true,
+   "missing_slots": [
+    "Savings Account (main landing)",
+    "FD Rates (HTML page)",
+    "Offers (no stable hub)"
+   ]
+  },
+  "hdfc": {
+   "company": "HDFC Bank",
+   "is_my_company": false,
+   "sitemap_urls": [
+    "http://hdfc.bank.in/sitemap.xml"
+   ],
+   "sitemap_entry_count": 3997,
+   "priority_pages_configured": 2,
+   "priority_pages_checked": 2,
+   "priority_pages_failed": 0,
+   "rotation_pages_checked": 80,
+   "changes_found": 0,
+   "baseline_run": true,
+   "missing_slots": [
+    "Savings Account (.bank.in)",
+    "Credit Cards (.bank.in)",
+    "Personal Loan (.bank.in)",
+    "Offers (no stable hub)"
+   ]
+  },
+  "icici": {
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "sitemap_urls": [
+    "https://www.icici.bank.in/sitemap-index.xml",
+    "https://www.icici.bank.in/blogs-sitemap.xml",
+    "https://www.icici.bank.in/atm-sitemap.xml",
+    "https://www.icici.bank.in/branch-sitemap.xml",
+    "https://www.icici.bank.in/generic-sitemap.xml",
+    "https://www.icici.bank.in/find-atm-branch-sitemap.xml",
+    "https://www.icici.bank.in/personal-banking-sitemap.xml",
+    "https://www.icici.bank.in/nri-banking-sitemap.xml",
+    "https://www.icici.bank.in/about-us-sitemap.xml",
+    "https://www.icici.bank.in/business-banking-sitemap.xml",
+    "https://www.icici.bank.in/campus-power-sitemap.xml"
+   ],
+   "sitemap_entry_count": 24661,
+   "priority_pages_configured": 3,
+   "priority_pages_checked": 3,
+   "priority_pages_failed": 0,
+   "rotation_pages_checked": 80,
+   "changes_found": 0,
+   "baseline_run": true,
+   "missing_slots": [
+    "Savings Account (main landing)",
+    "Credit Cards (listing)",
+    "Offers (no stable hub)",
+    "XML sitemap"
+   ]
+  },
+  "sbi": {
+   "company": "SBI",
+   "is_my_company": false,
+   "sitemap_urls": [
+    "https://sbi.bank.in/webfiles/uploads/files_2526/sitemap.xml"
+   ],
+   "sitemap_entry_count": 1060,
+   "priority_pages_configured": 1,
+   "priority_pages_checked": 1,
+   "priority_pages_failed": 0,
+   "rotation_pages_checked": 37,
+   "changes_found": 0,
+   "baseline_run": true,
+   "missing_slots": [
+    "Savings Account",
+    "Credit Cards",
+    "Personal Loan",
+    "FD Rates",
+    "Offers (no stable hub)"
+   ]
+  },
+  "axis": {
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "sitemap_urls": [
+    "https://www.axis.bank.in/sitemap.xml",
+    "https://www.axis.bank.in/sitemap-english.xml",
+    "https://www.axis.bank.in/sitemap-blogs.xml",
+    "https://www.axis.bank.in/sitemap-hindi.xml"
+   ],
+   "sitemap_entry_count": 4172,
+   "priority_pages_configured": 3,
+   "priority_pages_checked": 3,
+   "priority_pages_failed": 0,
+   "rotation_pages_checked": 80,
+   "changes_found": 0,
+   "baseline_run": true,
+   "missing_slots": [
+    "Savings Account (.bank.in)",
+    "Personal Loan (.bank.in)",
+    "Offers (no stable hub)"
+   ]
+  },
+  "kotak": {
+   "company": "Kotak Mahindra Bank",
+   "is_my_company": false,
+   "sitemap_urls": [],
+   "sitemap_entry_count": 0,
+   "priority_pages_configured": 3,
+   "priority_pages_checked": 0,
+   "priority_pages_failed": 3,
+   "rotation_pages_checked": 0,
+   "changes_found": 0,
+   "baseline_run": false,
+   "missing_slots": [
+    "Personal Loan (product page)",
+    "FD Rates (clean page)",
+    "Offers (seasonal campaigns only, no stable hub)"
+   ]
+  },
+  "indusind": {
+   "company": "IndusInd Bank",
+   "is_my_company": false,
+   "sitemap_urls": [],
+   "sitemap_entry_count": 0,
+   "priority_pages_configured": 4,
+   "priority_pages_checked": 4,
+   "priority_pages_failed": 0,
+   "rotation_pages_checked": 0,
+   "changes_found": 0,
+   "baseline_run": false,
+   "missing_slots": [
+    "Homepage (true homepage)",
+    "Offers (no stable hub)"
+   ]
+  },
+  "yes-bank": {
+   "company": "Yes Bank",
+   "is_my_company": false,
+   "sitemap_urls": [],
+   "sitemap_entry_count": 0,
+   "priority_pages_configured": 0,
+   "priority_pages_checked": 0,
+   "priority_pages_failed": 0,
+   "rotation_pages_checked": 0,
+   "changes_found": 0,
+   "baseline_run": false,
+   "missing_slots": [
+    "Homepage",
+    "Savings Account (main landing)",
+    "Credit Cards (listing)",
+    "Personal Loan",
+    "FD Rates (HTML page)",
+    "Offers (no stable hub)",
+    "XML sitemap"
+   ]
+  },
+  "au-small-finance": {
+   "company": "AU Small Finance Bank",
+   "is_my_company": false,
+   "sitemap_urls": [],
+   "sitemap_entry_count": 0,
+   "priority_pages_configured": 1,
+   "priority_pages_checked": 0,
+   "priority_pages_failed": 1,
+   "rotation_pages_checked": 0,
+   "changes_found": 0,
+   "baseline_run": false,
+   "missing_slots": [
+    "Savings Account",
+    "Credit Cards",
+    "Personal Loan",
+    "FD Rates (HTML page)",
+    "Offers (no stable hub)",
+    "XML sitemap"
+   ]
+  },
+  "federal": {
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "sitemap_urls": [
+    "https://www.federalbank.co.in/sitemap.xml"
+   ],
+   "sitemap_entry_count": 1408,
+   "priority_pages_configured": 3,
+   "priority_pages_checked": 3,
+   "priority_pages_failed": 0,
+   "rotation_pages_checked": 77,
+   "changes_found": 0,
+   "baseline_run": true,
+   "missing_slots": [
+    "Homepage (true homepage)",
+    "Credit Cards (listing)",
+    "Offers (no stable hub)",
+    "XML sitemap"
+   ]
+  }
+ },
+ "alerts": [
+  {
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "type": "fetch_failure",
+   "url": "https://www.idfcfirst.bank.in/credit-card/image-card/apply",
+   "reason": "HTTP 403 Forbidden",
+   "http_status": 403,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "type": "fetch_failure",
+   "url": "https://www.idfcfirst.bank.in/customer-care-sr/debit-card-block",
+   "reason": "HTTP 403 Forbidden",
+   "http_status": 403,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "type": "fetch_failure",
+   "url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/first-earn-rupay-credit-card-benefits-free-cashback-with-fd",
+   "reason": "HTTP 500 Internal Server Error",
+   "http_status": 500,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "sbi",
+   "company": "SBI",
+   "type": "fetch_failure",
+   "url": "https://sbi.bank.in/web/interest-rates/interest-rates/old-interest-rates-last-10-years",
+   "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "http_status": null,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "sbi",
+   "company": "SBI",
+   "type": "fetch_failure",
+   "url": "https://sbi.bank.in/web/interest-rates/savings-bank-deposits",
+   "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "http_status": null,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "sbi",
+   "company": "SBI",
+   "type": "fetch_failure",
+   "url": "https://sbi.bank.in/web/interest-rates/small-savings-schemes-interest-rates",
+   "reason": "HTTP 404 Not Found",
+   "http_status": 404,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "sbi",
+   "company": "SBI",
+   "type": "fetch_failure",
+   "url": "https://sbi.bank.in/web/personal-banking/cards/debit-card/faq-on-cbdc",
+   "reason": "HTTP 404 Not Found",
+   "http_status": 404,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "sbi",
+   "company": "SBI",
+   "type": "fetch_failure",
+   "url": "https://sbi.bank.in/web/personal-banking/investments-deposits/deposits/annuity-deposit-scheme",
+   "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "http_status": null,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "sbi",
+   "company": "SBI",
+   "type": "fetch_failure",
+   "url": "https://sbi.bank.in/web/personal-banking/loans/loans-against-property/loans-against-property",
+   "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "http_status": null,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "sbi",
+   "company": "SBI",
+   "type": "fetch_failure",
+   "url": "https://sbi.bank.in/web/personal-banking/state-bank-gift-card",
+   "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "http_status": null,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "sbi",
+   "company": "SBI",
+   "type": "fetch_failure",
+   "url": "https://sbi.bank.in/web/sbi-green/green-deposit-and-investment",
+   "reason": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+   "http_status": null,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "kotak",
+   "company": "Kotak Mahindra Bank",
+   "type": "sitemap_failure",
+   "url": "https://www.kotak.bank.in/sitemap-index.xml",
+   "reason": "robots.txt disallows this URL",
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "kotak",
+   "company": "Kotak Mahindra Bank",
+   "type": "no_sitemap",
+   "url": "https://www.kotak.bank.in/en/home.html",
+   "reason": "No sitemap configured or discoverable; whole-site watch inactive for this bank",
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "kotak",
+   "company": "Kotak Mahindra Bank",
+   "type": "fetch_failure",
+   "url": "https://www.kotak.bank.in/en/home.html",
+   "reason": "robots.txt disallows this URL",
+   "http_status": null,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "kotak",
+   "company": "Kotak Mahindra Bank",
+   "type": "fetch_failure",
+   "url": "https://www.kotak.bank.in/en/personal-banking/accounts/savings-account.html",
+   "reason": "robots.txt disallows this URL",
+   "http_status": null,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "kotak",
+   "company": "Kotak Mahindra Bank",
+   "type": "fetch_failure",
+   "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html",
+   "reason": "robots.txt disallows this URL",
+   "http_status": null,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "indusind",
+   "company": "IndusInd Bank",
+   "type": "sitemap_failure",
+   "url": "https://www.indusind.com/sitemap.xml",
+   "reason": "robots.txt disallows this URL",
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "indusind",
+   "company": "IndusInd Bank",
+   "type": "no_sitemap",
+   "url": "https://www.indusind.bank.in/in/en/personal/product.html",
+   "reason": "No sitemap configured or discoverable; whole-site watch inactive for this bank",
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "yes-bank",
+   "company": "Yes Bank",
+   "type": "no_sitemap",
+   "url": "https://www.yes.bank.in/",
+   "reason": "No sitemap configured or discoverable; whole-site watch inactive for this bank",
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "au-small-finance",
+   "company": "AU Small Finance Bank",
+   "type": "sitemap_failure",
+   "url": "https://www.au.bank.in/sitemap-index.xml",
+   "reason": "robots.txt disallows this URL",
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "au-small-finance",
+   "company": "AU Small Finance Bank",
+   "type": "sitemap_failure",
+   "url": "https://www.au.bank.in/sitemap.xml",
+   "reason": "robots.txt disallows this URL",
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "au-small-finance",
+   "company": "AU Small Finance Bank",
+   "type": "sitemap_failure",
+   "url": "https://www.au.bank.in/blog-sitemap.xml",
+   "reason": "robots.txt disallows this URL",
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "au-small-finance",
+   "company": "AU Small Finance Bank",
+   "type": "no_sitemap",
+   "url": "https://www.au.bank.in/",
+   "reason": "No sitemap configured or discoverable; whole-site watch inactive for this bank",
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  },
+  {
+   "company_id": "au-small-finance",
+   "company": "AU Small Finance Bank",
+   "type": "fetch_failure",
+   "url": "https://www.au.bank.in/",
+   "reason": "robots.txt disallows this URL",
+   "http_status": null,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-17T03:22:38.284562Z"
+  }
+ ]
+}

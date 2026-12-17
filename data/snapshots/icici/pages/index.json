@@ -1,0 +1,666 @@
+{
+ "https://www.icici.bank.in/": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "00cb4bd94788ce2f.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Homepage"
+ },
+ "https://www.icici.bank.in/about-us/article/news-icici-bank-and-hpcl-launch-icici-bank-hpcl-super-saver-cobranded-credit-card-20212007130836320": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6104cdf74881413a.json",
+  "final_url": "https://www.icici.bank.in/about-us/article/news-icici-bank-and-hpcl-launch-icici-bank-hpcl-super-saver-cobranded-credit-card-20212007130836320",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.icici.bank.in/about-us/article/news-icici-bank-introduces-fd-xtra-a-range-of-innovative-term-deposits--20190602125554845": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "361d35be7920978c.json",
+  "final_url": "https://www.icici.bank.in/about-us/article/news-icici-bank-introduces-fd-xtra-a-range-of-innovative-term-deposits--20190602125554845",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/about-us/article/news-icici-bank-offers-instant-approval-of-education-loan-of-upto-rs-1-crore-20202206124306712": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "af2350a6db9d3c1a.json",
+  "final_url": "https://www.icici.bank.in/about-us/article/news-icici-bank-offers-instant-approval-of-education-loan-of-upto-rs-1-crore-20202206124306712",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/about-us/article/news-icici-bank-upgrades-its-mobile-banking-app-offers-more-than-100-services-20150707124217641": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7fd34cb309ca07a0.json",
+  "final_url": "https://www.icici.bank.in/about-us/article/news-icici-bank-upgrades-its-mobile-banking-app-offers-more-than-100-services-20150707124217641",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/about-us/article/news-paytm-and-icici-bank-tieup-to-offer-short-term-instant-digital-credit-20171611114321842": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9981559bb391105b.json",
+  "final_url": "https://www.icici.bank.in/about-us/article/news-paytm-and-icici-bank-tieup-to-offer-short-term-instant-digital-credit-20171611114321842",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2003/ICICI-Bank-offers-foreign-currency-deposits-at-its-OBU": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3e4121558406b474.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2003/ICICI-Bank-offers-foreign-currency-deposits-at-its-OBU",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2003/ICICI-Bank-to-cut-Term-Deposit-Rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "699c09ec538d7365.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2003/ICICI-Bank-to-cut-Term-Deposit-Rates",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2003/ICICI-Bank-to-cut-Term-Deposit-Rates-by-25-bps": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d00548085f6613a0.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2003/ICICI-Bank-to-cut-Term-Deposit-Rates-by-25-bps",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2007/icici-bank-revises-rates-on-special-deposit-schemes": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c9e2ab34e596d45d.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2007/icici-bank-revises-rates-on-special-deposit-schemes",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2008/icici-bank-revises-nri-deposit-rates-October-17-2008": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2901cdc56c422e2e.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2008/icici-bank-revises-nri-deposit-rates-October-17-2008",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2008/nri-deposit-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "46046765ce0598be.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2008/nri-deposit-rates",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2013/news-icici-bank-welcomes-nri-customers-with-a-bouquet-of-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f31aa236d5b362b6.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2013/news-icici-bank-welcomes-nri-customers-with-a-bouquet-of-offers",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2014/news-icici-bank-launches-emi-on-debit-cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cee360489f104a96.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2014/news-icici-bank-launches-emi-on-debit-cards",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2015/news-icici-bank-launches-icici-bank-unifare-bangalore-metro-card-in-partnership-with-bmrcl1": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "276a08f530881388.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2015/news-icici-bank-launches-icici-bank-unifare-bangalore-metro-card-in-partnership-with-bmrcl1",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2015/news-icici-bank-partners-with-alibabacom-to-offer-easier-trade-finance-for-indian": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "35411716b3032407.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2015/news-icici-bank-partners-with-alibabacom-to-offer-easier-trade-finance-for-indian",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2015/news-icici-bank-upgrades-its-mobile-banking-app-offers-more-than-100-services": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2d922d8202f94e9a.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2015/news-icici-bank-upgrades-its-mobile-banking-app-offers-more-than-100-services",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2017/news-icici-bank-introduces-instant-personal-loans-through-atms": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e1748bb4c4acb2d7.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2017/news-icici-bank-introduces-instant-personal-loans-through-atms",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2017/news-icici-bank-offers-the-countrys-first-instant-public-provident-fund-ppf-account-facility1": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "35c11a6102677bf1.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2017/news-icici-bank-offers-the-countrys-first-instant-public-provident-fund-ppf-account-facility1",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2018/news-icici-bank-launches-expressions-gift-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0de9b8c316da951a.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2018/news-icici-bank-launches-expressions-gift-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2021/news-icici-bank-extends-instant-cardless-emi-for-online-shopping-enhances-affordability-of-customers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "de3759012a7fa288.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2021/news-icici-bank-extends-instant-cardless-emi-for-online-shopping-enhances-affordability-of-customers",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2022/news-icici-bank-launches-cobranded-credit-cards-with-emirates-skywards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1137a3daa61800b0.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2022/news-icici-bank-launches-cobranded-credit-cards-with-emirates-skywards",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2023/icici-bank-offers-a-strong-network-of-rupee-vostro-accounts-expedites-settlement-of-international-trade-transactions-in-inr": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d9a7a629da276f4a.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2023/icici-bank-offers-a-strong-network-of-rupee-vostro-accounts-expedites-settlement-of-international-trade-transactions-in-inr",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/about-us/news-room/2024/icici-bank-and-makemytrip-launch-a-co-branded-credit-card-for-travel-enthusiasts": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a29fcaff32252c9f.json",
+  "final_url": "https://www.icici.bank.in/about-us/news-room/2024/icici-bank-and-makemytrip-launch-a-co-branded-credit-card-for-travel-enthusiasts",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.icici.bank.in/blogs/corporate-fixed-deposits/understanding-overdraft-against-fixed-deposit-and-its-benefits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f53846732af0543b.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/blogs/corporate-fixed-deposits/understanding-overdraft-against-fixed-deposit-and-its-benefits",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/blogs/fixed-deposits/cumulative-interest-vs-quarterly-interest-payout": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fef528726316537f.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/blogs/deposits/fixed-deposits/cumulative-interest-vs-quarterly-interest-payout",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/blogs/internet-banking/netbanking-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "89e06d7b1ccbc760.json",
+  "final_url": "https://www.icici.bank.in/blogs/internet-banking/netbanking-offers",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/blogs/personal-finance/tob-vol-58/pension-savings-scam": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "485378618f11e5d1.json",
+  "final_url": "https://www.icici.bank.in/blogs/personal-finance/tob-vol-58/pension-savings-scam",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.icici.bank.in/blogs/plcc/benefits-of-credit-card-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fc4381b33b48dd39.json",
+  "final_url": "https://www.icici.bank.in/blogs/plcc/benefits-of-credit-card-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.icici.bank.in/blogs/plcc/rent-deposit-credit-card-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0501b4dd20624097.json",
+  "final_url": "https://www.icici.bank.in/blogs/plcc/rent-deposit-credit-card-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.icici.bank.in/blogs/saving-account/9-best-saving-option-in-india-to-invest": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "af868fb298ab4e29.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/blogs/accounts/saving-account/9-best-saving-option-in-india-to-invest",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.icici.bank.in/blogs/saving-account/dishonoured-cheque": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f62c6156da39954c.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/blogs/accounts/saving-account/dishonoured-cheque",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.icici.bank.in/business-banking/cards/business-credit-card/ascent-business-advantage-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ffe6021de519c34e.json",
+  "final_url": "https://www.icici.bank.in/business-banking/cards/business-credit-card/ascent-business-advantage-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.icici.bank.in/business-banking/cards/business-credit-card/faqs": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7641972135427749.json",
+  "final_url": "https://www.icici.bank.in/business-banking/cards/business-credit-card/faqs",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.icici.bank.in/business-banking/cards/business-credit-card/gold-business-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c5a26a180727c957.json",
+  "final_url": "https://www.icici.bank.in/business-banking/cards/business-credit-card/gold-business-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.icici.bank.in/business-banking/cards/business-credit-card/insta-business-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ccc32ebf64d739dc.json",
+  "final_url": "https://www.icici.bank.in/business-banking/cards/business-credit-card/insta-business-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.icici.bank.in/business-banking/cards/business-credit-card/micro-business-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e09bb4e9c0aaf05a.json",
+  "final_url": "https://www.icici.bank.in/business-banking/cards/business-credit-card/micro-business-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.icici.bank.in/business-banking/cards/business-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5a79ed825ba6808b.json",
+  "final_url": "https://www.icici.bank.in/business-banking/cards/business-debit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://www.icici.bank.in/business-banking/cards/business-debit-card/expressions-coral-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "817c90e24ff3d251.json",
+  "final_url": "https://www.icici.bank.in/business-banking/cards/business-debit-card/expressions-coral-debit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://www.icici.bank.in/business-banking/cards/business-debit-card/peregrine-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "dba261ce98d8c3a3.json",
+  "final_url": "https://www.icici.bank.in/business-banking/cards/business-debit-card/peregrine-debit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://www.icici.bank.in/business-banking/iplay/manage-your-fixed-deposit-on-corporate-internet-banking": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fa8e13104ffd57c0.json",
+  "final_url": "https://www.icici.bank.in/business-banking/iplay/manage-your-fixed-deposit-on-corporate-internet-banking",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/nri-banking/cards/debit-card/debit-card-faqs": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c00ab17eaff63dec.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/cards/debit-card/debit-card-faqs",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://www.icici.bank.in/nri-banking/deposits/fcnr-fd": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b4e2a1b0df2ba8ef.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/deposits/fcnr-fd",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/nri-banking/deposits/fixed-deposit/fixed-deposit-faqs": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "38a31b571504a2ad.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/deposits/fixed-deposit/fixed-deposit-faqs",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/nri-banking/deposits/fixed-deposit/nro-tax-saver": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e688cad4b94c0c23.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/deposits/fixed-deposit/nro-tax-saver",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/nri-banking/deposits/fixed-deposit/terms-and-conditions": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6697bf9efdd99449.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/deposits/fixed-deposit/terms-and-conditions",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/nri-banking/loans/home-loan-top-up/faqs": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8634e600d221316b.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/loans/home-loan-top-up/faqs",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.icici.bank.in/nri-banking/loans/home-loan/home-loans-faqs": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c41066191a020d25.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/loans/home-loan/home-loans-faqs",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.icici.bank.in/nri-banking/nriedge/nri-articles/credit-card-for-nris-all-you-need-to-know": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b40d8e1bed7d7ffd.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/nriedge/nri-articles/credit-card-for-nris-all-you-need-to-know",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.icici.bank.in/nri-banking/nriedge/nri-articles/understanding-nri-fixed-deposits-in-india": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "29511e5dc1525739.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/nriedge/nri-articles/understanding-nri-fixed-deposits-in-india",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/nri-banking/videos/fd-demo": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "903c4f907310436a.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/videos/fd-demo",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/offers/10-percent-instant-discount-up-to-on-tata-cliq-luxury": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d4d4f9567b536bf0.json",
+  "final_url": "https://www.icici.bank.in/offers/10-percent-instant-discount-up-to-on-tata-cliq-luxury",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/10-percent-off-up-to-rs-50000-on-booking-a-villa-at-elivaas": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4f3b710c6426bceb.json",
+  "final_url": "https://www.icici.bank.in/offers/10-percent-off-up-to-rs-50000-on-booking-a-villa-at-elivaas",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/10percent-savings-during-amazon-great-indian-festival": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9f2bc7de3440c37c.json",
+  "final_url": "https://www.icici.bank.in/offers/10percent-savings-during-amazon-great-indian-festival",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.icici.bank.in/offers/airvistara-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "197d8c55a219420d.json",
+  "final_url": "https://www.icici.bank.in/offers/airvistara-offer",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/amazon-gift-card-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "83a56c1b40e5f573.json",
+  "final_url": "https://www.icici.bank.in/offers/amazon-gift-card-offer",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/amazon-gift-card-student-vocher-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b776d3ee3940bbad.json",
+  "final_url": "https://www.icici.bank.in/offers/amazon-gift-card-student-vocher-offer",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/apollo-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d3de9464663f36e0.json",
+  "final_url": "https://www.icici.bank.in/offers/apollo-offer",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/avail-great-discounts-on-fireboltt": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "203fb2f656100f11.json",
+  "final_url": "https://www.icici.bank.in/offers/avail-great-discounts-on-fireboltt",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/avail-up-to-5-percent-discount-at-select-bajaj-auto-ltd": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4eb5bd827c5db385.json",
+  "final_url": "https://www.icici.bank.in/offers/avail-up-to-5-percent-discount-at-select-bajaj-auto-ltd",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/bear-house": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c4bd6d1dc483518a.json",
+  "final_url": "https://www.icici.bank.in/offers/bear-house",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/bill-pay-offers/trendin": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5efa9e2c97a01525.json",
+  "final_url": "https://www.icici.bank.in/offers/bill-pay-offers/trendin",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/brands/american-express": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "faa9e995b3eb8d9c.json",
+  "final_url": "https://www.icici.bank.in/offers/brands/american-express",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/brands/oppo": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "107c8a1446f626e9.json",
+  "final_url": "https://www.icici.bank.in/offers/brands/oppo",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/brands/realme": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "00014b025f7a06c3.json",
+  "final_url": "https://www.icici.bank.in/offers/brands/realme",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/brands/ticket-new-test": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b9ae0fe5b9149f30.json",
+  "final_url": "https://www.icici.bank.in/offers/brands/ticket-new-test",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/business-compliments/accountable-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "22d5b1192f5ac8cb.json",
+  "final_url": "https://www.icici.bank.in/offers/business-compliments/accountable-offer",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/business-compliments/myerp-software-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6716fca4b51ee552.json",
+  "final_url": "https://www.icici.bank.in/offers/business-compliments/myerp-software-offer",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/business-compliments/phenom-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8850925996b5de2d.json",
+  "final_url": "https://www.icici.bank.in/offers/business-compliments/phenom-offer",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/business-compliments/vanghee-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f4a010e5c331a5ea.json",
+  "final_url": "https://www.icici.bank.in/offers/business-compliments/vanghee-offer",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/caratlane": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6ff07bde4eea6d75.json",
+  "final_url": "https://www.icici.bank.in/offers/caratlane",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/categories/category-listing/bill-pay-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "22a0cd91162ba151.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/bill-pay-offers",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/categories/category-listing/business-net-banking-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cea79284037c5c2f.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/business-net-banking-offers",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/categories/category-listing/e-com-offer-on-net-banking": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "30da24051edba966.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/e-com-offer-on-net-banking",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/categories/category-listing/festive-delights": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "78d17e0b9dd35ddb.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/festive-delights",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/categories/category-listing/international-flight": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "277465154b05863d.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/international-flight",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/categories/category-listing/iwish": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "eed41af53a838a94.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/iwish",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/categories/category-listing/online-food-delivery": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "64b3592bf21cefc6.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/online-food-delivery",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/categories/category-listing/train-ticket": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "16099574e1c4eb57.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/train-ticket",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/categories/festive-delights": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c14f78dee1c25b6a.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/festive-delights",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/categories/grocery": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f773a3b038af8198.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/grocery",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cb52cd0f4cf32c48.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD Rates"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-interest-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "de102b6116fa66f4.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-interest-rates",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ }
+}

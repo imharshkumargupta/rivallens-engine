@@ -1,0 +1,666 @@
+{
+ "https://www.axis.bank.in/": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5f3de76767bb6695.json",
+  "final_url": "https://www.axis.bank.in/",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Homepage"
+ },
+ "https://www.axis.bank.in/about-us/press-releases/actyv-ai-partners-with-axis-bank-to-offer-supply-chain-finance-solutions-for-msmes": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c4a126e54069ff2b.json",
+  "final_url": "https://www.axis.bank.in/about-us/press-releases/actyv-ai-partners-with-axis-bank-to-offer-supply-chain-finance-solutions-for-msmes",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.axis.bank.in/about-us/press-releases/axis-bank-collaborates-with-itc-limited-to-offer-rural-lending-products-to-farmers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d458b693f9ed6266.json",
+  "final_url": "https://www.axis.bank.in/about-us/press-releases/axis-bank-collaborates-with-itc-limited-to-offer-rural-lending-products-to-farmers",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.axis.bank.in/about-us/press-releases/axis-banks-asli-kyc-campaign-reimagines-customer-connect-with-five-story-led-films": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "faa2075032818c82.json",
+  "final_url": "https://www.axis.bank.in/about-us/press-releases/axis-banks-asli-kyc-campaign-reimagines-customer-connect-with-five-story-led-films",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.axis.bank.in/about-us/press-releases/flipkart-axis-bank-and-payu-introduce-biometric-authentication-for-card-payments": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3a92be3e9a1fb519.json",
+  "final_url": "https://www.axis.bank.in/about-us/press-releases/flipkart-axis-bank-and-payu-introduce-biometric-authentication-for-card-payments",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://www.axis.bank.in/accounts/safe-deposit-locker/downloads": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e3ba11bebaaa1d99.json",
+  "final_url": "https://www.axis.bank.in/accounts/safe-deposit-locker/downloads",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/accounts/safe-deposit-locker/eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c7a4ff340610dfed.json",
+  "final_url": "https://www.axis.bank.in/accounts/safe-deposit-locker/eligibility",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/accounts/savings-account/basic-savings-bank-deposit-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ea6cc16124d57ccb.json",
+  "final_url": "https://www.axis.bank.in/accounts/savings-account/basic-savings-bank-deposit-account",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.axis.bank.in/accounts/savings-account/compare-savings-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4db7965e36d4f8c8.json",
+  "final_url": "https://www.axis.bank.in/accounts/savings-account/compare-savings-account",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.axis.bank.in/accounts/savings-account/insurance-agent-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f0409cd01f380b81.json",
+  "final_url": "https://www.axis.bank.in/accounts/savings-account/insurance-agent-account",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.axis.bank.in/accounts/savings-account/prestige-digital-savings-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3932607f86eb29ba.json",
+  "final_url": "https://www.axis.bank.in/accounts/savings-account/prestige-digital-savings-account",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.axis.bank.in/agri-and-rural/accounts/krishi-savings-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "659895d509dec1b3.json",
+  "final_url": "https://www.axis.bank.in/agri-and-rural/accounts/krishi-savings-account",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.axis.bank.in/agri-and-rural/loans/farmer-funding": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ec8e8093d9fbadce.json",
+  "final_url": "https://www.axis.bank.in/agri-and-rural/loans/farmer-funding",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.axis.bank.in/agri-and-rural/loans/farmer-funding/poultry-power": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "19b36029ad5215c2.json",
+  "final_url": "https://www.axis.bank.in/agri-and-rural/loans/farmer-funding/poultry-power",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.axis.bank.in/agri-and-rural/loans/microfinance": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4ec967fcecd3f576.json",
+  "final_url": "https://www.axis.bank.in/agri-and-rural/loans/microfinance",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.axis.bank.in/agri-and-rural/loans/tractor-loans/fair-practice-code-for-lenders": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "32d815273635fe4e.json",
+  "final_url": "https://www.axis.bank.in/agri-and-rural/loans/tractor-loans/fair-practice-code-for-lenders",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.axis.bank.in/blogs/car-loan/car-loan-against-fixed-deposit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ca173d63e1719476.json",
+  "final_url": "https://www.axis.bank.in/blogs/car-loan/car-loan-against-fixed-deposit",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4216ead2b5c75826.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/3-easy-steps-for-selecting-the-right-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3ac22b94bdf6c5fb.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/3-easy-steps-for-selecting-the-right-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/5-ways-to-get-approval-on-credit-cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "802e5fc98ba3a184.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/5-ways-to-get-approval-on-credit-cards",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/7-self-care-habits-that-elevate-your-financial-well-being": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "45596b54edb89d40.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/7-self-care-habits-that-elevate-your-financial-well-being",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/cash-credit-vs-overdraft-which-is-best-for-your-business": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6a64850c0bbe468d.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/cash-credit-vs-overdraft-which-is-best-for-your-business",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/considerations-while-paying-minimum-amount-due-in-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0679bedc104220ae.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/considerations-while-paying-minimum-amount-due-in-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/credit-card-cash-withdrawal-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "42fe18833e94b523.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/credit-card-cash-withdrawal-charges",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/credit-card-fraud-detection": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "604d71d37f13793b.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/credit-card-fraud-detection",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/credit-card-payment-through-net-banking": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6f9d91bcbee962d7.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/credit-card-payment-through-net-banking",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/delinquent-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5f2ead4cc34d5525.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/delinquent-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/different-types-of-credit-cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7cca8b9eae1324e8.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/different-types-of-credit-cards",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/get-a-credit-card-when-you-start-a-new-job": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "157b06ca4e6b9eb9.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/get-a-credit-card-when-you-start-a-new-job",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/give-a-thoughtful-gift-to-your-loved-ones": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e738b43c519c26a2.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/give-a-thoughtful-gift-to-your-loved-ones",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/how-does-credit-card-emi-work": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "576ab32d4d281dd4.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/how-does-credit-card-emi-work",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/how-long-does-it-take-to-get-a-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "880a24eb049d233d.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/how-long-does-it-take-to-get-a-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/how-to-check-credit-card-limit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7119674868aa837c.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/how-to-check-credit-card-limit",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/how-to-maximise-your-car-savings-with-a-fuel-rewards-credit-cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "db85fea8b13a9401.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/how-to-maximise-your-car-savings-with-a-fuel-rewards-credit-cards",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/is-paying-insurance-premiums-with-a-credit-card-a-good-idea": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e60894445cebbea7.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/is-paying-insurance-premiums-with-a-credit-card-a-good-idea",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/one-of-a-kind-personal-loan-offerings-this-festive-period": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9fcf2ba871b562db.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/one-of-a-kind-personal-loan-offerings-this-festive-period",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/risks-of-sharing-credit-card-number-over-the-phone": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c456c812a5ea32c6.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/risks-of-sharing-credit-card-number-over-the-phone",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/secured-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bfa51761219d9122.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/secured-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/steps-to-follow-if-your-credit-card-is-lost-or-stolen": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a26088cca27b98da.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/steps-to-follow-if-your-credit-card-is-lost-or-stolen",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/top-6-benefits-of-using-a-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e9d2651859f314cc.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/top-6-benefits-of-using-a-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/top-tips-to-leverage-benefits-of-travel-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "eb97ad6ffad8124f.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/top-tips-to-leverage-benefits-of-travel-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/visa-credit-card-meaning-benefits-types-and-more": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "027d543b843adbdb.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/visa-credit-card-meaning-benefits-types-and-more",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/ways-to-easily-prepay-your-personal-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1d38f8ac502472bd.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/ways-to-easily-prepay-your-personal-loans",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-card/what-are-the-types-of-credit-card-frauds-in-india": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6f8eeba6d2fc97d8.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-card/what-are-the-types-of-credit-card-frauds-in-india",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/blogs/credit-score/top-4-ways-to-get-personal-loan-online-with-low-cibil-score": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fc4e2dabeda26b60.json",
+  "final_url": "https://www.axis.bank.in/blogs/credit-score/top-4-ways-to-get-personal-loan-online-with-low-cibil-score",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/demat-trading/what-is-depository": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ef483079935aaf10.json",
+  "final_url": "https://www.axis.bank.in/blogs/demat-trading/what-is-depository",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/all-that-you-need-to-know-about-loan-against-fixed-deposits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9cb7d11fa2326b7e.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/all-that-you-need-to-know-about-loan-against-fixed-deposits",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/cumulative-fixed-deposit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e0736cd8bd028765.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/cumulative-fixed-deposit",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/difference-between-cumulative-non-cumulative-fixed-deposits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d649fd0307c9bd54.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/difference-between-cumulative-non-cumulative-fixed-deposits",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/five-advantages-of-a-fixed-deposit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "043003f85159a7ee.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/five-advantages-of-a-fixed-deposit",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/fixed-deposits-vs-debt-fund": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0da3fa55bca822a2.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/fixed-deposits-vs-debt-fund",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/how-fixed-deposits-impact-your-taxes": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e4609104d97a00e3.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/how-fixed-deposits-impact-your-taxes",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/how-to-find-the-best-fixed-deposit-interest-rate-for-you": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "04d7bef427bbf377.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/how-to-find-the-best-fixed-deposit-interest-rate-for-you",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/importance-of-fixed-deposits-for-daughters": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b20e31a1746fc844.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/importance-of-fixed-deposits-for-daughters",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/income-tax-due-date": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "39873aa5fca4e488.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/income-tax-due-date",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/invest-in-a-long-term-fixed-deposit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e45d0b8c19d1c25b.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/invest-in-a-long-term-fixed-deposit",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/should-you-invest-in-liquid-funds-fixed-deposits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "60edb3600bcbefdc.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/should-you-invest-in-liquid-funds-fixed-deposits",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/what-is-demand-deposits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3c31a37c614be46a.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/what-is-demand-deposits",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/deposits/what-is-green-deposit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "549adf15f9a00440.json",
+  "final_url": "https://www.axis.bank.in/blogs/deposits/what-is-green-deposit",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.axis.bank.in/blogs/financial-planning/how-to-start-saving-for-your-retirement": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a9ef41610d35b07d.json",
+  "final_url": "https://www.axis.bank.in/blogs/financial-planning/how-to-start-saving-for-your-retirement",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.axis.bank.in/blogs/financial-planning/why-random-saving-wont-help-you-retire-early-but-goal-based-investing-will": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fff90fa3065c32cd.json",
+  "final_url": "https://www.axis.bank.in/blogs/financial-planning/why-random-saving-wont-help-you-retire-early-but-goal-based-investing-will",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.axis.bank.in/blogs/generic/financing-ivf-treatment-how-to-get-a-personal-loan-for-ivf": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4358bd1afe6593bf.json",
+  "final_url": "https://www.axis.bank.in/blogs/generic/financing-ivf-treatment-how-to-get-a-personal-loan-for-ivf",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/investments/dos-and-donts-for-investors-to-deal-with-covid-19-crisis": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6be0ec79fbc75568.json",
+  "final_url": "https://www.axis.bank.in/blogs/investments/dos-and-donts-for-investors-to-deal-with-covid-19-crisis",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/4-rules-tofollow-for-a-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e3556275dff22853.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/4-rules-tofollow-for-a-personal-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/5-questions-to-ask-before-getting-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "826663162fa34b08.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/5-questions-to-ask-before-getting-personal-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/avail-a-personal-loan-for-home-renovation": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c2974af7b8d65509.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/avail-a-personal-loan-for-home-renovation",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/avail-personal-loans-for-festival": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8443c2f91bc91600.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/avail-personal-loans-for-festival",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/celebrating-raksha-bandhan-with-a-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "910a5fa5949dc387.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/celebrating-raksha-bandhan-with-a-personal-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/debt-to-income-ratio": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bb5fb181e93f6fd9.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/debt-to-income-ratio",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/difference-between-overdraft-vs-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c36cf7f2a300586c.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/difference-between-overdraft-vs-personal-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/how-can-a-co-borrower-increase-your-personal-loan-eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d3372f449a0d5267.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/how-can-a-co-borrower-increase-your-personal-loan-eligibility",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/how-can-you-get-the-best-deal-on-personal-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8538943e1dcdf924.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/how-can-you-get-the-best-deal-on-personal-loans",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/how-personal-loans-can-help-women-in-india": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ed00df71b064b8ee.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/how-personal-loans-can-help-women-in-india",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/how-to-build-your-private-gym-with-the-help-24x7-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3cd367675db6ee7b.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/how-to-build-your-private-gym-with-the-help-24x7-personal-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/how-to-change-emi-date-of-a-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1a879187649571cf.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/how-to-change-emi-date-of-a-personal-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/how-to-improve-personal-loan-eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6289b23cca4ae271.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/how-to-improve-personal-loan-eligibility",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/how-to-plan-your-personal-emi-repayment": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6ab3bf2a8aacfb16.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/how-to-plan-your-personal-emi-repayment",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/how-to-use-personal-loan-for-home-improvement-projects": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "45beb7bbc4cf3bf7.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/how-to-use-personal-loan-for-home-improvement-projects",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/instant-personal-loan-to-buy-home-appliances-online": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "531e953795cc257d.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/instant-personal-loan-to-buy-home-appliances-online",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/is-it-a-good-idea-to-get-a-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ed1fd10261166059.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/is-it-a-good-idea-to-get-a-personal-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/blogs/personal-loan/minimum-and-maximum-personal-loan-tenure": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c4bfb010c88425ae.json",
+  "final_url": "https://www.axis.bank.in/blogs/personal-loan/minimum-and-maximum-personal-loan-tenure",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.axis.bank.in/cards/credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "eb52c00f80ce8f82.json",
+  "final_url": "https://www.axis.bank.in/cards/credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.axis.bank.in/deposits/fixed-deposits/fd-interest-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "49a24b270068aefe.json",
+  "final_url": "https://www.axis.bank.in/deposits/fixed-deposits/fd-interest-rates",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD Rates"
+ }
+}

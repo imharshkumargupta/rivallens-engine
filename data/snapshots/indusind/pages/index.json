@@ -1,0 +1,34 @@
+{
+ "https://bank.indusind.bank.in/in/en/personal/accounts/saving-account.html": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "22891e412a48f2ee.json",
+  "final_url": "https://bank.indusind.bank.in/in/en/personal/accounts/saving-account.html",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://bank.indusind.bank.in/in/en/personal/rates.html": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "466c5f363ca72f85.json",
+  "final_url": "https://bank.indusind.bank.in/in/en/personal/rates.html",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD Rates"
+ },
+ "https://www.indusind.bank.in/in/en/personal/cards/credit-card.html": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f1e9757d6aa2035f.json",
+  "final_url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card.html",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.indusind.bank.in/in/en/personal/loans/personal-loan-interest-rate.html": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7ec54771b6c32468.json",
+  "final_url": "https://www.indusind.bank.in/in/en/personal/loans/personal-loan-interest-rate.html",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ }
+}

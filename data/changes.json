@@ -1,1 +1,7 @@
-{"_note":"Empty until the first engine run. First run establishes baselines (snapshots + sitemap inventories) and normally reports zero changes — that is correct behaviour, not missing data. See FRONTEND-CONTRACT.md.","change_count":0,"changes":[],"generated_at":null,"history_days":90,"schema_version":1}
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-17T03:22:38.284562Z",
+ "history_days": 90,
+ "change_count": 0,
+ "changes": []
+}

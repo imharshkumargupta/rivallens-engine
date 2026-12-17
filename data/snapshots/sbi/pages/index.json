@@ -1,0 +1,306 @@
+{
+ "https://sbi.bank.in/": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "517ca28bfad8f2e5.json",
+  "final_url": "https://sbi.bank.in/",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Homepage"
+ },
+ "https://sbi.bank.in/web/agri-rural/agriculture-banking/government-schemes/weaver-s-credit-card-wms-": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "34c162220a6060ba.json",
+  "final_url": "https://sbi.bank.in/web/agri-rural/agriculture-banking/government-schemes/weaver-s-credit-card-wms-",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://sbi.bank.in/web/business/corporate-banking/products-and-services/loan-syndication": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "86e510ded6777898.json",
+  "final_url": "https://sbi.bank.in/web/business/corporate-banking/products-and-services/loan-syndication",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/business/information/interest-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a29fe51c365648ae.json",
+  "final_url": "https://sbi.bank.in/web/business/information/interest-rates",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Rates"
+ },
+ "https://sbi.bank.in/web/business/sme/sme-fixed-deposits/corporate-liquid-term-deposit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d55171aacff1ac81.json",
+  "final_url": "https://sbi.bank.in/web/business/sme/sme-fixed-deposits/corporate-liquid-term-deposit",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://sbi.bank.in/web/business/sme/sme-loans/arthiyas-plus": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f91c28f53c6fb7c2.json",
+  "final_url": "https://sbi.bank.in/web/business/sme/sme-loans/arthiyas-plus",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/business/sme/sme-loans/other-business-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5f3b9eec5a53d603.json",
+  "final_url": "https://sbi.bank.in/web/business/sme/sme-loans/other-business-loans",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/business/sme/sme-loans/sbi-shaurya-maan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "92a1f892c6d8f36c.json",
+  "final_url": "https://sbi.bank.in/web/business/sme/sme-loans/sbi-shaurya-maan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/business/sme/sme-loans/sme-e-smart-score": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "064697d4d7724aee.json",
+  "final_url": "https://sbi.bank.in/web/business/sme/sme-loans/sme-e-smart-score",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/business/sme/sme-loans/sme-loan-to-women-entrepreneur-sbi-asmita": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9c349bf305c9e83b.json",
+  "final_url": "https://sbi.bank.in/web/business/sme/sme-loans/sme-loan-to-women-entrepreneur-sbi-asmita",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/customer-care/general-terms-and-conditions-of-service/savings-bank-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cec2c500b8c8c094.json",
+  "final_url": "https://sbi.bank.in/web/customer-care/general-terms-and-conditions-of-service/savings-bank-account",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://sbi.bank.in/web/customer-care/multi-option-deposit-mod-": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "293248cc6bd766e7.json",
+  "final_url": "https://sbi.bank.in/web/customer-care/multi-option-deposit-mod-",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://sbi.bank.in/web/faq-s/faqs-on-commercial-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bccbcfdbb3a12285.json",
+  "final_url": "https://sbi.bank.in/web/faq-s/faqs-on-commercial-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fce4ae45fd328910.json",
+  "final_url": "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://sbi.bank.in/web/interest-rates/interest-rates/base-rate-historical-data": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8fb6f63bdcb98111.json",
+  "final_url": "https://sbi.bank.in/web/interest-rates/interest-rates/base-rate-historical-data",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Rates"
+ },
+ "https://sbi.bank.in/web/personal-banking/cards/debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e734e4b14fa365aa.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/cards/debit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://sbi.bank.in/web/personal-banking/cards/debit-card/ncmc-prepaid-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b813d618fb79dc7e.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/cards/debit-card/ncmc-prepaid-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://sbi.bank.in/web/personal-banking/cards/prepaid/nation-first-transit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fb907edc1431ebb8.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/cards/prepaid/nation-first-transit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://sbi.bank.in/web/personal-banking/faq-on-offline-wallet-ncmc-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4669acc565fb6872.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/faq-on-offline-wallet-ncmc-debit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://sbi.bank.in/web/personal-banking/investments-deposits/deposits/macad": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "056cf01a44d7ae92.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/investments-deposits/deposits/macad",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://sbi.bank.in/web/personal-banking/investments-deposits/deposits/mod": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "392af2cb3a251128.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/investments-deposits/deposits/mod",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://sbi.bank.in/web/personal-banking/investments-deposits/govt-schemes/gold-banking/bullion-banking": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3cc35d8c6b982c11.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/investments-deposits/govt-schemes/gold-banking/bullion-banking",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://sbi.bank.in/web/personal-banking/investments-deposits/govt-schemes/gold-banking/sovereign-gold-bond-scheme-sgb": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "22c34836ad40bd33.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/investments-deposits/govt-schemes/gold-banking/sovereign-gold-bond-scheme-sgb",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://sbi.bank.in/web/personal-banking/loans/auto-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ddff86c770cf7545.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/loans/auto-loans",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/personal-banking/loans/auto-loans/sbi-two-wheeler-loan-scheme": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "94e7001ead7f4d65.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/loans/auto-loans/sbi-two-wheeler-loan-scheme",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/personal-banking/loans/gold-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cd9954b9a33a5c73.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/loans/gold-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/personal-banking/loans/loans-against-securities/loan-against-mutual-fund-units": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9b8356bbd33647b0.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/loans/loans-against-securities/loan-against-mutual-fund-units",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/personal-banking/loans/loans-against-securities/loan-against-sovereign-gold-bond": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "32310c5e53c9b997.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/loans/loans-against-securities/loan-against-sovereign-gold-bond",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/personal-banking/loans/loans-against-securities/loan-against-time-deposit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f219f854c1ef474f.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/loans/loans-against-securities/loan-against-time-deposit",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://sbi.bank.in/web/personal-banking/loans/personal-loans/real-time-xpress-credit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cec4a6b0dbca0407.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/loans/personal-loans/real-time-xpress-credit",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://sbi.bank.in/web/personal-banking/sbi-pragati-platinum-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bc7ead6753358292.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/sbi-pragati-platinum-debit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://sbi.bank.in/web/personal-banking/state-bank-foreign-travel-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5be8468de66d4840.json",
+  "final_url": "https://sbi.bank.in/web/personal-banking/state-bank-foreign-travel-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://sbi.bank.in/web/sbi-green/green-loans/agriculture/pm-kusum-scheme-a": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a86b58a5052cfc26.json",
+  "final_url": "https://sbi.bank.in/web/sbi-green/green-loans/agriculture/pm-kusum-scheme-a",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/sbi-green/green-loans/personal/green-car-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "edba841ce5dd58af.json",
+  "final_url": "https://sbi.bank.in/web/sbi-green/green-loans/personal/green-car-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://sbi.bank.in/web/yono/apply-for-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "606826b86d6b784d.json",
+  "final_url": "https://sbi.bank.in/web/yono/apply-for-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://sbi.bank.in/web/yono/blog/grow-your-savings-securely-with-a-ppf-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b59008a03828c447.json",
+  "final_url": "https://sbi.bank.in/web/yono/blog/grow-your-savings-securely-with-a-ppf-account",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://sbi.bank.in/web/yono/savings-bank-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "347519f7c9a73c55.json",
+  "final_url": "https://sbi.bank.in/web/yono/savings-bank-account",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://sbi.bank.in/web/yono/yono-cash-deposit-at-cdm": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5b1cfa7b143482e2.json",
+  "final_url": "https://sbi.bank.in/web/yono/yono-cash-deposit-at-cdm",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ }
+}

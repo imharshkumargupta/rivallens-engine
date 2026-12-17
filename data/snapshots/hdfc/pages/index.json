@@ -1,0 +1,658 @@
+{
+ "https://www.hdfc.bank.in/": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "41e9d7b8977dc034.json",
+  "final_url": "https://www.hdfc.bank.in/",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Homepage"
+ },
+ "https://www.hdfc.bank.in/accounts/support/deposit-slip-tnc": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1ba61f11ff5a6291.json",
+  "final_url": "https://www.hdfc.bank.in/accounts/support/deposit-slip-tnc",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.hdfc.bank.in/blogs/business-credit-cards/how-to-apply-for-a-business-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "528f0ee622f5e3fe.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/business-credit-cards/how-to-apply-for-a-business-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/business-credit-cards/using-personal-credit-card-for-business-expenses": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b0ac4ff58a04df8d.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/business-credit-cards/using-personal-credit-card-for-business-expenses",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/car-loan/6-common-questions-before-opting-for-a-car-loan-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e772f0980a684e3d.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/car-loan/6-common-questions-before-opting-for-a-car-loan-offer",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.hdfc.bank.in/blogs/car-loan/get-the-best-car-loan-offer-for-yourself": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f812d302775569e4.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/car-loan/get-the-best-car-loan-offer-for-yourself",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/buy-now-pay-later-with-smart-emi": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "126b5d1d6ccd60f7.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/buy-now-pay-later-with-smart-emi",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/credit-card-cash-withdrawal-interest-rate": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "77e1cccf73ca8b33.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/credit-card-cash-withdrawal-interest-rate",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/debit-card-or-credit-card-which-is-better": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c856053b46031560.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/debit-card-or-credit-card-which-is-better",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/how-can-I-get-a-student-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "54cb2fc1feaa1bd0.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/how-can-I-get-a-student-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/how-to-get-credit-card-discounts-on-iphone-purchase": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "411ef00ad124efcb.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/how-to-get-credit-card-discounts-on-iphone-purchase",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/how-to-get-credit-card-without-income-proof": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3b2106555b50ff9e.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/how-to-get-credit-card-without-income-proof",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/how-to-pay-credit-card-bill-with-another-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "33209d10861b6194.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/how-to-pay-credit-card-bill-with-another-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/how-to-pay-with-a-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "773c305a3d6250ae.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/how-to-pay-with-a-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/how-to-save-on-tickets-by-frequent-flyer-miles": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0e292742be032a90.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/how-to-save-on-tickets-by-frequent-flyer-miles",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/pros-and-cons-of-multiple-credit-cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b978d93696ec4346.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/pros-and-cons-of-multiple-credit-cards",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/smart-tips-to-avoid-credit-card-frauds": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fed2805bb0494ae1.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/smart-tips-to-avoid-credit-card-frauds",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/use-autopay-feature-your-credit-card-make-payments": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "655a801d66956aa8.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/use-autopay-feature-your-credit-card-make-payments",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/what-are-credit-card-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ced94fd15c2cfa98.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/what-are-credit-card-charges",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/what-are-the-rbi-guidelines-on-tokenisation-in-india": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "434750923952d3f4.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/what-are-the-rbi-guidelines-on-tokenisation-in-india",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/what-is-credit-card-number": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "aad00f86ed72e445.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/what-is-credit-card-number",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/credit-cards/what-is-tokenisation-and-how-does-it-work": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cedfadf155c935a9.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/credit-cards/what-is-tokenisation-and-how-does-it-work",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/digital-banking/how-to-view-credit-card-summary-on-netbanking": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "12cdbdd4ccce7f9e.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/digital-banking/how-to-view-credit-card-summary-on-netbanking",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/ev-bike-loan/how-electric-two-wheelers-supercharge-your-savings-and-sustainability": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9c36ec45c7b0b885.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/ev-bike-loan/how-electric-two-wheelers-supercharge-your-savings-and-sustainability",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/festive-treats/grab-our-festival-offers-to-re-discover-joy-with-loved-ones": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "644402906e85028a.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/festive-treats/grab-our-festival-offers-to-re-discover-joy-with-loved-ones",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.hdfc.bank.in/blogs/fixed-deposit/highest-interest-rate-for-senior-citizen-on-fd": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c33ff0eac1b776f7.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/fixed-deposit/highest-interest-rate-for-senior-citizen-on-fd",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.hdfc.bank.in/blogs/fixed-deposit/what-is-a-fixed-deposit-receipt": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3f69e114501666ae.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/fixed-deposit/what-is-a-fixed-deposit-receipt",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.hdfc.bank.in/blogs/home-loan/difference-between-upgrading-credit-card-and-increasing-credit-card-limit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "240465f1d1c7c708.json",
+  "final_url": "https://homeloans.hdfc.bank.in/blog",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/nri-banking/fixed-deposit/fcnr-deposit-for-nri-in-australia": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bbc17c9169bb8de7.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/nri-banking/fixed-deposit/fcnr-deposit-for-nri-in-australia",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.hdfc.bank.in/blogs/nri-banking/fixed-deposit/fcnr-deposit-for-nri-in-usa": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bdfcb34778c09ebf.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/nri-banking/fixed-deposit/fcnr-deposit-for-nri-in-usa",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/6-personal-loan-benefits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3f48c9693f8acc49.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/6-personal-loan-benefits",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/can-i-get-a-personal-loan-for-18000-salary": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cd9b4b2a8e92159a.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/can-i-get-a-personal-loan-for-18000-salary",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/can-you-get-two-personal-loans-at-the-same-time": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "704e5a759b872de8.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/can-you-get-two-personal-loans-at-the-same-time",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/emergency-medical-coverage": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3a9ea2f169c85546.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/emergency-medical-coverage",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/how-to-get-2-lakh-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6fe48319f65373de.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/how-to-get-2-lakh-personal-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/how-to-get-7-lakh-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a54018f4759928dc.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/how-to-get-7-lakh-personal-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/instant-paperless-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1e538d1b93154bc4.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/instant-paperless-personal-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/is-it-a-good-idea-to-take-a-personal-loan-to-repay-debt": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "deb46fdf6c70f6a7.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/is-it-a-good-idea-to-take-a-personal-loan-to-repay-debt",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/know-factors-that-can-affect-your-personal-loan-eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "aae5993a33b9dcd5.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/know-factors-that-can-affect-your-personal-loan-eligibility",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/know-how-to-manage-your-debts-with-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9d81fefcd38b7e3f.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/know-how-to-manage-your-debts-with-personal-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/personal-loan-emi-due-date-and-repayment-schedule-explained": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "aba740135ac48f8f.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/personal-loan-emi-due-date-and-repayment-schedule-explained",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/small-loans-online": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "498000cead2ff2f4.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/small-loans-online",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/tips-to-improve-your-personal-loan-eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3d9e2adde218e5c3.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/tips-to-improve-your-personal-loan-eligibility",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/want-to-learn-a-new-skill-heres-what-you-need-to-do": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b3b66f7303157785.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/want-to-learn-a-new-skill-heres-what-you-need-to-do",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/ways-to-be-prepared-for-medical-emergency": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e4b9e31065241326.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/ways-to-be-prepared-for-medical-emergency",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/what-are-the-eligibility-criteria-for-personal-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d17c0ebe0c9928d7.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/what-are-the-eligibility-criteria-for-personal-loans",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/what-is-covid-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9ae69a1383720026.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/managing-medical-emergencies-with-a-personal-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/personal-loan/what-is-foir-does-it-affect-your-personal-loan-approval": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7e05f5afd98eea7a.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/personal-loan/what-is-foir-does-it-affect-your-personal-loan-approval",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.hdfc.bank.in/blogs/pixel-credit-card/credit-card-for-25-year-olds": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "97188037fc4f2aac.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/pixel-credit-card/credit-card-for-25-year-olds",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/pixel-credit-card/how-to-maximise-credit-card-rewards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a2a04ea1135c49a2.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/pixel-credit-card/how-to-maximise-credit-card-rewards",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/blogs/recurring-deposit/ways-to-make-online-rd-payment": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "966848471191d91b.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/recurring-deposit/ways-to-make-online-rd-payment",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/8-interesting-ways-to-make-your-savings-grow": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9f25f39c230bc55e.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/8-interesting-ways-to-make-your-savings-grow",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/current-account-vs-savings-account-know-the-difference": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e8fc053bc92deea3.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/current-account-vs-savings-account-know-the-difference",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/financial-planning-for-dual-income-households": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2d484a24f348c2c6.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/financial-planning-for-dual-income-households",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/how-to-check-bank-balance-with-account-number": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7b096956a25aa08e.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/how-to-check-bank-balance-with-account-number",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/how-to-check-my-bank-account-balance-online": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5b3a724b39f33474.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/how-to-check-my-bank-account-balance-online",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/how-to-open-a-savings-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "278b6f2875bfec8a.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/how-to-open-a-savings-account",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/how-to-personalise-bank-account-number": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "38b9237b908b8aeb.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/how-to-personalise-bank-account-number",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/how-to-write-an-account-payee-cheque": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d136a5ca1c867b4a.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/how-to-write-an-account-payee-cheque",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/know-how-to-find-bank-account-number": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c3a1f8685b4fa99f.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/know-how-to-find-bank-account-number",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/savings-account-features-and-benefits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "27e6b8691f6e3492.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/savings-account-features-and-benefits",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/swift-code-full-form-meaning": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f241793920fd4320.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/swift-code-full-form-meaning",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/tips-for-securely-accessing-bank-statements-via-email": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "af18a5108d22ca19.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/tips-for-securely-accessing-bank-statements-via-email",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/top-7-features-of-a-savings-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4504c6cdcb93ed6b.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/top-7-features-of-a-savings-account",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/what-is-a-bank-e-statement": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5c69e9be15a2ce93.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/what-is-a-bank-e-statement",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/savings-account/why-choose-a-demand-deposit-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3fa146ce0c090596.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/savings-account/why-choose-a-demand-deposit-account",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.hdfc.bank.in/blogs/taxes/a-complete-guide-on-how-to-deposit-self-assessment-tax-online": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f6894bb8588dd6a3.json",
+  "final_url": "https://www.hdfc.bank.in/blogs/taxes/a-complete-guide-on-how-to-deposit-self-assessment-tax-online",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.hdfc.bank.in/business-credit-cards/best-price-save-max-credit-card/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "00cb6368d1f61e1b.json",
+  "final_url": "https://www.hdfc.bank.in/business-credit-cards/best-price-save-max-credit-card/fees-and-charges",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/business-credit-cards/biz-grow/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "65bc4d1714cc16c2.json",
+  "final_url": "https://www.hdfc.bank.in/business-credit-cards/biz-grow/fees-and-charges",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1bd215f9fa58505b.json",
+  "final_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card/eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fb38c26e5a9a98b8.json",
+  "final_url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card/eligibility",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/business-credit-cards/csc-small-business-moneyback-credit-card/eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "48b4174a3d1db8ec.json",
+  "final_url": "https://www.hdfc.bank.in/business-credit-cards/csc-small-business-moneyback-credit-card/eligibility",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/business-credit-cards/csc-small-business-moneyback-credit-card/onboarding": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4f771c6aa0f0de1e.json",
+  "final_url": "https://www.hdfc.bank.in/business-credit-cards/csc-small-business-moneyback-credit-card/onboarding",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/business-credit-cards/flipkart-wholesale-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8cf06bb466fc1419.json",
+  "final_url": "https://www.hdfc.bank.in/business-credit-cards/flipkart-wholesale-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/business-credit-cards/giga-business-credit-card/onboarding": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2c6490b1b43cee7b.json",
+  "final_url": "https://www.hdfc.bank.in/business-credit-cards/giga-business-credit-card/onboarding",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/business-credit-cards/paytm-select-business-credit-card/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a8f76d9e528c0437.json",
+  "final_url": "https://www.hdfc.bank.in/business-credit-cards/paytm-select-business-credit-card/fees-and-charges",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.hdfc.bank.in/business-loan/loan-for-manufacturers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ea0001a4525a6ec7.json",
+  "final_url": "https://www.hdfc.bank.in/business-loan/loan-for-manufacturers",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.hdfc.bank.in/business-loan/loan-for-professionals/documentation": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f3743a5ebe20b800.json",
+  "final_url": "https://www.hdfc.bank.in/business-loan/loan-for-professionals/documentation",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.hdfc.bank.in/calculators/business-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5b5c45603b2d7efa.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/business-debit-card/savings-calculator",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://www.hdfc.bank.in/calculators/fixed-deposit-calculator": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0ac3f5b85a4761b1.json",
+  "final_url": "https://www.hdfc.bank.in/fixed-deposit/fd-calculator",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.hdfc.bank.in/calculators/gold-loan-eligibility-calculator": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "12457bedbcbb5c79.json",
+  "final_url": "https://www.hdfc.bank.in/gold-loan/eligibility-calculator",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.hdfc.bank.in/interest-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c20acf04ea20dc80.json",
+  "final_url": "https://www.hdfc.bank.in/interest-rates",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD Rates"
+ }
+}

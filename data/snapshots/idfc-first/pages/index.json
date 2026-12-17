@@ -1,0 +1,642 @@
+{
+ "https://www.idfcfirst.bank.in/": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a02a6bbf0754f818.json",
+  "final_url": "https://www.idfcfirst.bank.in/",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Homepage"
+ },
+ "https://www.idfcfirst.bank.in/about-us/news-and-media/press-releases/idfc-first-bank-launches-digital-csr-campaign": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c57253108b67090b.json",
+  "final_url": "https://www.idfcfirst.bank.in/about-us/news-and-media/press-releases/idfc-first-bank-launches-digital-csr-campaign",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.idfcfirst.bank.in/about-us/news-and-media/press-releases/idfc-first-bank-launches-video-kyc-for-online-savings-accounts": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b83732306aa59ae7.json",
+  "final_url": "https://www.idfcfirst.bank.in/about-us/news-and-media/press-releases/idfc-first-bank-launches-video-kyc-for-online-savings-accounts",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.idfcfirst.bank.in/business-banking/loans/eclgs": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d45e0f675f657464.json",
+  "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/eclgs",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/business-banking/loans/first-step-micro-business-loan/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "96359b6b2a80d9e6.json",
+  "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/first-step-micro-business-loan/fees-and-charges",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/business-banking/loans/healthcare-equipment-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "21f6c8bee963db00.json",
+  "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/healthcare-equipment-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/business-banking/loans/machinery-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a2925cd2ccfa27ce.json",
+  "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/machinery-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/business-banking/loans/professional-loans/chartered-accountant-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7b0d89ed99573073.json",
+  "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/professional-loans/chartered-accountant-loan",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/business-banking/loans/professional-loans/professional-loan-interest-rate": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "526a3715c3912f66.json",
+  "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/professional-loans/professional-loan-interest-rate",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Rates"
+ },
+ "https://www.idfcfirst.bank.in/business-banking/loans/working-capital-for-farmer-producer-organization": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ca38623c335f4970.json",
+  "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/working-capital-for-farmer-producer-organization",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/calculators/gold-loan-emi-calculator": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2f76744bd7cc66e7.json",
+  "final_url": "https://www.idfcfirst.bank.in/calculators/gold-loan-emi-calculator",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/calculators/home-loan-balance-transfer-calculator": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d7f905de7836c5fc.json",
+  "final_url": "https://www.idfcfirst.bank.in/calculators/home-loan-balance-transfer-calculator",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/calculators/home-loan-eligibility-calculator": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "07536cd90196df03.json",
+  "final_url": "https://www.idfcfirst.bank.in/calculators/home-loan-eligibility-calculator",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/calculators/loan-against-property-emi-calculator": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0e72d43d4f4f6db0.json",
+  "final_url": "https://www.idfcfirst.bank.in/calculators/loan-against-property-emi-calculator",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/consumer-durable-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "86afc59f88942ab7.json",
+  "final_url": "https://www.idfcfirst.bank.in/consumer-durable-offer",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Offers"
+ },
+ "https://www.idfcfirst.bank.in/credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bc716b6c4ea2aa5b.json",
+  "final_url": "https://www.idfcfirst.bank.in/credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/credit-card/Quick-Cash": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4d630078a905d74c.json",
+  "final_url": "https://www.idfcfirst.bank.in/credit-card/Quick-Cash",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/credit-card/business-credit-card-sme": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b30ac702aed9e02a.json",
+  "final_url": "https://www.idfcfirst.bank.in/credit-card/business-credit-card-sme",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/credit-card/classic": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ccf6e1811cbb25bc.json",
+  "final_url": "https://www.idfcfirst.bank.in/credit-card/classic",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/credit-card/corporate-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "04746c00a4b899fe.json",
+  "final_url": "https://www.idfcfirst.bank.in/credit-card/corporate-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/credit-card/diamond-reserve-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8e8b3e9a0e82456c.json",
+  "final_url": "https://www.idfcfirst.bank.in/credit-card/diamond-reserve-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/credit-card/hello-cashback-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a1cda45cc8da4167.json",
+  "final_url": "https://www.idfcfirst.bank.in/credit-card/hello-cashback-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/credit-card/payment-passkey": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5049cae57cee9ab4.json",
+  "final_url": "https://www.idfcfirst.bank.in/credit-card/payment-passkey",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/credit-card/premium-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c859c721055ecd88.json",
+  "final_url": "https://www.idfcfirst.bank.in/credit-card/premium-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/credit-card/vistara-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b5aabb8d3f152d0e.json",
+  "final_url": "https://www.idfcfirst.bank.in/credit-card/vistara-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/credit-card/wow/student": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2a6ec00224340691.json",
+  "final_url": "https://www.idfcfirst.bank.in/credit-card/wow/student",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/categories/cards/manage-my-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "56cacf243e7a7c57.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/categories/cards/manage-my-debit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/categories/loan/ecs-details": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "85daee0190517a6d.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/categories/loan/ecs-details",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/accounts/deposits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3fb6a2dfddee3cbc.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/accounts/deposits",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/accounts/deposits/accounts-related": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fa6ae8bc4b7a6062.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/accounts/deposits/accounts-related",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "FD / Deposits"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/accounts/savings-account/accounts-related": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bbd41ef5e3727f73.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/accounts/savings-account/accounts-related",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Savings Account"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/cards/credit-card/card-activation-related": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4f70a989d90e4530.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/cards/credit-card/card-activation-related",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/cards/credit-card/card-closure-related": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d5d88eef573a0026.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/cards/credit-card/card-closure-related",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/cards/credit-card/charges-related": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4f2014745a41cf59.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/cards/credit-card/charges-related",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/cards/credit-card/emi-related": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3c6a3c64ca6ecee1.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/cards/credit-card/emi-related",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/cards/debit-card/block-unblock-related": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c20366206b2af0d9.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/cards/debit-card/block-unblock-related",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Cards (other)"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/loans/digital-personal-loan/emi-and-repayment-related": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "26da88af2e022c21.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/loans/digital-personal-loan/emi-and-repayment-related",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/loans/gold-loan/disbursement-related": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fab03b7552b77c56.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/loans/gold-loan/disbursement-related",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/loans/personal-loan/document-related": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2f82e13893028452.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/loans/personal-loan/document-related",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/loans/personal-loan/loan-related": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "49be9ccf66255baf.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/loans/personal-loan/loan-related",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ },
+ "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/loans/two-wheeler-loan/payment-related": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f3ce04ac7ac4eed1.json",
+  "final_url": "https://www.idfcfirst.bank.in/customer-care-sr/frequently-asked-questions/loans/two-wheeler-loan/payment-related",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Loans (other)"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/10-benefits-of-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b8dba509b5e1ef55.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/10-benefits-of-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/3-common-credit-card-myths-and-facts": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "883d0456f98c44c5.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/3-common-credit-card-myths-and-facts",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/4-ways-to-choose-credit-card-for-fuel-in-india": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6926a285b49252d2.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/4-ways-to-choose-credit-card-for-fuel-in-india",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/5-reasons-to-use-a-credit-card-for-your-transactions": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1e13501c8225a066.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/5-reasons-to-use-a-credit-card-for-your-transactions",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/5-things-to-know-before-applying-for-a-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1bdbf799b562f662.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/5-things-to-know-before-applying-for-a-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/6-best-places-outside-india-to-visit-this-may": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "907a146d1627f895.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/6-best-places-outside-india-to-visit-this-may",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/annual-percentage-rate-apr-definition-and-how-it-is-calculated": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cb8a405e724677a3.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/annual-percentage-rate-apr-definition-and-how-it-is-calculated",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/are-metal-credit-card-worth-the-annual-fee": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "182ab4782e64b9fe.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/are-metal-credit-card-worth-the-annual-fee",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/benefit-from-kisan-credit-card-scheme": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ff06d8068b8b5a5b.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/benefit-from-kisan-credit-card-scheme",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/benefits-of-a-student-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "21a65a6fec0ca678.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/benefits-of-a-student-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/benefits-of-lifetime-free-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ea831f6fbcc5d0dd.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/benefits-of-lifetime-free-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/benefits-of-rupay-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bbbb5ed669db533b.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/benefits-of-rupay-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/benefits-of-travel-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c2658b736dd83903.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/benefits-of-travel-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/best-credit-cards-for-frequent-flyers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7680ab5601fbdb89.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/best-credit-cards-for-frequent-flyers",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/best-fuel-credit-cards-driving-maximum-savings-with-benefits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fadfa712b2844b7d.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/best-fuel-credit-cards-driving-maximum-savings-with-benefits",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/best-shopping-card-for-online-shopping": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "58e6e0e1d88cbf4e.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/best-shopping-card-for-online-shopping",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/best-travel-credit-card-tricks-to-save-on-expenses": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2addbb81298b354c.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/best-travel-credit-card-tricks-to-save-on-expenses",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/credit-card-annual-fee-hidden-charges-decoded": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "198166d09c88fe27.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/credit-card-annual-fee-hidden-charges-decoded",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/credit-card-for-20000-salary-in-india": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c57dd5d1de302675.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/credit-card-for-20000-salary-in-india",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/credit-card-insurance-benefits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1a4e2342dc2073ee.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/credit-card-insurance-benefits",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/credit-card-loan-all-you-need-to-know": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f1943c2df258e922.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/credit-card-loan-all-you-need-to-know",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/credit-card-on-first-salary-and-enjoy-rewarding-life": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fb9ac19507b53eb8.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/credit-card-on-first-salary-and-enjoy-rewarding-life",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/do-magnets-damage-your-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c720d754fd3a4c2b.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/do-magnets-damage-your-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/essential-safety-tips": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "42de7c360788669f.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/essential-safety-tips",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/explore-bali-under-1-lakh": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a6ae91d3971f2f08.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/explore-bali-under-1-lakh",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/features-and-benefits-of-rupay-credit-card-on-upi": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c837996070b23112.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/features-and-benefits-of-rupay-credit-card-on-upi",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/first-swyp-credit-card-benefits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4fa40335c1d0642b.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/first-swyp-credit-card-benefits",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/five-best-credit-card-payment-practices": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2fd0c06d95f7ef5e.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/five-best-credit-card-payment-practices",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/freelancers-money-management-troubles-simplifies": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d7678ab25a76c2c8.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/freelancers-money-management-troubles-simplifies",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-can-a-homemaker-build-a-credit-score-from-zero": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5e88037a2ad7a4cc.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-can-a-homemaker-build-a-credit-score-from-zero",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-credit-card-works": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "19b1717c4622d229.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-credit-card-works",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-apply-for-first-select-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4e33e894eb64ef0f.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-apply-for-first-select-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-apply-for-idfc-first-bank-power-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c7ead454fd4051dc.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-apply-for-idfc-first-bank-power-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-budget-with-a-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "162fc0f662d66b49.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-budget-with-a-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-build-a-savings-plan-using-your-idfc-first-bank-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8df0201f27ab37d6.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-build-a-savings-plan-using-your-idfc-first-bank-credit-card",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-buy-gift-cards-to-save-money-this-festive-season": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e90514aa961685a4.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-buy-gift-cards-to-save-money-this-festive-season",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-choose-best-travel-credit-card-for-adventures-mayura": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b324335edfa78577.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-choose-best-travel-credit-card-for-adventures-mayura",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-get-a-credit-card-for-self-employed": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ab142fc00da57073.json",
+  "final_url": "https://www.idfcfirst.bank.in/finfirst-blogs/credit-card/how-to-get-a-credit-card-for-self-employed",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Credit Cards"
+ },
+ "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/higher-limit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b7df24cfe37db8d2.json",
+  "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/higher-limit",
+  "last_checked_at": "2026-12-17T03:22:38.284562Z",
+  "page_type": "Personal Loan"
+ }
+}
