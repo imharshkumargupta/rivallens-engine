@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.invalid/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://example.invalid/personal-banking/accounts/savings-account</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://example.invalid/cards/credit-card/platinum</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://example.invalid/cards/credit-card/metal-cashback</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://example.invalid/blog/how-to-save-tax</loc><lastmod>2026-12-16</lastmod></url>
+</urlset>
