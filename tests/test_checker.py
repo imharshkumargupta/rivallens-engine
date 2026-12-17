@@ -398,3 +398,117 @@ class TestPdpFullRun(unittest.TestCase):
             self.assertIn(("New page", "Credit Cards"),
                           {(c["category"], c["page_type"])
                            for c in changes["changes"]})
+
+
+class TestPdpsCatalogue(unittest.TestCase):
+    def test_full_run_catalogue_covered_and_blocked(self):
+        fd_v1 = (FIXTURES / "fake-bank-fd-v1.html").read_text()
+        sm_v1 = (FIXTURES / "sitemap-v1.xml").read_text()
+        day1 = datetime(2026, 12, 18, 1, 30, tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp) / "data"
+            pages = {"https://example.invalid/sitemap.xml": sm_v1,
+                     "https://example.invalid/fixed-deposit": fd_v1,
+                     "https://example.invalid/personal-banking/accounts/"
+                     "savings-account": fd_v1,
+                     "https://example.invalid/cards/credit-card/platinum":
+                     fd_v1,
+                     "https://example.invalid/offers/festive-sale": fd_v1}
+            fetcher = FakeFetcher(pages, fail={
+                "https://blocked.invalid/sitemap.xml",
+                "https://blocked.invalid/"})
+            checker.run(fake_config(), data, fetcher, day1)
+            catalogue = json.loads((data / "pdps.json").read_text())
+            self.assertEqual(catalogue["generated_at"],
+                             checker.iso(day1))
+
+            fake = catalogue["companies"]["fakebank"]
+            self.assertEqual(fake["coverage_status"], "covered")
+            self.assertTrue(fake["is_my_company"])
+            self.assertFalse(fake["truncated"])
+            # priority FD page + 3 discovered PDPs, priority first
+            self.assertEqual(fake["total_pdp_count"], 4)
+            first = fake["pdps"][0]
+            self.assertEqual(first["url"],
+                             "https://example.invalid/fixed-deposit")
+            self.assertTrue(first["is_priority"])
+            # priority page not in sitemap keeps its configured type
+            self.assertEqual(first["category"], "FD Rates")
+            self.assertIn("Fixed Deposit", first["title"])
+            self.assertEqual(first["last_checked_at"],
+                             checker.iso(day1))
+            self.assertIsNone(first["last_change_at"])
+            self.assertEqual(first["change_count_30d"], 0)
+            cats = [p["category"] for p in fake["pdps"]]
+            self.assertEqual(cats, ["FD Rates", "Credit Cards",
+                                    "Savings Account", "Offers"])
+            self.assertTrue(all(p["title"] for p in fake["pdps"]))
+
+            blocked = catalogue["companies"]["blockedbank"]
+            self.assertEqual(blocked["coverage_status"], "blocked")
+            self.assertEqual(blocked["total_pdp_count"], 1)
+            only = blocked["pdps"][0]
+            self.assertEqual(only["url"], "https://blocked.invalid/")
+            self.assertTrue(only["is_priority"])
+            self.assertIsNone(only["title"])
+            self.assertIsNone(only["last_checked_at"])
+
+    def test_cap_truncation_and_last_change_from_history(self):
+        day = datetime(2026, 12, 18, 1, 30, tzinfo=timezone.utc)
+        company = {"id": "fakebank", "name": "FakeBank",
+                   "is_my_company": True}
+        pdps = [(f"https://b.invalid/credit-card/card-{i}",
+                 "Credit Cards", 0) for i in range(10)]
+        inputs = {"fakebank": {
+            "priority": [("https://b.invalid/", "Homepage")],
+            "pdps": pdps, "catalogue_cap": 3}}
+        status = {"fakebank": {"sitemap_entry_count": 100,
+                               "priority_pages_checked": 1,
+                               "priority_pages_failed": 0}}
+        history = [
+            {"company_id": "fakebank",
+             "url": "https://b.invalid/credit-card/card-0",
+             "detected_at": checker.iso(day - timedelta(days=40))},
+            {"company_id": "fakebank",
+             "url": "https://b.invalid/credit-card/card-0",
+             "detected_at": checker.iso(day - timedelta(days=2))},
+            {"company_id": "fakebank",
+             "url": "https://b.invalid/credit-card/card-0",
+             "detected_at": checker.iso(day - timedelta(days=5))},
+            {"company_id": "otherbank",
+             "url": "https://b.invalid/credit-card/card-0",
+             "detected_at": checker.iso(day)},
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            store = checker.SnapshotStore(Path(tmp) / "data")
+            catalogue = checker.build_pdps_catalogue(
+                [company], status, inputs, store, history, day)
+        bank = catalogue["companies"]["fakebank"]
+        self.assertEqual(bank["coverage_status"], "covered")
+        self.assertEqual(bank["total_pdp_count"], 11)
+        self.assertTrue(bank["truncated"])
+        self.assertEqual(len(bank["pdps"]), 3)
+        self.assertTrue(bank["pdps"][0]["is_priority"])
+        card0 = bank["pdps"][1]
+        self.assertEqual(card0["url"],
+                         "https://b.invalid/credit-card/card-0")
+        self.assertEqual(card0["last_change_at"],
+                         checker.iso(day - timedelta(days=2)))
+        # 40-day-old change counts for last_change_at history only,
+        # not the 30-day count; other bank's record ignored
+        self.assertEqual(card0["change_count_30d"], 2)
+        self.assertIsNone(card0["title"])  # never fetched
+
+    def test_coverage_status_rules(self):
+        self.assertEqual(checker.coverage_status(
+            {"sitemap_entry_count": 10, "priority_pages_checked": 2,
+             "priority_pages_failed": 0}), "covered")
+        self.assertEqual(checker.coverage_status(
+            {"sitemap_entry_count": 0, "priority_pages_checked": 0,
+             "priority_pages_failed": 2}), "blocked")
+        self.assertEqual(checker.coverage_status(
+            {"sitemap_entry_count": 0, "priority_pages_checked": 4,
+             "priority_pages_failed": 0}), "partial")
+        self.assertEqual(checker.coverage_status(
+            {"sitemap_entry_count": 10, "priority_pages_checked": 2,
+             "priority_pages_failed": 1}), "partial")
