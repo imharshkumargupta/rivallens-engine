@@ -85,8 +85,8 @@ class FakeFetcher:
 
 def fake_config():
     return {
-        "rotation_cap_per_company": 80,
-        "deep_diff_cap_per_company": 120,
+        "pdp": {"daily_cap_per_company": 150,
+                "alert_cap_per_company": 5},
         "companies": [{
             "id": "fakebank", "name": "FakeBank", "is_my_company": True,
             "website": "https://example.invalid/",
@@ -201,3 +201,200 @@ class TestFullRun(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPdpDiscovery(unittest.TestCase):
+    def setUp(self):
+        self.settings = checker.pdp_settings({})
+
+    def test_product_urls_match(self):
+        cases = {
+            "https://b.invalid/credit-card/platinum": "Credit Cards",
+            "https://b.invalid/personal-banking/loans/personal-loan":
+                "Personal Loan",
+            "https://b.invalid/accounts/savings-account/quantum":
+                "Savings Account",
+            "https://b.invalid/accounts/current-account": "Current Account",
+            "https://b.invalid/fixed-deposit": "FD / Deposits",
+            "https://b.invalid/home-loan": "Home Loan",
+            "https://b.invalid/interest-rates": "Rates & Charges",
+            "https://b.invalid/offers/festive-sale": "Offers",
+            "https://b.invalid/fastag": "FASTag",
+            "https://b.invalid/mutual-funds": "Investments / Mutual Funds",
+            "https://b.invalid/nri/accounts": "NRI Accounts",
+        }
+        for url, page_type in cases.items():
+            match = checker.pdp_match(url, self.settings)
+            self.assertIsNotNone(match, url)
+            self.assertEqual(match[0], page_type, url)
+
+    def test_non_product_urls_excluded(self):
+        for url in (
+                "https://b.invalid/blog/credit-card-tips",
+                "https://b.invalid/branch-locator/mumbai",
+                "https://b.invalid/atm/mumbai",
+                "https://b.invalid/careers",
+                "https://b.invalid/about-us",
+                "https://b.invalid/credit-card/faqs",
+                "https://b.invalid/credit-card/apply",
+                "https://b.invalid/personal-loan/apply-now",
+                "https://b.invalid/login",
+                "https://b.invalid/help/savings-account",
+                "https://b.invalid/hi/credit-card/platinum",
+                "https://b.invalid/",
+        ):
+            self.assertIsNone(checker.pdp_match(url, self.settings), url)
+
+    def test_discover_dedupes_and_orders_by_importance(self):
+        entries = {
+            "https://b.invalid/offers/sale": "2026-12-01",
+            "https://b.invalid/credit-card/platinum/": "2026-12-01",
+            "https://b.invalid/credit-card/platinum": "2026-12-01",
+            "https://b.invalid/blog/how-to-save": "2026-12-01",
+            "https://b.invalid/personal-loan": "2026-12-01",
+        }
+        pdps = checker.discover_pdps(entries, self.settings)
+        self.assertEqual([t for _, t, _ in pdps],
+                         ["Credit Cards", "Personal Loan", "Offers"])
+
+    def test_config_patterns_override_defaults(self):
+        config = {"pdp": {"daily_cap_per_company": 7,
+                          "include_patterns": [
+                              {"page_type": "Widgets",
+                               "pattern": "widget"}],
+                          "exclude_patterns": ["widget-pro"]}}
+        settings = checker.pdp_settings(config)
+        self.assertEqual(settings["daily_cap"], 7)
+        self.assertEqual(
+            checker.pdp_match("https://b.invalid/widget", settings)[0],
+            "Widgets")
+        self.assertIsNone(
+            checker.pdp_match("https://b.invalid/widget-pro", settings))
+        self.assertIsNone(
+            checker.pdp_match("https://b.invalid/credit-card", settings))
+
+
+class TestPdpSitemapDiff(unittest.TestCase):
+    def test_new_pdp_high_non_pdp_ignored(self):
+        old = {"https://b.invalid/credit-card/old": "2026-12-01",
+               "https://b.invalid/blog/old-post": "2026-12-01",
+               "https://b.invalid/savings-account": "2026-12-01"}
+        new = {"https://b.invalid/credit-card/new-metal": "2026-12-16",
+               "https://b.invalid/blog/new-post": "2026-12-16",
+               "https://b.invalid/savings-account": "2026-12-16",
+               "https://b.invalid/branch/new-branch": "2026-12-16"}
+        records, queue = checker.diff_sitemap(
+            COMPANY, old, new, checker.now_utc())
+        by_cat = {(r["category"], r["page_type"], r["importance"])
+                  for r in records}
+        self.assertIn(("New page", "Credit Cards", "High"), by_cat)
+        self.assertIn(("Page removed", "Credit Cards", "Medium"), by_cat)
+        self.assertTrue(any(r["category"].startswith("Page updated")
+                            for r in records))
+        # blog/branch churn produces nothing
+        self.assertFalse(any("blog" in r["url"] or "branch" in r["url"]
+                             for r in records))
+        self.assertEqual({u for u, _ in queue},
+                         {"https://b.invalid/credit-card/new-metal",
+                          "https://b.invalid/savings-account"})
+
+
+class TestPdpSelection(unittest.TestCase):
+    def _pdps(self, n):
+        return [(f"https://b.invalid/credit-card/card-{i}",
+                 "Credit Cards", 0) for i in range(n)]
+
+    def test_all_fit_checked_daily(self):
+        day = datetime(2026, 12, 17, tzinfo=timezone.utc)
+        chosen = checker.select_pdps(self._pdps(10), 150, 3, day)
+        self.assertEqual(len(chosen), 10)
+        self.assertTrue(all(layer == "sitemap-deep"
+                            for _, _, layer in chosen))
+
+    def test_cap_and_weekly_rotation_deterministic(self):
+        pdps = self._pdps(700)
+        monday = datetime(2026, 12, 14, 1, 30, tzinfo=timezone.utc)
+        seen = set()
+        for offset in range(7):
+            day = monday + timedelta(days=offset)
+            chosen = checker.select_pdps(
+                pdps, 100, day.weekday(), day)
+            self.assertLessEqual(len(chosen), 100)
+            # deterministic: same inputs, same selection
+            self.assertEqual(chosen, checker.select_pdps(
+                pdps, 100, day.weekday(), day))
+            seen.update(u for u, _, _ in chosen)
+        # every PDP checked at least once across the week
+        self.assertEqual(seen, {u for u, _, _ in pdps})
+        self.assertEqual(checker.pdp_cycle_days(700, 100), 7)
+        self.assertEqual(checker.pdp_cycle_days(50, 100), 1)
+        self.assertGreater(checker.pdp_cycle_days(2000, 100), 7)
+
+    def test_new_pdp_jumps_queue_within_cap(self):
+        pdps = self._pdps(700)
+        day = datetime(2026, 12, 14, 1, 30, tzinfo=timezone.utc)
+        queue = [("https://b.invalid/credit-card/card-699",
+                  "Credit Cards")]
+        chosen = checker.select_pdps(pdps, 100, 0, day, queue)
+        self.assertEqual(chosen[0],
+                         ("https://b.invalid/credit-card/card-699",
+                          "Credit Cards", "sitemap-deep"))
+        self.assertLessEqual(len(chosen), 100)
+
+
+class TestAlertCapping(unittest.TestCase):
+    def test_fetch_failures_capped_with_summary(self):
+        alerts = [{
+            "company_id": "b", "company": "B", "type": "fetch_failure",
+            "url": f"https://b.invalid/p{i}", "reason": "HTTP 403",
+            "http_status": 403, "consecutive_failures": 1,
+            "detected_at": "2026-12-17T00:00:00Z"} for i in range(12)]
+        alerts.append({
+            "company_id": "b", "company": "B", "type": "no_sitemap",
+            "url": "", "reason": "none",
+            "detected_at": "2026-12-17T00:00:00Z"})
+        capped = checker.cap_alerts(alerts, 5)
+        failures = [a for a in capped if a["type"] == "fetch_failure"]
+        self.assertEqual(len(failures), 6)  # 5 kept + 1 summary
+        summary = [a for a in failures if a.get("suppressed_count")]
+        self.assertEqual(len(summary), 1)
+        self.assertEqual(summary[0]["suppressed_count"], 7)
+        self.assertIn("no_sitemap", {a["type"] for a in capped})
+
+
+class TestPdpFullRun(unittest.TestCase):
+    def test_meta_pdp_fields_and_non_pdp_ignored(self):
+        fd_v1 = (FIXTURES / "fake-bank-fd-v1.html").read_text()
+        sm_v1 = (FIXTURES / "sitemap-v1.xml").read_text()
+        sm_v2 = (FIXTURES / "sitemap-v2.xml").read_text()
+        day1 = datetime(2026, 12, 18, 1, 30, tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp) / "data"
+            pages = {"https://example.invalid/sitemap.xml": sm_v1,
+                     "https://example.invalid/fixed-deposit": fd_v1,
+                     "https://example.invalid/personal-banking/accounts/"
+                     "savings-account": fd_v1,
+                     "https://example.invalid/cards/credit-card/platinum":
+                     fd_v1,
+                     "https://example.invalid/offers/festive-sale": fd_v1}
+            meta = checker.run(fake_config(), data, FakeFetcher(pages),
+                               day1)
+            bank = meta["companies"]["fakebank"]
+            # savings + credit-card + offers PDPs; blog + homepage not PDPs
+            self.assertEqual(bank["pdp_count"], 3)
+            self.assertEqual(bank["pdp_checked"], 3)
+            self.assertEqual(bank["pdp_daily_cap"], 150)
+            self.assertEqual(bank["pdp_rotation_cycle_days"], 1)
+            self.assertEqual(meta["new_changes_this_run"], 0)
+
+            pages["https://example.invalid/sitemap.xml"] = sm_v2
+            pages["https://example.invalid/cards/credit-card/"
+                  "metal-cashback"] = fd_v1
+            meta = checker.run(fake_config(), data, FakeFetcher(pages),
+                               day1 + timedelta(days=1))
+            changes = json.loads((data / "changes.json").read_text())
+            self.assertFalse(any("blog" in c["url"]
+                                 for c in changes["changes"]))
+            self.assertIn(("New page", "Credit Cards"),
+                          {(c["category"], c["page_type"])
+                           for c in changes["changes"]})
