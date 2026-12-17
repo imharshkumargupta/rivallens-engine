@@ -1,0 +1,46 @@
+name: RivalLens daily check
+
+# 01:30 UTC = 07:00 IST — changes are ready before the workday starts.
+# GitHub cron can drift by minutes at busy times; fine for a morning brief.
+on:
+  schedule:
+    - cron: "30 1 * * *"
+  workflow_dispatch: {}   # manual run button (use for the first run)
+
+permissions:
+  contents: write         # only to commit updated data/ back to the repo
+
+concurrency:
+  group: rivallens-daily-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Fixture tests first: if the checker is broken, fail loudly
+      # instead of committing bad data. No network in tests.
+      - name: Run fixture tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Run checker
+        run: python3 checker.py --config config.json --data-dir data
+
+      - name: Commit updated data
+        run: |
+          git config user.name "rivallens-engine[bot]"
+          git config user.email "rivallens-engine[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "data: daily check $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
