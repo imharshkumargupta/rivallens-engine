@@ -5,14 +5,26 @@ RivalLens engine — scheduled competitor page change checker.
 AI Studio is the frontend; this repo is only the engine. A daily GitHub
 Actions run executes this script, which:
 
-  Layer 1  Sitemap watch (whole site): new / removed URLs and lastmod
-           moves, categorised by URL pattern; DA-relevant new pages are
-           queued for a deep diff in the same run.
-  Layer 2  Deep diff on priority pages (Homepage / Savings / Credit
-           Cards / Personal Loan / FD Rates / Offers where verified).
-  Layer 3  Weekly rotation: remaining DA-relevant sitemap URLs are
-           split into 7 deterministic daily batches and deep-diffed, so
-           every DA page is checked at least weekly.
+  Scope is product pages (PDPs) only — Harsh's decision 2026-12-17.
+  Blog / branch / ATM / careers / legal / FAQ / help / apply / login
+  pages are out of scope and never create change records.
+
+  Layer 1  Sitemap watch (PDPs only): PDPs are auto-discovered from
+           each bank's sitemap by URL pattern (config.json "pdp").
+           New / removed / lastmod-moved PDP URLs surface; a new
+           product page is High importance. Non-PDP sitemap churn is
+           ignored completely.
+  Layer 2  Deep diff, daily: configured priority pages first (always,
+           every day), then discovered PDPs up to a per-company daily
+           cap (default 150 deep diffs/company/day including priority
+           pages), ordered by product-category importance. New /
+           lastmod-moved PDPs jump the queue the same run.
+  Layer 3  PDP overflow rotation: if a bank has more PDPs than the
+           daily cap allows, the overflow is split into 7 deterministic
+           weekday buckets, so every PDP is deep-diffed at least
+           weekly (as long as PDP count <= ~7x the daily slots; beyond
+           that the bucket start rotates weekly and the cycle lengthens
+           — see pdp_rotation_cycle_days in meta.json).
 
 Output (committed back to the repo, fetched by the AI Studio app):
   data/changes.json   rolling 90-day change history
@@ -238,28 +250,135 @@ def diff_page(company, page_type, url, old, new, layer, detected_at):
 
 # ------------------------------------------------------------------ sitemaps
 NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-CATEGORY_PATTERNS = [
-    ("Credit Cards", r"credit[-_ ]?card"),
-    ("Personal Loan", r"personal[-_ ]?loan"),
-    ("Savings Account", r"saving"),
-    ("FD / Deposits", r"fixed[-_ ]?deposit|/fd[-/]|deposit"),
-    ("Offers", r"offer|campaign|deal"),
-    ("Blog / Content", r"blog|article|insights|finfirst"),
-    ("Rates", r"interest[-_ ]?rate|/rates"),
-    ("Loans (other)", r"loan"),
-    ("Cards (other)", r"card"),
+
+# ------------------------------------------------------------ PDP discovery
+# Product-page (PDP) scope, decided 2026-12-17: monitor product pages,
+# not the whole site. Patterns live in config.json under "pdp" so they
+# are editable and new banks inherit them; the lists below are the
+# code defaults used when config has no "pdp" section (or a company
+# overrides only part of it). Include patterns are ordered: first
+# match wins and its position is the category-importance rank used to
+# prioritise the daily deep-diff budget.
+DEFAULT_PDP_INCLUDE = [
+    ("Credit Cards", r"credit[-_]?cards?"),
+    ("Personal Loan", r"personal[-_]?loans?"),
+    ("Savings Account", r"savings?[-_]?accounts?|/savings?(/|$)"),
+    ("Current Account", r"current[-_]?accounts?"),
+    ("FD / Deposits",
+     r"fixed[-_]?deposits?|recurring[-_]?deposits?|/fd(/|-|$)|"
+     r"term[-_]?deposits?|/deposits?(/|$)"),
+    ("Home Loan", r"home[-_]?loans?|housing[-_]?loans?|mortgages?"),
+    ("Car / Auto Loan", r"(car|auto|vehicle|two[-_]?wheeler)[-_]?loans?"),
+    ("Gold Loan", r"gold[-_]?loans?"),
+    ("Business / MSME Loan",
+     r"(business|msme|sme|working[-_]?capital|mudra)[-_]?loans?"),
+    ("Education Loan", r"education[-_]?loans?|student[-_]?loans?"),
+    ("Loan Against Property / Securities",
+     r"loan[-_]?against|loans?[-_]?against"),
+    ("Debit Cards", r"debit[-_]?cards?"),
+    ("Prepaid / Forex Cards", r"prepaid[-_]?cards?|forex[-_]?cards?|"
+     r"travel[-_]?cards?|multi[-_]?currency"),
+    ("Rates & Charges",
+     r"interest[-_]?rates?|/rates?(/|-|$)|fees?[-_]?and[-_]?charges|"
+     r"service[-_]?charges|schedule[-_]?of[-_]?charges"),
+    ("Offers", r"/offers?(/|-|$)|campaigns?|/deals?(/|$)"),
+    ("FASTag", r"fastag"),
+    ("Insurance", r"insurance|/life[-_]?cover|health[-_]?cover"),
+    ("Investments / Mutual Funds",
+     r"mutual[-_]?funds?|/investments?(/|$)|demat|trading[-_]?account|"
+     r"wealth|portfolio[-_]?management|nps(/|-|$)"),
+    ("NRI Accounts", r"/nri(/|-|$)|nre[-_]?account|nro[-_]?account|"
+     r"fcnr"),
+    ("Forex / Remittance", r"forex|remittance|money[-_]?transfer|"
+     r"foreign[-_]?exchange"),
+    ("Loans (other)", r"loans?"),
+    ("Cards (other)", r"cards?"),
+    ("Accounts (other)", r"accounts?"),
 ]
-DA_RELEVANT = {"Credit Cards", "Personal Loan", "Savings Account",
-               "FD / Deposits", "Offers", "Rates",
-               "Loans (other)", "Cards (other)"}
+# Exclusions win over inclusions: a credit-card FAQ or an apply page
+# is not a PDP. Language-variant duplicates are also excluded so the
+# daily budget is spent on the canonical (English) product page.
+DEFAULT_PDP_EXCLUDE = [
+    r"blog|article|insights|finfirst|webstor|/news(/|$)|press[-_]?release|"
+    r"media[-_]?centre|media[-_]?center",
+    r"branch|/atm(/|-|$)|locate[-_]?us|find[-_]?us",
+    r"careers?|/jobs?(/|$)|about[-_]?us|/about(/|$)|leadership|"
+    r"investor|annual[-_]?report|/csr(/|$)",
+    r"terms|privacy|legal|disclaimer|policy|policies|grievance|"
+    r"complaint|ombudsman|fair[-_]?practice|code[-_]?of",
+    r"faq|help|support|customer[-_]?care|contact|feedback|"
+    r"service[-_]?request",
+    r"apply|login|log[-_]?in|net[-_]?banking|internet[-_]?banking|"
+    r"mobile[-_]?banking|register|sign[-_]?up|forgot|track[-_]?application",
+    r"calculator|/forms?(/|$)|download|sitemap|/video|podcast|"
+    r"webinar|glossary|/search(/|$)",
+    r"/(hi|hindi|mr|marathi|ta|tamil|te|telugu|bn|bengali|gu|gujarati|"
+    r"kn|kannada|ml|malayalam|pa|punjabi|or|odia|as|assamese)(/|$)",
+]
+DEFAULT_PDP_DAILY_CAP = 150      # deep diffs/company/day, incl. priority
+DEFAULT_ALERT_CAP = 5            # fetch-failure alerts kept/company/run
 
 
-def categorise_url(url: str) -> str:
-    low = url.lower()
-    for name, pat in CATEGORY_PATTERNS:
-        if re.search(pat, low):
-            return name
-    return "Other"
+def pdp_settings(config, company=None):
+    """Merged PDP settings: code defaults <- config["pdp"] <-
+    company["pdp"] (per-bank override). Compiles patterns once."""
+    merged = {}
+    for source in ((config or {}).get("pdp") or {},
+                   (company or {}).get("pdp") or {}):
+        merged.update(source)
+    include = merged.get("include_patterns") or [
+        {"page_type": name, "pattern": pat}
+        for name, pat in DEFAULT_PDP_INCLUDE]
+    exclude = merged.get("exclude_patterns") or DEFAULT_PDP_EXCLUDE
+    return {
+        "daily_cap": int(merged.get("daily_cap_per_company",
+                                    DEFAULT_PDP_DAILY_CAP)),
+        "alert_cap": int(merged.get("alert_cap_per_company",
+                                    DEFAULT_ALERT_CAP)),
+        "include": [(item["page_type"], re.compile(item["pattern"], re.I))
+                    for item in include],
+        "exclude": [re.compile(pat, re.I) for pat in exclude],
+    }
+
+
+def pdp_match(url, settings):
+    """(page_type, rank) if url is a product page, else None.
+    Rank = include-pattern order (lower = more important)."""
+    path = urlparse(url).path.lower()
+    if not path or path == "/":
+        return None  # homepage is a priority page, not a PDP
+    if any(p.search(path) for p in settings["exclude"]):
+        return None
+    for rank, (page_type, pattern) in enumerate(settings["include"]):
+        if pattern.search(path):
+            return page_type, rank
+    return None
+
+
+def is_pdp(url, settings):
+    return pdp_match(url, settings) is not None
+
+
+def categorise_url(url: str, settings=None) -> str:
+    settings = settings or pdp_settings({})
+    match = pdp_match(url, settings)
+    return match[0] if match else "Other"
+
+
+def discover_pdps(entries, settings):
+    """All PDPs in a sitemap inventory, deduped (trailing-slash and
+    fragment variants collapse), sorted by category importance, then
+    shallower/shorter URL first (hub before variant), then URL."""
+    found = {}
+    for url in entries or {}:
+        match = pdp_match(url, settings)
+        if not match:
+            continue
+        key = url.split("#")[0].rstrip("/").lower()
+        if key not in found:
+            found[key] = (url, match[0], match[1])
+    return sorted(found.values(),
+                  key=lambda t: (t[2], t[0].count("/"), len(t[0]), t[0]))
 
 
 def parse_sitemap(xml_text: str):
@@ -277,45 +396,145 @@ def parse_sitemap(xml_text: str):
     return entries, children
 
 
-def diff_sitemap(company, old: dict, new: dict, detected_at):
-    """Returns (records, deep_diff_queue [(url, page_type)])."""
+def diff_sitemap(company, old: dict, new: dict, detected_at,
+                 settings=None):
+    """PDP-only sitemap diff. Returns (records, deep_diff_queue
+    [(url, page_type)]). Non-PDP new/removed/lastmod URLs produce no
+    records and no queue entries — out of scope by design."""
+    settings = settings or pdp_settings({})
     records, queue = [], []
     for url in sorted(set(new) - set(old)):
-        cat = categorise_url(url)
-        da = cat in DA_RELEVANT
+        match = pdp_match(url, settings)
+        if not match:
+            continue
         records.append(make_record(
-            company, cat, url, "sitemap-new", "New page",
-            "High" if da else "Low",
-            f"New {cat} page appeared in sitemap",
-            [], [url], detected_at, extra={"da_relevant": da}))
-        if da:
-            queue.append((url, cat))
+            company, match[0], url, "sitemap-new", "New page", "High",
+            f"New {match[0]} product page appeared in sitemap",
+            [], [url], detected_at, extra={"da_relevant": True}))
+        queue.append((url, match[0]))
     for url in sorted(set(old) - set(new)):
-        cat = categorise_url(url)
-        da = cat in DA_RELEVANT
+        match = pdp_match(url, settings)
+        if not match:
+            continue
         records.append(make_record(
-            company, cat, url, "sitemap-removed", "Page removed",
-            "Medium" if da else "Low",
-            f"{cat} page removed from sitemap (may be retired/redirected)",
-            [url], [], detected_at, extra={"da_relevant": da}))
+            company, match[0], url, "sitemap-removed", "Page removed",
+            "Medium",
+            f"{match[0]} product page removed from sitemap "
+            "(may be retired/redirected)",
+            [url], [], detected_at, extra={"da_relevant": True}))
     for url in sorted(set(old) & set(new)):
         if old[url] and new[url] and old[url] != new[url]:
-            cat = categorise_url(url)
-            if cat in DA_RELEVANT:
-                records.append(make_record(
-                    company, cat, url, "sitemap-lastmod",
-                    "Page updated (lastmod)", "Medium",
-                    f"Sitemap lastmod moved {old[url]} -> {new[url]}; "
-                    "queued for deep diff",
-                    [old[url]], [new[url]], detected_at,
-                    extra={"da_relevant": True}))
-                queue.append((url, cat))
+            match = pdp_match(url, settings)
+            if not match:
+                continue
+            records.append(make_record(
+                company, match[0], url, "sitemap-lastmod",
+                "Page updated (lastmod)", "Medium",
+                f"Sitemap lastmod moved {old[url]} -> {new[url]}; "
+                "queued for deep diff",
+                [old[url]], [new[url]], detected_at,
+                extra={"da_relevant": True}))
+            queue.append((url, match[0]))
     return records, queue
 
 
 def rotation_bucket(url: str) -> int:
     """Deterministic 0-6 bucket so each URL is deep-diffed one day/week."""
     return int(hashlib.sha256(url.encode()).hexdigest()[:8], 16) % 7
+
+
+def select_pdps(pdps, slots, rotation_day, detected_at, priority_queue=()):
+    """Choose today's PDP deep diffs within `slots` (daily cap minus
+    priority pages already checked). pdps = discover_pdps() output,
+    already importance-sorted. priority_queue = new/lastmod PDPs that
+    must be checked today; they take slots first (layer sitemap-deep).
+
+    If everything fits, all PDPs are checked daily (sitemap-deep).
+    On overflow, PDPs are assigned to 7 balanced weekday buckets
+    (stable hash order, dealt round-robin so bucket sizes differ by
+    at most one — a plain hash-mod-7 bucket can overflow the cap and
+    starve its tail). Today's bucket is checked (layer rotation),
+    importance order inside the bucket; leftover slots fill with the
+    most important remaining PDPs (sitemap-deep). If one bucket alone
+    exceeds the slots (PDP count > 7x slots), its start offset rotates
+    by ISO week so no PDP starves — cycle lengthens beyond a week,
+    reported in meta.json.
+    Returns [(url, page_type, layer)]."""
+    if slots <= 0:
+        return []
+    by_url = {url: (url, page_type) for url, page_type, _ in pdps}
+    selected, seen = [], set()
+    for url, page_type in priority_queue:
+        if url not in seen and len(selected) < slots:
+            selected.append((url, page_type, "sitemap-deep"))
+            seen.add(url)
+    remaining = [(u, t) for u, t, _ in pdps if u not in seen]
+    room = slots - len(selected)
+    if room <= 0:
+        return selected
+    if len(remaining) <= room:
+        return selected + [(u, t, "sitemap-deep") for u, t in remaining]
+    dealt = sorted(remaining, key=lambda ut: stable_id(ut[0]))
+    bucket_urls = {u for i, (u, _) in enumerate(dealt)
+                   if i % 7 == rotation_day}
+    bucket = [(u, t) for u, t in remaining if u in bucket_urls]
+    if len(bucket) > room:
+        week = detected_at.astimezone(IST).isocalendar()[1]
+        start = (week * room) % len(bucket)
+        bucket = bucket[start:] + bucket[:start]
+    chosen = bucket[:room]
+    chosen_urls = {u for u, _ in chosen}
+    selected += [(u, t, "rotation") for u, t in chosen]
+    room -= len(chosen)
+    if room > 0:  # bucket smaller than budget: fill by importance
+        for url, page_type in remaining:
+            if room == 0:
+                break
+            if url not in chosen_urls:
+                selected.append((url, page_type, "sitemap-deep"))
+                room -= 1
+    return selected
+
+
+def pdp_cycle_days(pdp_count, slots):
+    """Worst-case days between deep diffs for one PDP at this cap."""
+    if pdp_count <= 0 or slots <= 0:
+        return None
+    if pdp_count <= slots:
+        return 1
+    return 7 * -(-pdp_count // (7 * slots))  # ceil to whole weeks
+
+
+def cap_alerts(alerts, alert_cap):
+    """Keep at most `alert_cap` fetch_failure alerts per company; the
+    rest collapse into one summary alert (same type, plus a
+    suppressed_count field) so meta.json stays readable and the
+    frontend schema is unchanged. Other alert types are never capped.
+    Order preserved, so priority-page failures (appended first) are
+    the ones kept."""
+    out, kept, suppressed = [], {}, {}
+    for alert in alerts:
+        if alert.get("type") == "fetch_failure":
+            cid = alert["company_id"]
+            if kept.get(cid, 0) >= alert_cap:
+                suppressed.setdefault(cid, []).append(alert)
+                continue
+            kept[cid] = kept.get(cid, 0) + 1
+        out.append(alert)
+    for cid, extra in suppressed.items():
+        first = extra[0]
+        out.append({
+            "company_id": cid, "company": first["company"],
+            "type": "fetch_failure", "url": "",
+            "reason": f"{len(extra)} more pages could not be fetched "
+                      f"(alert list capped at {alert_cap} per bank)",
+            "http_status": None,
+            "consecutive_failures": max(
+                a.get("consecutive_failures", 1) for a in extra),
+            "suppressed_count": len(extra),
+            "detected_at": first["detected_at"],
+        })
+    return out
 
 
 # ------------------------------------------------------------------- fetching
@@ -550,8 +769,7 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
     data_dir.mkdir(parents=True, exist_ok=True)
     store = SnapshotStore(data_dir)
     rotation_day = detected_at.astimezone(IST).weekday()  # Mon=0..Sun=6
-    rotation_cap = config.get("rotation_cap_per_company", 80)
-    deep_cap = config.get("deep_diff_cap_per_company", 120)
+    global_settings = pdp_settings(config)
 
     new_records, alerts, bank_status = [], [], {}
 
@@ -565,9 +783,14 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
                   "priority_pages_checked": 0,
                   "priority_pages_failed": 0,
                   "rotation_pages_checked": 0,
+                  "pdp_count": 0, "pdp_checked": 0,
+                  "pdp_attempted": 0, "pdp_failed": 0,
+                  "pdp_daily_cap": 0, "pdp_rotation_cycle_days": None,
                   "changes_found": 0, "baseline_run": False,
                   "missing_slots": company.get("missing_slots", [])}
         bank_status[company["id"]] = status
+        settings = pdp_settings(config, company)
+        status["pdp_daily_cap"] = settings["daily_cap"]
         try:
             # Layer 1: sitemap watch
             entries, used = fetch_sitemap_entries(
@@ -581,7 +804,8 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
                     status["baseline_run"] = True
                 else:
                     recs, queue = diff_sitemap(
-                        company, old_entries, entries, detected_at)
+                        company, old_entries, entries, detected_at,
+                        settings)
                     new_records.extend(recs)
                     status["changes_found"] += len(recs)
                 store.save_sitemap(company["id"], entries, detected_at)
@@ -590,7 +814,8 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
                     "company_id": company["id"], "company": company["name"],
                     "type": "no_sitemap", "url": company.get("website", ""),
                     "reason": "No sitemap configured or discoverable; "
-                              "whole-site watch inactive for this bank",
+                              "PDP discovery inactive for this bank "
+                              "(priority pages only)",
                     "detected_at": iso(detected_at)})
 
             # Layer 2: priority pages (enabled + verified URL only)
@@ -608,36 +833,31 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
                     new_records.append(rec)
                     status["changes_found"] += 1
 
-            # Layer 1 queue: new / lastmod-moved DA pages, same run
-            seen = set(priority_urls)
-            deep_done = 0
-            for url, cat in queue:
-                if url in seen or deep_done >= deep_cap:
+            # Layers 2b/3: discovered PDPs within the daily cap.
+            # Priority pages above always run; they consume cap first.
+            pdps = discover_pdps(entries, settings) if entries else []
+            status["pdp_count"] = len(pdps)
+            slots = max(0, settings["daily_cap"] - len(priority))
+            status["pdp_rotation_cycle_days"] = pdp_cycle_days(
+                len(pdps), slots)
+            queue = [(u, t) for u, t in queue if u not in priority_urls]
+            for url, page_type, layer in select_pdps(
+                    pdps, slots, rotation_day, detected_at, queue):
+                if url in priority_urls:
                     continue
-                seen.add(url)
-                deep_done += 1
-                rec, _ = deep_diff_url(
-                    company, cat, url, "sitemap-deep", fetcher, store,
+                rec, ok = deep_diff_url(
+                    company, page_type, url, layer, fetcher, store,
                     detected_at, alerts)
+                status["pdp_attempted"] += 1
+                if ok:
+                    status["pdp_checked"] += 1
+                    if layer == "rotation":
+                        status["rotation_pages_checked"] += 1
+                else:
+                    status["pdp_failed"] += 1
                 if rec:
                     new_records.append(rec)
                     status["changes_found"] += 1
-
-            # Layer 3: weekly rotation over remaining DA-relevant URLs
-            if entries:
-                rotation = [u for u in sorted(entries)
-                            if u not in seen
-                            and categorise_url(u) in DA_RELEVANT
-                            and rotation_bucket(u) == rotation_day]
-                for url in rotation[:rotation_cap]:
-                    rec, ok = deep_diff_url(
-                        company, categorise_url(url), url, "rotation",
-                        fetcher, store, detected_at, alerts)
-                    if ok:
-                        status["rotation_pages_checked"] += 1
-                    if rec:
-                        new_records.append(rec)
-                        status["changes_found"] += 1
         except Exception as e:  # one bank must never crash the run
             alerts.append({
                 "company_id": company["id"], "company": company["name"],
@@ -669,6 +889,7 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
         "changes": merged,
     }, indent=1))
 
+    alerts = cap_alerts(alerts, global_settings["alert_cap"])
     meta = {
         "schema_version": SCHEMA_VERSION,
         "last_run_at": iso(detected_at),

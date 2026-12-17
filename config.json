@@ -1,1 +1,530 @@
-{"_note":"Seed config, verified 17 Dec 2026 (see tracked-urls research). Only URLs verified from official-domain search results are listed; nothing is guessed. priority_pages with enabled=false are proxies/candidates (FAQ pages, old-domain URLs, date-stamped PDFs, variant pages) kept for curation — the checker skips them. missing_slots lists page types with no verified URL yet. Offers has no stable hub at any bank: offers coverage comes from sitemap watch + homepage diff. Adding a company = add one object to companies[]. Set is_my_company on exactly one.","companies":[{"id":"idfc-first","is_my_company":true,"missing_slots":["Savings Account (main landing)","FD Rates (HTML page)","Offers (no stable hub)"],"name":"IDFC FIRST Bank","priority_pages":[{"enabled":true,"page_type":"Homepage","url":"https://www.idfcfirst.bank.in/","verified":"opened 17 Dec 2026, clean extractable text"},{"enabled":true,"page_type":"Credit Cards","url":"https://www.idfcfirst.bank.in/credit-card","verified":"official-domain search result"},{"enabled":true,"page_type":"Personal Loan","url":"https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/higher-limit","verified":"official-domain search result"},{"enabled":false,"page_type":"Savings Account","url":"https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/quantum-plus-savings-account","verified":"variant page; main savings landing to confirm on first live run"},{"enabled":false,"page_type":"FD Rates","url":"https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/interest-rate/Interest-Rates-on-Retail-Deposits-12th-December-2026.pdf","verified":"date-stamped rate PDF; filename breaks on revision — find HTML FD page"}],"sitemaps":["https://www.idfcfirst.bank.in/sitemap-index.xml"],"website":"https://www.idfcfirst.bank.in/"},{"id":"hdfc","is_my_company":false,"missing_slots":["Savings Account (.bank.in)","Credit Cards (.bank.in)","Personal Loan (.bank.in)","Offers (no stable hub)"],"name":"HDFC Bank","priority_pages":[{"enabled":true,"page_type":"Homepage","url":"https://www.hdfc.bank.in/","verified":"official-domain search result"},{"enabled":true,"page_type":"FD Rates","url":"https://www.hdfc.bank.in/interest-rates","verified":"official-domain search result, FD rates shown eff. 16 Dec 2026"},{"enabled":false,"page_type":"Savings Account","url":"https://www.hdfcbank.com/personal/products/accounts-and-deposits/savings-accounts/regular-savings-account","verified":"old domain; confirm .bank.in canonical on first live run"},{"enabled":false,"page_type":"Credit Cards","url":"https://www.hdfcbank.com/personal/pay/cards/credit-cards","verified":"old domain; confirm .bank.in canonical"},{"enabled":false,"page_type":"Personal Loan","url":"http://www.hdfcbank.com/personal/products/loans/personal-loans/personal-loan","verified":"old domain; confirm .bank.in canonical"}],"sitemaps":["http://hdfc.bank.in/sitemap.xml"],"website":"https://www.hdfc.bank.in/"},{"_sitemap_note":"Only HTML sitemap found (https://www.icici.bank.in/sitemap); XML sitemap unverified — checker will try robots.txt discovery on first run.","id":"icici","is_my_company":false,"missing_slots":["Savings Account (main landing)","Credit Cards (listing)","Offers (no stable hub)","XML sitemap"],"name":"ICICI Bank","priority_pages":[{"enabled":true,"page_type":"Homepage","url":"https://www.icici.bank.in/","verified":"official-domain search result"},{"enabled":true,"page_type":"FD Rates","url":"https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates","verified":"official-domain search result"},{"enabled":true,"page_type":"Personal Loan","url":"https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-interest-rates","verified":"official-domain search result (rates page)"},{"enabled":false,"page_type":"Savings Account","url":"https://www.icici.bank.in/personal-banking/accounts/savings-account/savings-account-faqs","verified":"FAQ proxy; main landing to confirm"},{"enabled":false,"page_type":"Credit Cards","url":"https://www.icici.bank.in/personal-banking/cards/credit-card/faqs","verified":"FAQ proxy; listing page to confirm"}],"sitemaps":[],"website":"https://www.icici.bank.in/"},{"_sitemap_note":"Non-standard sitemap path from robots.txt (third-party quote); verify on first run. SBI product pages barely surface in search — weakest coverage; manual curation likely needed.","id":"sbi","is_my_company":false,"missing_slots":["Savings Account","Credit Cards","Personal Loan","FD Rates","Offers (no stable hub)"],"name":"SBI","priority_pages":[{"enabled":true,"page_type":"Homepage","url":"https://sbi.bank.in/","verified":"official-domain search result"}],"sitemaps":["https://sbi.bank.in/webfiles/uploads/files_2526/sitemap.xml"],"website":"https://sbi.bank.in/"},{"id":"axis","is_my_company":false,"missing_slots":["Savings Account (.bank.in)","Personal Loan (.bank.in)","Offers (no stable hub)"],"name":"Axis Bank","priority_pages":[{"enabled":true,"page_type":"Homepage","url":"https://www.axis.bank.in/","verified":"official-domain search result"},{"enabled":true,"page_type":"FD Rates","url":"https://www.axis.bank.in/deposits/fixed-deposits/fd-interest-rates","verified":"official-domain search result"},{"enabled":true,"page_type":"Credit Cards","url":"https://www.axis.bank.in/cards/credit-card","verified":"official-domain search result (CTA tracking param stripped)"},{"enabled":false,"page_type":"Savings Account","url":"https://www.axisbank.com/accounts/savings-account","verified":"old domain; confirm .bank.in canonical"},{"enabled":false,"page_type":"Personal Loan","url":"https://www.axisbank.com/loans/personal-loan","verified":"old domain; confirm .bank.in canonical"}],"sitemaps":["https://www.axis.bank.in/sitemap.xml"],"website":"https://www.axis.bank.in/"},{"id":"kotak","is_my_company":false,"missing_slots":["Personal Loan (product page)","FD Rates (clean page)","Offers (seasonal campaigns only, no stable hub)"],"name":"Kotak Mahindra Bank","priority_pages":[{"enabled":true,"page_type":"Homepage","url":"https://www.kotak.bank.in/en/home.html","verified":"official-domain search result"},{"enabled":true,"page_type":"Savings Account","url":"https://www.kotak.bank.in/en/personal-banking/accounts/savings-account.html","verified":"official-domain search result"},{"enabled":true,"page_type":"Credit Cards","url":"https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html","verified":"official-domain search result"},{"enabled":false,"page_type":"Personal Loan","url":"https://www.kotak.bank.in/en/get-help/personal-loan.html","verified":"help-page proxy; product page to confirm"},{"enabled":false,"page_type":"FD Rates","url":"https://www.kotak.bank.in/bank/mailers/intrates/get_all_variable_data_latest.php?section=NRO_Term_Deposit","verified":"machine-readable rates endpoint, section-specific; clean FD page to confirm"}],"sitemaps":["https://www.kotak.bank.in/sitemap-index.xml"],"website":"https://www.kotak.bank.in/en/home.html"},{"_sitemap_note":"Old-domain sitemap (third-party audit); confirm .bank.in equivalent on first run — redirect-change alert will flag it.","id":"indusind","is_my_company":false,"missing_slots":["Homepage (true homepage)","Offers (no stable hub)"],"name":"IndusInd Bank","priority_pages":[{"enabled":true,"page_type":"Savings Account","url":"https://bank.indusind.bank.in/in/en/personal/accounts/saving-account.html","verified":"official-domain search result"},{"enabled":true,"page_type":"Credit Cards","url":"https://www.indusind.bank.in/in/en/personal/cards/credit-card.html","verified":"official-domain search result"},{"enabled":true,"page_type":"FD Rates","url":"https://bank.indusind.bank.in/in/en/personal/rates.html","verified":"official-domain search result (full rates page)"},{"enabled":true,"page_type":"Personal Loan","url":"https://www.indusind.bank.in/in/en/personal/loans/personal-loan-interest-rate.html","verified":"official-domain search result (rates page)"},{"enabled":false,"page_type":"Homepage","url":"https://www.indusind.bank.in/in/en/personal/product.html","verified":"product hub substitute; true homepage to confirm"}],"sitemaps":["https://www.indusind.com/sitemap.xml"],"website":"https://www.indusind.bank.in/in/en/personal/product.html"},{"_sitemap_note":"XML sitemap unverified — checker will try robots.txt discovery on first run.","id":"yes-bank","is_my_company":false,"missing_slots":["Homepage","Savings Account (main landing)","Credit Cards (listing)","Personal Loan","FD Rates (HTML page)","Offers (no stable hub)","XML sitemap"],"name":"Yes Bank","priority_pages":[{"enabled":false,"page_type":"Savings Account","url":"https://www.yes.bank.in/personal-banking/yes-individual/savings-account/regular-sa-pro-plus","verified":"variant page; main landing to confirm"},{"enabled":false,"page_type":"Credit Cards","url":"https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card","verified":"variant page; listing to confirm"},{"enabled":false,"page_type":"FD Rates","url":"https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT13C66A7E18434B48BC40248F6202F4A4/native/allratesandcharges_pdf.pdf?download","verified":"rates PDF with opaque asset ID; may break — find HTML page"}],"sitemaps":[],"website":"https://www.yes.bank.in/"},{"_sitemap_note":"XML sitemap unverified — checker will try robots.txt discovery on first run.","id":"au-small-finance","is_my_company":false,"missing_slots":["Savings Account","Credit Cards","Personal Loan","FD Rates (HTML page)","Offers (no stable hub)","XML sitemap"],"name":"AU Small Finance Bank","priority_pages":[{"enabled":true,"page_type":"Homepage","url":"https://www.au.bank.in/","verified":"official-domain search result"},{"enabled":false,"page_type":"FD Rates","url":"https://au.bank.in/notice-board-language/rates-at-a-quick-glance/English.pdf","verified":"rates-at-a-glance PDF; HTML page to confirm"}],"sitemaps":[],"website":"https://www.au.bank.in/"},{"_sitemap_note":"Only HTML sitemap found (https://www.federal.bank.in/site-map); XML unverified — checker will try robots.txt discovery on first run.","id":"federal","is_my_company":false,"missing_slots":["Homepage (true homepage)","Credit Cards (listing)","Offers (no stable hub)","XML sitemap"],"name":"Federal Bank","priority_pages":[{"enabled":true,"page_type":"Personal Loan","url":"https://www.federal.bank.in/digital-personal-loans","verified":"official-domain search result"},{"enabled":true,"page_type":"FD Rates","url":"https://www.federal.bank.in/deposit-rate","verified":"official-domain search result"},{"enabled":true,"page_type":"Savings Account","url":"https://www.federal.bank.in/savings-rate","verified":"official-domain search result (savings rate page)"},{"enabled":false,"page_type":"Credit Cards","url":"https://www.federal.bank.in/visa-imperio-credit-card","verified":"variant page; listing to confirm"},{"enabled":false,"page_type":"Homepage","url":"https://www.federal.bank.in/personal-banking","verified":"personal-banking hub substitute; true homepage to confirm"}],"sitemaps":[],"website":"https://www.federal.bank.in/personal-banking"}],"deep_diff_cap_per_company":120,"rotation_cap_per_company":80,"schema_version":1}
+{
+  "_note": "PDP-focused scope (Harsh, 17 Dec 2026): product pages are enough for now. PDPs are auto-discovered from each bank's sitemap using the pdp patterns below; blog/branch/ATM/careers/legal/FAQ/help/apply/login pages never surface. priority_pages are always deep-diffed daily and count toward the daily cap; only URLs verified from official-domain search results are listed, nothing is guessed. priority_pages with enabled=false are proxies/candidates kept for curation \u2014 the checker skips them. missing_slots lists priority page types with no verified URL yet (PDP discovery may still cover the product). Adding a company = add one object to companies[]; it inherits the pdp patterns and caps. A company may override any pdp key with its own \"pdp\" object. Set is_my_company on exactly one.",
+  "schema_version": 1,
+  "pdp": {
+    "_note": "daily_cap_per_company counts ALL deep diffs that day (priority pages first, then PDPs by category importance; overflow rotates weekly). alert_cap_per_company caps fetch_failure alerts per bank per run, remainder summarised. include_patterns are ordered by importance (first match wins); exclude_patterns always win. Edit patterns here \u2014 no code change needed.",
+    "daily_cap_per_company": 150,
+    "alert_cap_per_company": 5,
+    "include_patterns": [
+      {
+        "page_type": "Credit Cards",
+        "pattern": "credit[-_]?cards?"
+      },
+      {
+        "page_type": "Personal Loan",
+        "pattern": "personal[-_]?loans?"
+      },
+      {
+        "page_type": "Savings Account",
+        "pattern": "savings?[-_]?accounts?|/savings?(/|$)"
+      },
+      {
+        "page_type": "Current Account",
+        "pattern": "current[-_]?accounts?"
+      },
+      {
+        "page_type": "FD / Deposits",
+        "pattern": "fixed[-_]?deposits?|recurring[-_]?deposits?|/fd(/|-|$)|term[-_]?deposits?|/deposits?(/|$)"
+      },
+      {
+        "page_type": "Home Loan",
+        "pattern": "home[-_]?loans?|housing[-_]?loans?|mortgages?"
+      },
+      {
+        "page_type": "Car / Auto Loan",
+        "pattern": "(car|auto|vehicle|two[-_]?wheeler)[-_]?loans?"
+      },
+      {
+        "page_type": "Gold Loan",
+        "pattern": "gold[-_]?loans?"
+      },
+      {
+        "page_type": "Business / MSME Loan",
+        "pattern": "(business|msme|sme|working[-_]?capital|mudra)[-_]?loans?"
+      },
+      {
+        "page_type": "Education Loan",
+        "pattern": "education[-_]?loans?|student[-_]?loans?"
+      },
+      {
+        "page_type": "Loan Against Property / Securities",
+        "pattern": "loan[-_]?against|loans?[-_]?against"
+      },
+      {
+        "page_type": "Debit Cards",
+        "pattern": "debit[-_]?cards?"
+      },
+      {
+        "page_type": "Prepaid / Forex Cards",
+        "pattern": "prepaid[-_]?cards?|forex[-_]?cards?|travel[-_]?cards?|multi[-_]?currency"
+      },
+      {
+        "page_type": "Rates & Charges",
+        "pattern": "interest[-_]?rates?|/rates?(/|-|$)|fees?[-_]?and[-_]?charges|service[-_]?charges|schedule[-_]?of[-_]?charges"
+      },
+      {
+        "page_type": "Offers",
+        "pattern": "/offers?(/|-|$)|campaigns?|/deals?(/|$)"
+      },
+      {
+        "page_type": "FASTag",
+        "pattern": "fastag"
+      },
+      {
+        "page_type": "Insurance",
+        "pattern": "insurance|/life[-_]?cover|health[-_]?cover"
+      },
+      {
+        "page_type": "Investments / Mutual Funds",
+        "pattern": "mutual[-_]?funds?|/investments?(/|$)|demat|trading[-_]?account|wealth|portfolio[-_]?management|nps(/|-|$)"
+      },
+      {
+        "page_type": "NRI Accounts",
+        "pattern": "/nri(/|-|$)|nre[-_]?account|nro[-_]?account|fcnr"
+      },
+      {
+        "page_type": "Forex / Remittance",
+        "pattern": "forex|remittance|money[-_]?transfer|foreign[-_]?exchange"
+      },
+      {
+        "page_type": "Loans (other)",
+        "pattern": "loans?"
+      },
+      {
+        "page_type": "Cards (other)",
+        "pattern": "cards?"
+      },
+      {
+        "page_type": "Accounts (other)",
+        "pattern": "accounts?"
+      }
+    ],
+    "exclude_patterns": [
+      "blog|article|insights|finfirst|webstor|/news(/|$)|press[-_]?release|media[-_]?centre|media[-_]?center",
+      "branch|/atm(/|-|$)|locate[-_]?us|find[-_]?us",
+      "careers?|/jobs?(/|$)|about[-_]?us|/about(/|$)|leadership|investor|annual[-_]?report|/csr(/|$)",
+      "terms|privacy|legal|disclaimer|policy|policies|grievance|complaint|ombudsman|fair[-_]?practice|code[-_]?of",
+      "faq|help|support|customer[-_]?care|contact|feedback|service[-_]?request",
+      "apply|login|log[-_]?in|net[-_]?banking|internet[-_]?banking|mobile[-_]?banking|register|sign[-_]?up|forgot|track[-_]?application",
+      "calculator|/forms?(/|$)|download|sitemap|/video|podcast|webinar|glossary|/search(/|$)",
+      "/(hi|hindi|mr|marathi|ta|tamil|te|telugu|bn|bengali|gu|gujarati|kn|kannada|ml|malayalam|pa|punjabi|or|odia|as|assamese)(/|$)"
+    ]
+  },
+  "companies": [
+    {
+      "id": "idfc-first",
+      "is_my_company": true,
+      "missing_slots": [
+        "Savings Account (main landing)",
+        "FD Rates (HTML page)",
+        "Offers (no stable hub)"
+      ],
+      "name": "IDFC FIRST Bank",
+      "priority_pages": [
+        {
+          "enabled": true,
+          "page_type": "Homepage",
+          "url": "https://www.idfcfirst.bank.in/",
+          "verified": "opened 17 Dec 2026, clean extractable text"
+        },
+        {
+          "enabled": true,
+          "page_type": "Credit Cards",
+          "url": "https://www.idfcfirst.bank.in/credit-card",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": true,
+          "page_type": "Personal Loan",
+          "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/higher-limit",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": false,
+          "page_type": "Savings Account",
+          "url": "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/quantum-plus-savings-account",
+          "verified": "variant page; main savings landing to confirm on first live run"
+        },
+        {
+          "enabled": false,
+          "page_type": "FD Rates",
+          "url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/interest-rate/Interest-Rates-on-Retail-Deposits-12th-December-2026.pdf",
+          "verified": "date-stamped rate PDF; filename breaks on revision \u2014 find HTML FD page"
+        }
+      ],
+      "sitemaps": [
+        "https://www.idfcfirst.bank.in/sitemap-index.xml"
+      ],
+      "website": "https://www.idfcfirst.bank.in/"
+    },
+    {
+      "id": "hdfc",
+      "is_my_company": false,
+      "missing_slots": [
+        "Savings Account (.bank.in)",
+        "Credit Cards (.bank.in)",
+        "Personal Loan (.bank.in)",
+        "Offers (no stable hub)"
+      ],
+      "name": "HDFC Bank",
+      "priority_pages": [
+        {
+          "enabled": true,
+          "page_type": "Homepage",
+          "url": "https://www.hdfc.bank.in/",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": true,
+          "page_type": "FD Rates",
+          "url": "https://www.hdfc.bank.in/interest-rates",
+          "verified": "official-domain search result, FD rates shown eff. 16 Dec 2026"
+        },
+        {
+          "enabled": false,
+          "page_type": "Savings Account",
+          "url": "https://www.hdfcbank.com/personal/products/accounts-and-deposits/savings-accounts/regular-savings-account",
+          "verified": "old domain; confirm .bank.in canonical on first live run"
+        },
+        {
+          "enabled": false,
+          "page_type": "Credit Cards",
+          "url": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
+          "verified": "old domain; confirm .bank.in canonical"
+        },
+        {
+          "enabled": false,
+          "page_type": "Personal Loan",
+          "url": "http://www.hdfcbank.com/personal/products/loans/personal-loans/personal-loan",
+          "verified": "old domain; confirm .bank.in canonical"
+        }
+      ],
+      "sitemaps": [
+        "http://hdfc.bank.in/sitemap.xml"
+      ],
+      "website": "https://www.hdfc.bank.in/"
+    },
+    {
+      "_sitemap_note": "Only HTML sitemap found (https://www.icici.bank.in/sitemap); XML sitemap unverified \u2014 checker will try robots.txt discovery on first run.",
+      "id": "icici",
+      "is_my_company": false,
+      "missing_slots": [
+        "Savings Account (main landing)",
+        "Credit Cards (listing)",
+        "Offers (no stable hub)",
+        "XML sitemap"
+      ],
+      "name": "ICICI Bank",
+      "priority_pages": [
+        {
+          "enabled": true,
+          "page_type": "Homepage",
+          "url": "https://www.icici.bank.in/",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": true,
+          "page_type": "FD Rates",
+          "url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": true,
+          "page_type": "Personal Loan",
+          "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-interest-rates",
+          "verified": "official-domain search result (rates page)"
+        },
+        {
+          "enabled": false,
+          "page_type": "Savings Account",
+          "url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/savings-account-faqs",
+          "verified": "FAQ proxy; main landing to confirm"
+        },
+        {
+          "enabled": false,
+          "page_type": "Credit Cards",
+          "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/faqs",
+          "verified": "FAQ proxy; listing page to confirm"
+        }
+      ],
+      "sitemaps": [],
+      "website": "https://www.icici.bank.in/"
+    },
+    {
+      "_sitemap_note": "Non-standard sitemap path from robots.txt (third-party quote); verify on first run. SBI product pages barely surface in search \u2014 weakest coverage; manual curation likely needed.",
+      "id": "sbi",
+      "is_my_company": false,
+      "missing_slots": [
+        "Savings Account",
+        "Credit Cards",
+        "Personal Loan",
+        "FD Rates",
+        "Offers (no stable hub)"
+      ],
+      "name": "SBI",
+      "priority_pages": [
+        {
+          "enabled": true,
+          "page_type": "Homepage",
+          "url": "https://sbi.bank.in/",
+          "verified": "official-domain search result"
+        }
+      ],
+      "sitemaps": [
+        "https://sbi.bank.in/webfiles/uploads/files_2526/sitemap.xml"
+      ],
+      "website": "https://sbi.bank.in/"
+    },
+    {
+      "id": "axis",
+      "is_my_company": false,
+      "missing_slots": [
+        "Savings Account (.bank.in)",
+        "Personal Loan (.bank.in)",
+        "Offers (no stable hub)"
+      ],
+      "name": "Axis Bank",
+      "priority_pages": [
+        {
+          "enabled": true,
+          "page_type": "Homepage",
+          "url": "https://www.axis.bank.in/",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": true,
+          "page_type": "FD Rates",
+          "url": "https://www.axis.bank.in/deposits/fixed-deposits/fd-interest-rates",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": true,
+          "page_type": "Credit Cards",
+          "url": "https://www.axis.bank.in/cards/credit-card",
+          "verified": "official-domain search result (CTA tracking param stripped)"
+        },
+        {
+          "enabled": false,
+          "page_type": "Savings Account",
+          "url": "https://www.axisbank.com/accounts/savings-account",
+          "verified": "old domain; confirm .bank.in canonical"
+        },
+        {
+          "enabled": false,
+          "page_type": "Personal Loan",
+          "url": "https://www.axisbank.com/loans/personal-loan",
+          "verified": "old domain; confirm .bank.in canonical"
+        }
+      ],
+      "sitemaps": [
+        "https://www.axis.bank.in/sitemap.xml"
+      ],
+      "website": "https://www.axis.bank.in/"
+    },
+    {
+      "id": "kotak",
+      "is_my_company": false,
+      "missing_slots": [
+        "Personal Loan (product page)",
+        "FD Rates (clean page)",
+        "Offers (seasonal campaigns only, no stable hub)"
+      ],
+      "name": "Kotak Mahindra Bank",
+      "priority_pages": [
+        {
+          "enabled": true,
+          "page_type": "Homepage",
+          "url": "https://www.kotak.bank.in/en/home.html",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": true,
+          "page_type": "Savings Account",
+          "url": "https://www.kotak.bank.in/en/personal-banking/accounts/savings-account.html",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": true,
+          "page_type": "Credit Cards",
+          "url": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": false,
+          "page_type": "Personal Loan",
+          "url": "https://www.kotak.bank.in/en/get-help/personal-loan.html",
+          "verified": "help-page proxy; product page to confirm"
+        },
+        {
+          "enabled": false,
+          "page_type": "FD Rates",
+          "url": "https://www.kotak.bank.in/bank/mailers/intrates/get_all_variable_data_latest.php?section=NRO_Term_Deposit",
+          "verified": "machine-readable rates endpoint, section-specific; clean FD page to confirm"
+        }
+      ],
+      "sitemaps": [
+        "https://www.kotak.bank.in/sitemap-index.xml"
+      ],
+      "website": "https://www.kotak.bank.in/en/home.html"
+    },
+    {
+      "_sitemap_note": "Old-domain sitemap (third-party audit); confirm .bank.in equivalent on first run \u2014 redirect-change alert will flag it.",
+      "id": "indusind",
+      "is_my_company": false,
+      "missing_slots": [
+        "Homepage (true homepage)",
+        "Offers (no stable hub)"
+      ],
+      "name": "IndusInd Bank",
+      "priority_pages": [
+        {
+          "enabled": true,
+          "page_type": "Savings Account",
+          "url": "https://bank.indusind.bank.in/in/en/personal/accounts/saving-account.html",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": true,
+          "page_type": "Credit Cards",
+          "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card.html",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": true,
+          "page_type": "FD Rates",
+          "url": "https://bank.indusind.bank.in/in/en/personal/rates.html",
+          "verified": "official-domain search result (full rates page)"
+        },
+        {
+          "enabled": true,
+          "page_type": "Personal Loan",
+          "url": "https://www.indusind.bank.in/in/en/personal/loans/personal-loan-interest-rate.html",
+          "verified": "official-domain search result (rates page)"
+        },
+        {
+          "enabled": false,
+          "page_type": "Homepage",
+          "url": "https://www.indusind.bank.in/in/en/personal/product.html",
+          "verified": "product hub substitute; true homepage to confirm"
+        }
+      ],
+      "sitemaps": [
+        "https://www.indusind.com/sitemap.xml"
+      ],
+      "website": "https://www.indusind.bank.in/in/en/personal/product.html"
+    },
+    {
+      "_sitemap_note": "XML sitemap unverified \u2014 checker will try robots.txt discovery on first run.",
+      "id": "yes-bank",
+      "is_my_company": false,
+      "missing_slots": [
+        "Homepage",
+        "Savings Account (main landing)",
+        "Credit Cards (listing)",
+        "Personal Loan",
+        "FD Rates (HTML page)",
+        "Offers (no stable hub)",
+        "XML sitemap"
+      ],
+      "name": "Yes Bank",
+      "priority_pages": [
+        {
+          "enabled": false,
+          "page_type": "Savings Account",
+          "url": "https://www.yes.bank.in/personal-banking/yes-individual/savings-account/regular-sa-pro-plus",
+          "verified": "variant page; main landing to confirm"
+        },
+        {
+          "enabled": false,
+          "page_type": "Credit Cards",
+          "url": "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards/select-credit-card",
+          "verified": "variant page; listing to confirm"
+        },
+        {
+          "enabled": false,
+          "page_type": "FD Rates",
+          "url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT13C66A7E18434B48BC40248F6202F4A4/native/allratesandcharges_pdf.pdf?download",
+          "verified": "rates PDF with opaque asset ID; may break \u2014 find HTML page"
+        }
+      ],
+      "sitemaps": [],
+      "website": "https://www.yes.bank.in/"
+    },
+    {
+      "_sitemap_note": "XML sitemap unverified \u2014 checker will try robots.txt discovery on first run.",
+      "id": "au-small-finance",
+      "is_my_company": false,
+      "missing_slots": [
+        "Savings Account",
+        "Credit Cards",
+        "Personal Loan",
+        "FD Rates (HTML page)",
+        "Offers (no stable hub)",
+        "XML sitemap"
+      ],
+      "name": "AU Small Finance Bank",
+      "priority_pages": [
+        {
+          "enabled": true,
+          "page_type": "Homepage",
+          "url": "https://www.au.bank.in/",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": false,
+          "page_type": "FD Rates",
+          "url": "https://au.bank.in/notice-board-language/rates-at-a-quick-glance/English.pdf",
+          "verified": "rates-at-a-glance PDF; HTML page to confirm"
+        }
+      ],
+      "sitemaps": [],
+      "website": "https://www.au.bank.in/"
+    },
+    {
+      "_sitemap_note": "Only HTML sitemap found (https://www.federal.bank.in/site-map); XML unverified \u2014 checker will try robots.txt discovery on first run.",
+      "id": "federal",
+      "is_my_company": false,
+      "missing_slots": [
+        "Homepage (true homepage)",
+        "Credit Cards (listing)",
+        "Offers (no stable hub)",
+        "XML sitemap"
+      ],
+      "name": "Federal Bank",
+      "priority_pages": [
+        {
+          "enabled": true,
+          "page_type": "Personal Loan",
+          "url": "https://www.federal.bank.in/digital-personal-loans",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": true,
+          "page_type": "FD Rates",
+          "url": "https://www.federal.bank.in/deposit-rate",
+          "verified": "official-domain search result"
+        },
+        {
+          "enabled": true,
+          "page_type": "Savings Account",
+          "url": "https://www.federal.bank.in/savings-rate",
+          "verified": "official-domain search result (savings rate page)"
+        },
+        {
+          "enabled": false,
+          "page_type": "Credit Cards",
+          "url": "https://www.federal.bank.in/visa-imperio-credit-card",
+          "verified": "variant page; listing to confirm"
+        },
+        {
+          "enabled": false,
+          "page_type": "Homepage",
+          "url": "https://www.federal.bank.in/personal-banking",
+          "verified": "personal-banking hub substitute; true homepage to confirm"
+        }
+      ],
+      "sitemaps": [],
+      "website": "https://www.federal.bank.in/personal-banking"
+    }
+  ]
+}

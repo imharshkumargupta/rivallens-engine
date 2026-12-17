@@ -7,19 +7,33 @@ AI Studio cannot run scheduled jobs, so the checking lives here.
 
 ## Whiteboard flow
 
+Scope is **product pages (PDPs) only** (decided 17 Dec 2026: all-pages
+coverage is not needed; PDPs are enough for now). Blog, branch/ATM,
+careers, about/legal, FAQ/help, apply and login pages are out of scope
+and never create change records.
+
 ```
 GitHub Actions (free, daily 07:00 IST + manual button)
         │
         ▼
-checker.py ── Layer 1: sitemap watch (whole site)
-        │       new / removed pages + lastmod moves, categorised
-        │       (cards / loans / savings / FD / offers / blog …)
-        ├── Layer 2: deep diff on priority pages
-        │       Homepage, Savings, Credit Cards, Personal Loan,
-        │       FD Rates (verified URLs only, see config.json)
-        └── Layer 3: weekly rotation
-                remaining DA-relevant pages deep-diffed in
-                7 daily batches — every DA page checked weekly
+checker.py ── Layer 1: PDP discovery + sitemap watch (PDPs only)
+        │       PDPs auto-discovered from each bank's sitemap by URL
+        │       pattern (config.json "pdp": cards, loans, savings /
+        │       current accounts, FD/RD, rates & charges, offers,
+        │       FASTag, insurance, investments, NRI, forex …).
+        │       New / removed / lastmod-moved PDPs surface; a new
+        │       product page is High importance. Non-PDP sitemap
+        │       churn is ignored.
+        ├── Layer 2: daily deep diff, capped
+        │       configured priority pages first (always, daily),
+        │       then PDPs by category importance, up to
+        │       150 deep diffs/company/day in total. New and
+        │       lastmod-moved PDPs jump the queue the same run.
+        └── Layer 3: PDP overflow rotation
+                PDPs beyond the daily cap are split into 7 balanced
+                weekday buckets — every PDP deep-diffed at least
+                weekly while PDP count <= ~7x the daily slots
+                (meta.json reports pdp_rotation_cycle_days)
         │
         ▼  commits results back to this repo
 data/changes.json   rolling 90-day change history  ──┐
@@ -51,9 +65,11 @@ stop getting data.
 ## Zero cost
 
 GitHub Actions on a public repo is free with unlimited minutes; this
-job runs a few minutes a day. Storage is JSON in the repo. No database,
-no hosting bill, no API keys. The only "cost" is politeness: ~100
-requests/day spread across 10 banks.
+job runs a few minutes a day (longer on the first PDP run, which
+baselines up to 150 pages/bank). Storage is JSON in the repo. No
+database, no hosting bill, no API keys. The only "cost" is
+politeness: at most ~150 page fetches/bank/day plus sitemaps, with a
+2-second gap per host.
 
 ## Adding a company or page
 
@@ -69,7 +85,13 @@ Edit `config.json` — no code change needed.
   `enabled: false` and a note in `verified`, so the gap stays visible.
 - **Missing coverage:** list page types with no verified URL in
   `missing_slots`. The frontend shows these honestly instead of
-  pretending coverage is complete.
+  pretending coverage is complete. PDP discovery may still cover the
+  product via sitemap even when no priority URL is curated.
+- **PDP patterns/caps:** edit the `pdp` section of `config.json`
+  (include patterns ordered by importance, exclude patterns always
+  win, `daily_cap_per_company`, `alert_cap_per_company`). New banks
+  inherit these; a company may override any key with its own `pdp`
+  object. No code change needed.
 
 The first run after adding a company/page establishes a baseline
 snapshot and reports no change for it. Changes appear from the next
@@ -90,22 +112,31 @@ run onward. That is correct behaviour.
    automated fetches. The checker records this per bank in
    `data/meta.json` (`alerts`, `priority_pages_failed`) and keeps
    going — a blocked bank shows as blocked, never as "no changes".
-   Fallbacks per bank: sitemap-only watch, fewer pages, manual URL
-   curation.
+   Fallbacks per bank: priority-pages-only watch, fewer pages, manual
+   URL curation. Blocked banks stay blocked — no bypass attempts.
 2. **`lastmod` is unreliable.** Some CMSs stamp every URL with the
-   same date, some never update it. Layer 3 rotation exists for this:
-   worst case a deep-page change surfaces within a week; priority and
-   new-page changes surface the same day.
+   same date, some never update it. PDP deep diffs do not rely on it:
+   PDPs within the daily cap are diffed every day, overflow PDPs at
+   least weekly; priority and new-product-page changes surface the
+   same day.
 3. **JS-rendered content is invisible.** The extractor reads server
    HTML. If a bank renders rates via JavaScript/API calls, the diff
    sees the shell only. Tracked PDFs are hash-checked instead
    ("Rates document updated"), which catches new rate sheets.
 4. **Offers have no stable page** at any tracked bank (verified
-   Dec 2026). Offers coverage comes from sitemap watch (new
-   offer/campaign URLs) + homepage diff.
+   Dec 2026). Offers coverage comes from PDP discovery (new
+   offer/campaign PDPs in the sitemap) + homepage diff.
 5. **Coverage gaps are real.** Seed config has 23 enabled priority
-   pages across 10 banks; SBI and Yes Bank are thinnest. See
-   `missing_slots` per company in `config.json` / `meta.json`.
+   pages across 10 banks; SBI and Yes Bank are thinnest, and banks
+   whose sitemap/robots block us (Kotak, AU, Yes on the first run)
+   get priority-pages-only coverage at best — no PDP discovery.
+   `meta.json` reports `pdp_count` / `pdp_checked` per bank so the
+   gap is visible, never hidden. See also `missing_slots`.
+8. **PDP patterns are URL heuristics.** A product page whose URL
+   contains no product keyword will be missed until a pattern or a
+   curated priority page covers it; a non-product page matching a
+   keyword (and no exclusion) will be tracked. Tune patterns in
+   `config.json` as banks' URL schemes are observed.
 6. **GitHub cron drifts** by minutes and scheduled workflows pause
    after 60 days without repo activity — daily data commits keep it
    alive. Fine for a morning brief, not real-time alerting.

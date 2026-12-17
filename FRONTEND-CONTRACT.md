@@ -4,6 +4,14 @@ How the Google AI Studio app consumes this engine's data. The app must
 fetch **real data only** — when data is missing or stale, show that
 honestly. Never fall back to demo/mock changes.
 
+**Scope: product pages (PDPs) only** (decided 2026-12-17). The engine
+auto-discovers PDPs from each bank's sitemap (cards, loans, accounts,
+deposits, rates & charges, offers, FASTag, insurance, investments,
+NRI, forex) and deep-diffs them daily within a per-bank cap, plus
+configured priority pages. Blog/branch/ATM/careers/legal/FAQ/help/
+apply/login pages are out of scope: their changes never appear in
+`changes.json`, and "no changes" means no *product-page* changes.
+
 ## URLs to fetch
 
 Replace `<OWNER>` and `<REPO>` with the GitHub owner and repo name
@@ -43,17 +51,17 @@ Each change record:
 | `company_id` | string | Config ID, e.g. `hdfc`, `idfc-first`. |
 | `company` | string | Display name, e.g. `HDFC Bank`. |
 | `is_my_company` | bool | True for IDFC FIRST (pin/filter "Mine"). |
-| `page_type` | string | `Homepage`, `Savings Account`, `Credit Cards`, `Personal Loan`, `FD Rates`, `Offers`, `Rates`, `Blog / Content`, `Other`, … |
+| `page_type` | string | PDP category: `Credit Cards`, `Personal Loan`, `Savings Account`, `Current Account`, `FD / Deposits`, `Home Loan`, `Debit Cards`, `Rates & Charges`, `Offers`, `FASTag`, `Insurance`, `Investments / Mutual Funds`, `NRI Accounts`, … plus `Homepage` / `FD Rates` for configured priority pages |
 | `url` | string | The page that changed. Link out to it. |
 | `detected_at` | string | ISO 8601 UTC. **All time filtering uses this.** |
-| `source_layer` | string | `priority` (deep diff), `sitemap-new`, `sitemap-removed`, `sitemap-lastmod`, `sitemap-deep`, `rotation`. |
+| `source_layer` | string | `priority` (configured page, daily deep diff), `sitemap-new` / `sitemap-removed` / `sitemap-lastmod` (PDP sitemap watch), `sitemap-deep` (PDP deep diff within daily cap, incl. new/lastmod PDPs same run), `rotation` (overflow PDP deep diff on its weekday bucket). |
 | `category` | string | `Rate change`, `Offer change`, `Fee / eligibility change`, `CTA / journey change`, `Headline / positioning change`, `Content change`, `New page`, `Page removed`, `Page updated (lastmod)`, `Redirect changed`, `Rates document updated`. |
 | `importance` | string | `High` / `Medium` / `Low`. Default feed: hide Low. |
 | `summary` | string | One-line rule-based summary. Show as-is. |
 | `before` | string[] | Removed text lines (max 6), or `[old_url]`/`[old_lastmod]`. May be empty. |
 | `after` | string[] | Added text lines (max 6), or `[new_url]`/`[new_lastmod]`. May be empty. |
 | `title_before` / `title_after` | string | Only on deep-diff records. |
-| `da_relevant` | bool | Only on sitemap records. |
+| `da_relevant` | bool | Only on sitemap records; always `true` now (only PDPs surface). Kept for compatibility. |
 | `status` | string | Always `new` from the engine. Reviewed/owner state is frontend-local (localStorage) — the engine does not persist it. |
 
 ### Time-period filter (1 day / 7 days / 1 month)
@@ -90,6 +98,12 @@ this period" (plus the last-run time), not demo data.
       "priority_pages_checked": 2,
       "priority_pages_failed": 0,
       "rotation_pages_checked": 57,
+      "pdp_count": 132,              // PDPs discovered in sitemap
+      "pdp_checked": 118,            // PDPs successfully deep-diffed this run
+      "pdp_attempted": 121,
+      "pdp_failed": 3,
+      "pdp_daily_cap": 150,          // deep-diff budget incl. priority pages
+      "pdp_rotation_cycle_days": 1,  // 1 = every PDP daily; 7 = weekly; null = no PDPs
       "changes_found": 1,
       "baseline_run": false,
       "missing_slots": ["Offers (no stable hub)", "..."]
@@ -106,6 +120,7 @@ this period" (plus the last-run time), not demo data.
       "reason": "HTTP 403 Forbidden",
       "http_status": 403,            // fetch_failure only, may be null
       "consecutive_failures": 2,     // fetch_failure only
+      "suppressed_count": 7,         // only on the capped-alerts summary entry
       "detected_at": "2026-12-19T01:31:04Z"
     }
   ]
@@ -125,11 +140,18 @@ this period" (plus the last-run time), not demo data.
    changes, and remove all demo data + "Demo / sample data" labels
    once wired to this contract.
 4. **Per-bank coverage:** in the Companies view, show each bank's
-   `sitemap_entry_count`, priority pages checked/failed, and
-   `missing_slots`. A bank with failures or alerts must look
-   degraded/blocked — not identical to a bank with no changes.
+   `pdp_count` / `pdp_checked` (product pages discovered vs checked),
+   priority pages checked/failed, and `missing_slots`. A bank with
+   `pdp_count: 0` has no PDP discovery (blocked sitemap/robots) — it
+   must look degraded/blocked, not identical to a bank with no
+   changes. `pdp_rotation_cycle_days > 1` means overflow PDPs are
+   checked on rotation, not daily; say so if you show coverage depth.
 5. **Alerts:** surface `alerts` somewhere visible (e.g. a coverage /
    engine-health section). A blocked bank is information, not noise.
+   Fetch-failure alerts are capped per bank per run (default 5); the
+   remainder collapse into one `fetch_failure` entry with
+   `suppressed_count` and an empty `url` — render it as a summary
+   line, not a page link.
 6. **Baseline runs:** on the first run `baseline_run` is true and
    zero changes is expected. If the whole history is empty but
    `last_run_at` is set, say "Baseline established — changes will
