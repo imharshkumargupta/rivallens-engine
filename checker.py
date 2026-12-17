@@ -29,6 +29,9 @@ Actions run executes this script, which:
 Output (committed back to the repo, fetched by the AI Studio app):
   data/changes.json   rolling 90-day change history
   data/meta.json      last run, per-bank coverage/status, alerts
+  data/pdps.json      PDP catalogue per bank (url, category, title,
+                      last checked/change) for the side-by-side
+                      page-comparison view
   data/snapshots/     last snapshot per page + sitemap inventories
 
 Rules: public pages only, robots.txt respected, per-host rate limiting,
@@ -317,6 +320,7 @@ DEFAULT_PDP_EXCLUDE = [
 ]
 DEFAULT_PDP_DAILY_CAP = 150      # deep diffs/company/day, incl. priority
 DEFAULT_ALERT_CAP = 5            # fetch-failure alerts kept/company/run
+DEFAULT_CATALOGUE_CAP = 300      # PDPs listed/company in pdps.json
 
 
 def pdp_settings(config, company=None):
@@ -335,6 +339,8 @@ def pdp_settings(config, company=None):
                                     DEFAULT_PDP_DAILY_CAP)),
         "alert_cap": int(merged.get("alert_cap_per_company",
                                     DEFAULT_ALERT_CAP)),
+        "catalogue_cap": int(merged.get("catalogue_cap_per_company",
+                                        DEFAULT_CATALOGUE_CAP)),
         "include": [(item["page_type"], re.compile(item["pattern"], re.I))
                     for item in include],
         "exclude": [re.compile(pat, re.I) for pat in exclude],
@@ -537,6 +543,99 @@ def cap_alerts(alerts, alert_cap):
     return out
 
 
+# ------------------------------------------------------------- PDP catalogue
+def coverage_status(status):
+    """Same rules the frontend uses: covered = sitemap read and no
+    priority page failed; blocked = no sitemap and no priority page
+    could be checked; anything in between is partial."""
+    if (status.get("sitemap_entry_count", 0) > 0
+            and status.get("priority_pages_failed", 0) == 0):
+        return "covered"
+    if (status.get("sitemap_entry_count", 0) == 0
+            and status.get("priority_pages_checked", 0) == 0):
+        return "blocked"
+    return "partial"
+
+
+def build_pdps_catalogue(companies, bank_status, catalogue_inputs,
+                         store, history, detected_at):
+    """data/pdps.json content: per-bank PDP catalogue for the
+    ChannelLens-style side-by-side comparison view.
+
+    catalogue_inputs[company_id] = {"priority": [(url, page_type)],
+    "pdps": discover_pdps() output, "catalogue_cap": int}. Priority
+    pages are always listed first (even for blocked banks, with null
+    title/last_checked, so the UI can show them as blocked with a
+    link), then discovered PDPs in category-importance order, capped
+    per company with total_pdp_count/truncated kept honest. Titles
+    and last_checked_at come from snapshot index metadata (falling
+    back to the snapshot file's title for older snapshots);
+    last_change_at/change_count_30d come from the merged history."""
+    change_stats = {}
+    cutoff_30d = detected_at - timedelta(days=30)
+    for rec in history:
+        key = (rec.get("company_id"), rec.get("url"))
+        when = _parse_ts(rec.get("detected_at"))
+        stats = change_stats.setdefault(
+            key, {"last_change_at": None, "change_count_30d": 0})
+        if (stats["last_change_at"] is None
+                or when > _parse_ts(stats["last_change_at"])):
+            stats["last_change_at"] = rec["detected_at"]
+        if when >= cutoff_30d:
+            stats["change_count_30d"] += 1
+
+    out = {}
+    for company in companies:
+        if not company.get("enabled", True):
+            continue
+        cid = company["id"]
+        inputs = catalogue_inputs.get(cid, {})
+        cap = int(inputs.get("catalogue_cap", DEFAULT_CATALOGUE_CAP))
+        index = store.load_index(cid)
+        entries, seen = [], set()
+        # Priority first; if a priority page is also a discovered PDP,
+        # keep the PDP category so the comparison view groups it with
+        # its product peers.
+        pdp_category = {url: page_type
+                        for url, page_type, _ in inputs.get("pdps", [])}
+        ordered = [(url, pdp_category.get(url, page_type), True)
+                   for url, page_type in inputs.get("priority", [])]
+        ordered += [(url, page_type, False)
+                    for url, page_type, _ in inputs.get("pdps", [])]
+        for url, category, is_priority in ordered:
+            key = url.split("#")[0].rstrip("/").lower()
+            if key in seen:
+                continue
+            seen.add(key)
+            meta = index.get(url) or {}
+            title = meta.get("title") or None
+            if title is None and meta:
+                # Snapshot from before titles were kept in the index.
+                snap, _ = store.load_page(cid, url)
+                title = (snap or {}).get("title") or None
+            stats = change_stats.get((cid, url), {})
+            entries.append({
+                "url": url,
+                "category": category,
+                "title": title,
+                "is_priority": is_priority,
+                "last_checked_at": meta.get("last_checked_at"),
+                "last_change_at": stats.get("last_change_at"),
+                "change_count_30d": stats.get("change_count_30d", 0),
+            })
+        out[cid] = {
+            "company": company["name"],
+            "is_my_company": bool(company.get("is_my_company")),
+            "coverage_status": coverage_status(bank_status.get(cid, {})),
+            "total_pdp_count": len(entries),
+            "truncated": len(entries) > cap,
+            "pdps": entries[:cap],
+        }
+    return {"schema_version": SCHEMA_VERSION,
+            "generated_at": iso(detected_at),
+            "companies": out}
+
+
 # ------------------------------------------------------------------- fetching
 class FetchError(Exception):
     def __init__(self, url, reason, status=None):
@@ -727,8 +826,12 @@ def deep_diff_url(company, page_type, url, layer, fetcher, store,
         else:
             record = diff_page(company, page_type, url, old_snap, snap,
                                layer, detected_at)
+    # Title lives in the snapshot (extract) and is mirrored into the
+    # index metadata so pdps.json can list it without extra fetches
+    # or reading every snapshot file. PDFs have no title -> None.
     store.save_page(company["id"], url, snap, {
         "page_type": page_type, "final_url": final_url,
+        "title": snap.get("title") or None,
         "last_checked_at": iso(detected_at), "consecutive_failures": 0,
         "baseline": old_snap is None,
     })
@@ -772,6 +875,7 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
     global_settings = pdp_settings(config)
 
     new_records, alerts, bank_status = [], [], {}
+    catalogue_inputs = {}
 
     for company in config["companies"]:
         if not company.get("enabled", True):
@@ -791,6 +895,15 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
         bank_status[company["id"]] = status
         settings = pdp_settings(config, company)
         status["pdp_daily_cap"] = settings["daily_cap"]
+        # Catalogue inputs start with configured priority pages so
+        # even a fully blocked bank lists them in pdps.json.
+        catalogue_inputs[company["id"]] = {
+            "priority": [(p["url"], p["page_type"])
+                         for p in company.get("priority_pages", [])
+                         if p.get("enabled", True) and p.get("url")],
+            "pdps": [],
+            "catalogue_cap": settings["catalogue_cap"],
+        }
         try:
             # Layer 1: sitemap watch
             entries, used = fetch_sitemap_entries(
@@ -836,6 +949,7 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
             # Layers 2b/3: discovered PDPs within the daily cap.
             # Priority pages above always run; they consume cap first.
             pdps = discover_pdps(entries, settings) if entries else []
+            catalogue_inputs[company["id"]]["pdps"] = pdps
             status["pdp_count"] = len(pdps)
             slots = max(0, settings["daily_cap"] - len(priority))
             status["pdp_rotation_cycle_days"] = pdp_cycle_days(
@@ -888,6 +1002,11 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
         "change_count": len(merged),
         "changes": merged,
     }, indent=1))
+
+    catalogue = build_pdps_catalogue(
+        config["companies"], bank_status, catalogue_inputs, store,
+        merged, detected_at)
+    (data_dir / "pdps.json").write_text(json.dumps(catalogue, indent=1))
 
     alerts = cap_alerts(alerts, global_settings["alert_cap"])
     meta = {

@@ -20,6 +20,7 @@ Replace `<OWNER>` and `<REPO>` with the GitHub owner and repo name
 ```
 https://raw.githubusercontent.com/<OWNER>/<REPO>/main/data/changes.json
 https://raw.githubusercontent.com/<OWNER>/<REPO>/main/data/meta.json
+https://raw.githubusercontent.com/<OWNER>/<REPO>/main/data/pdps.json
 ```
 
 Notes:
@@ -28,7 +29,8 @@ Notes:
   Never embed a GitHub token in the frontend.
 - raw.githubusercontent.com caches for ~5 minutes. Append a cache
   buster if needed: `?t=<current epoch minutes>`.
-- Fetch both files on app load. `meta.json` is small; use it for the
+- Fetch `changes.json` + `meta.json` on app load; fetch `pdps.json`
+  for the comparison view. `meta.json` is small; use it for the
   freshness banner and coverage display even if `changes.json` fails.
 
 ## data/changes.json
@@ -126,6 +128,82 @@ this period" (plus the last-run time), not demo data.
   ]
 }
 ```
+
+## data/pdps.json — PDP catalogue for the comparison view
+
+The organic/DA team wants to see how competitor product pages *look*,
+not just change facts. `pdps.json` is the catalogue behind a
+ChannelLens-style side-by-side comparison: pick a category, see one
+column per bank with that bank's product pages in the category.
+
+```jsonc
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-19T01:31:04Z",  // null before first run
+  "companies": {
+    "idfc-first": {
+      "company": "IDFC FIRST Bank",
+      "is_my_company": true,
+      "coverage_status": "covered",   // covered | partial | blocked
+      "total_pdp_count": 132,          // priority + discovered, deduped
+      "truncated": false,              // true if list hit the cap (300)
+      "pdps": [                        // priority first, then category importance
+        {
+          "url": "https://www.idfcfirst.bank.in/credit-card",
+          "category": "Credit Cards",  // same vocabulary as page_type
+          "title": "Credit Cards | IDFC FIRST Bank",  // <title> if fetched, else null
+          "is_priority": true,
+          "last_checked_at": "2026-12-19T01:31:04Z",  // ISO UTC or null
+          "last_change_at": "2026-12-18T01:31:04Z",   // ISO UTC or null
+          "change_count_30d": 2
+        }
+      ]
+    }
+    // … one entry per enabled company, keyed by company_id
+  }
+}
+```
+
+Rules and semantics:
+
+- `coverage_status` uses the same rules as the Companies view:
+  `covered` = sitemap read and no priority page failed; `blocked` =
+  no sitemap and no priority page could be checked; else `partial`.
+- Configured priority pages are listed even for blocked banks
+  (`title: null`, `last_checked_at: null`) so the UI can show them
+  as blocked with a link out — never hide a blocked bank's column.
+- The list is capped per company (default 300, priority first, then
+  category importance). If `truncated` is true, say "showing 300 of
+  `total_pdp_count`" — don't imply the list is complete.
+- `title` is the page `<title>` captured at last successful fetch;
+  `null` means never fetched (blocked, overflow rotation not yet
+  reached, or a PDF). Show the URL/category instead — never invent
+  a title.
+- `last_change_at` / `change_count_30d` derive from the 90-day
+  change history in `changes.json`; `null`/`0` means no recorded
+  change, which on a young baseline is expected, not proof the page
+  never changes.
+
+### Comparison view guidance
+
+- Category selector first (Credit Cards, Personal Loan, Savings
+  Account, … — derive the list from the data, ordered by the
+  engine's category importance as they appear in `pdps`), then one
+  column per bank, **IDFC FIRST (`is_my_company`) pinned first**.
+  Each column lists that bank's PDPs in the selected category:
+  title (or URL), priority badge, last checked, last change +
+  30-day change count, link out to the live page.
+- A bank with no PDPs in the category shows an honest empty column
+  ("No Credit Cards pages discovered" / "Blocked — pages could not
+  be checked" using `coverage_status`), not a missing column.
+- **Thumbnails are best-effort and frontend-side.** The engine does
+  not capture screenshots. The frontend may use a public screenshot
+  service or the page's `og:image`, but must label thumbnails as
+  previews that may be stale/blocked, degrade gracefully when they
+  fail to load, and always link out to the live page as the source
+  of truth. Never present a thumbnail as the engine's own capture.
+- If `generated_at` is null, the catalogue has not been generated
+  yet: show "Engine has not run yet" for the comparison view too.
 
 ## How the frontend must present this (honesty rules)
 

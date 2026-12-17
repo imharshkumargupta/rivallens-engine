@@ -38,7 +38,9 @@ checker.py ── Layer 1: PDP discovery + sitemap watch (PDPs only)
         ▼  commits results back to this repo
 data/changes.json   rolling 90-day change history  ──┐
 data/meta.json      last run, per-bank status, alerts ├─► AI Studio app
-data/snapshots/     last snapshot per page           ──┘   fetches these
+data/pdps.json      PDP catalogue per bank (url,       │   fetches these
+                    category, title, last change)     │
+data/snapshots/     last snapshot per page           ──┘
 ```
 
 Classification is rule-based (rate % change → High, new offer language
@@ -49,7 +51,9 @@ gap per host; honest User-Agent (`RivalLensBot/1.0`).
 
 ## ⚠️ This repo must be PUBLIC
 
-The AI Studio frontend fetches `data/changes.json` and `data/meta.json`
+The AI Studio frontend fetches `data/changes.json`, `data/meta.json`
+and `data/pdps.json` (the per-bank product-page catalogue behind the
+side-by-side comparison view; see `FRONTEND-CONTRACT.md`)
 from the repo's raw URL with no login. That only works if the repo is
 public (a private repo would need a GitHub token embedded in the
 frontend, which anyone could extract — never do that).

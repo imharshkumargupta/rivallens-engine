@@ -2,9 +2,10 @@
   "_note": "PDP-focused scope (Harsh, 17 Dec 2026): product pages are enough for now. PDPs are auto-discovered from each bank's sitemap using the pdp patterns below; blog/branch/ATM/careers/legal/FAQ/help/apply/login pages never surface. priority_pages are always deep-diffed daily and count toward the daily cap; only URLs verified from official-domain search results are listed, nothing is guessed. priority_pages with enabled=false are proxies/candidates kept for curation \u2014 the checker skips them. missing_slots lists priority page types with no verified URL yet (PDP discovery may still cover the product). Adding a company = add one object to companies[]; it inherits the pdp patterns and caps. A company may override any pdp key with its own \"pdp\" object. Set is_my_company on exactly one.",
   "schema_version": 1,
   "pdp": {
-    "_note": "daily_cap_per_company counts ALL deep diffs that day (priority pages first, then PDPs by category importance; overflow rotates weekly). alert_cap_per_company caps fetch_failure alerts per bank per run, remainder summarised. include_patterns are ordered by importance (first match wins); exclude_patterns always win. Edit patterns here \u2014 no code change needed.",
+    "_note": "daily_cap_per_company counts ALL deep diffs that day (priority pages first, then PDPs by category importance; overflow rotates weekly). alert_cap_per_company caps fetch_failure alerts per bank per run, remainder summarised. catalogue_cap_per_company caps PDPs listed per bank in data/pdps.json (priority pages first, then category importance; total_pdp_count/truncated stay honest). include_patterns are ordered by importance (first match wins); exclude_patterns always win. Edit patterns here \u2014 no code change needed.",
     "daily_cap_per_company": 150,
     "alert_cap_per_company": 5,
+    "catalogue_cap_per_company": 300,
     "include_patterns": [
       {
         "page_type": "Credit Cards",
