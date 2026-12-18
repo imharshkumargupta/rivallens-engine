@@ -1,7 +1,902 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T03:22:38.284562Z",
+ "generated_at": "2026-12-18T07:01:38.067691Z",
  "history_days": 90,
- "change_count": 0,
- "changes": []
+ "change_count": 42,
+ "changes": [
+  {
+   "id": "f0da5411fb0ad580",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Homepage",
+   "url": "https://www.idfcfirst.bank.in/",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "priority",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "\"I would like to express my sincere gratitude to Mr. Shivam Shukla, Operations Manager, for his exceptional support and dedication...\" Arvinder Singh Bhatiya",
+    "\"Heartfelt thanks to the entire Ludhiana Team of IDFC FIRST Bank, especially Mr. Ravi Kumar....\" Sourav Kumar",
+    "\"Dear Karamvir Singh Sir, Customer Name: Makwana Natwarbhai I am writing to express my sincere gratitude for your exceptional support....\" Makwana Natwarbhai",
+    "\"Excellent service by jitendra Tiwari and Dhrumil at virar branch. Very helpful, quick response and polite behavior...\" Manoj Kadam",
+    "\"I had a wonderful experience with IDFC FIRST Bank, thanks to Mr. Tushar Punia. He was extremely helpful, professional...\" Nilesh Chaurasiya",
+    "\"I would like to extend my sincere thanks to Mr. Avinash Khale for handing over the property papers on time...\" Kalpesh Dathiya"
+   ],
+   "after": [
+    "\"Very good and hassle free app for account opening. Wonder...\" Pradeep Reddy",
+    "\"I would like to express my sincere appreciation for the excellent supp...\" Amit Kumar Dixit",
+    "\"I would like to sincerely appreciate Mr. Shivam Shukla for the quick ...\" Pramesh Kumar Dubey",
+    "\"I would like to sincerely appreciate Mr. Shivam Shukla for his exceptional...\" Atul Bhatia",
+    "\"I, Birendra Singh Yadav, would like to express my sincere appreciation for Mr...\" Birendra Singh Yadav",
+    "\"I would like to express my appreciation to Ms Gowthami for the prompt...\" Rakesh Reddy"
+   ],
+   "status": "new",
+   "title_before": "IDFC FIRST Bank - Personal Banking, Loans, Accounts, Cards, Investment | IDFC FIRST Bank",
+   "title_after": "IDFC FIRST Bank - Personal Banking, Loans, Accounts, Cards, Investment | IDFC FIRST Bank"
+  },
+  {
+   "id": "dc772264dfc191bb",
+   "company_id": "hdfc",
+   "company": "HDFC Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://www.hdfc.bank.in/interest-rates",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: ['6.15%', '6.40%', '6.55%', '7.05%'] -> ['7.35%', '7.53%']",
+   "before": [
+    "Applicable from 10",
+    "6.40%",
+    "6.55%",
+    "7.05%",
+    "6.15%",
+    "16th DECEMBER, 2026"
+   ],
+   "after": [
+    "Applicable from 18",
+    "18th DECEMBER, 2026",
+    ">= 500 crore to < 1000",
+    ">= 1000 crore",
+    "7.35%",
+    "7.53%"
+   ],
+   "status": "new",
+   "title_before": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank",
+   "title_after": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank"
+  },
+  {
+   "id": "259d6b64bc5739c6",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Home Loan",
+   "url": "https://www.icici.bank.in/personal-banking/loans/home-loan/pre-approved-home-loan",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-new",
+   "category": "New page",
+   "importance": "High",
+   "summary": "New Home Loan product page appeared in sitemap",
+   "before": [],
+   "after": [
+    "https://www.icici.bank.in/personal-banking/loans/home-loan/pre-approved-home-loan"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "66a4fafea599d0bf",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.icici.bank.in/nri-banking/accounts/family-banking",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-12-15 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-12-15"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "92328a70d6917658",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.icici.bank.in/nri-banking/accounts/nri-select-banking",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-12-15 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-12-15"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "b95a796aac6a09d7",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/nri-banking/deposits",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-11-30 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-11-30"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "27956d8615c3b2c6",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/nri-banking/deposits/fcnr-fd/fcnr-interest-rates",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-11-02 -> 2026-12-16; queued for deep diff",
+   "before": [
+    "2026-11-02"
+   ],
+   "after": [
+    "2026-12-16"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "7240e5779de93b45",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/nri-banking/deposits/fixed-deposit",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-12-10 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-12-10"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "683964a37e8be329",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/nri-banking/deposits/fixed-deposit/fd-interest-rates",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-12-16 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-12-16"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "3138ffd37a7b0933",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/nri-banking/deposits/recurring-deposits/rd-interest-rates",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-12-10 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-12-10"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "515a421b02fb5ed4",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/nri-banking/deposits/rfc/rfc-interest-rates",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-12-07 -> 2026-12-16; queued for deep diff",
+   "before": [
+    "2026-12-07"
+   ],
+   "after": [
+    "2026-12-16"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "01da47bee9578dc9",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.icici.bank.in/nri-banking/loans/home-improvement-loan",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-09-30 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-09-30"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "5b2b9d83b3fbf81f",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.icici.bank.in/nri-banking/money-transfer/all-tnc",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-02-16 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-02-16"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "5d6e00d23ae1d3cc",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.icici.bank.in/nri-banking/money-transfer/fx-retail",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-08-18 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-08-18"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "982447ff83550219",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.icici.bank.in/nri-banking/money-transfer/money-transfer-rates",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-12-16 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-12-16"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "529a6bfc3581fa0f",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.icici.bank.in/nri-banking/money-transfer/wire-transfer/currency",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-02-19 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-02-19"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "f56d7372498e2581",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Insurance",
+   "url": "https://www.icici.bank.in/nri-banking/nri-insurance/nri-general-insurance",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-07-27 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-07-27"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "a2c703442a71d898",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.icici.bank.in/nri-banking/nri-services",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-10-17 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-10-17"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "799e434cff416616",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.icici.bank.in/nri-banking/service-channels",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-04-17 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-04-17"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "3a778f73fe1a6161",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.icici.bank.in/nri-banking/update-kyc",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-06-04 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-06-04"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "619fbb0da2b3ac91",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/personal-banking/deposits",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-12-16 -> 2026-12-17; queued for deep diff",
+   "before": [
+    "2026-12-16"
+   ],
+   "after": [
+    "2026-12-17"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "621a786e9cb2a1ff",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Home Loan",
+   "url": "https://www.icici.bank.in/personal-banking/loans/home-loan/balance-transfer",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-10-15 -> 2026-12-11; queued for deep diff",
+   "before": [
+    "2026-10-15"
+   ],
+   "after": [
+    "2026-12-11"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "1da6faab76b67a44",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Forex / Remittance",
+   "url": "https://www.icici.bank.in/personal-banking/payments/money-transfer/charges-limits-timings",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-06-20 -> 2026-12-11; queued for deep diff",
+   "before": [
+    "2026-06-20"
+   ],
+   "after": [
+    "2026-12-11"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "9e06d605effffa89",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Forex / Remittance",
+   "url": "https://www.icici.bank.in/personal-banking/payments/money-transfer/neft",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-11-12 -> 2026-12-09; queued for deep diff",
+   "before": [
+    "2026-11-12"
+   ],
+   "after": [
+    "2026-12-09"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "ce16b3cbad7f6ca6",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Forex / Remittance",
+   "url": "https://www.icici.bank.in/personal-banking/payments/money-transfer/rtgs",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-lastmod",
+   "category": "Page updated (lastmod)",
+   "importance": "Medium",
+   "summary": "Sitemap lastmod moved 2026-07-17 -> 2026-12-10; queued for deep diff",
+   "before": [
+    "2026-07-17"
+   ],
+   "after": [
+    "2026-12-10"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "77e22d353a9f55ae",
+   "company_id": "sbi",
+   "company": "SBI",
+   "is_my_company": false,
+   "page_type": "Homepage",
+   "url": "https://sbi.bank.in/",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "priority",
+   "category": "CTA / journey change",
+   "importance": "Medium",
+   "summary": "CTA changed: ['APPLY NOW'] -> []",
+   "before": [
+    "Disclaimer",
+    "The contents have been translated from English version using indigenously developed AI capabilities (Bhashini). In case of any ambiguity or doubt, users are advised to refer to the English contents for clarity. The information, material, advice, suggestions, illustrations, notifications, circulars etc. are collectively stated \"the content\" in this website. If the said content contains any mistakes, omissions, inaccuracies and typographical errors, etc. SBI assumes no responsibility thereof. SBI makes no warranty or representation regarding any content provided through this website and disclaims its liabilities in respect thereof. Any action on your part on the basis of the said content is at your own risk and responsibility. SBI reserves its right to correct any part of the said content at any time as and when required at its sole discretion. The content of this website shall not be displayed or printed in any form in part or whole without the prior written approval of SBI (State Bank of India).",
+    "As the translated content here is AI generated, we request for suggestions for improvement of the content.",
+    "SBI - Loans, Accounts, Cards, Investment, Deposits, Net Banking - Personal Banking",
+    "Home_Page_Carousel_Personal",
+    "Interest Rates"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "SBI - Loans, Accounts, Cards, Investment, Deposits, Net Banking - Personal Banking",
+   "title_after": "Request Rejected"
+  },
+  {
+   "id": "c6cb77c0bc5fd5ef",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://www.axis.bank.in/deposits/fixed-deposits/fd-interest-rates",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "priority",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "*Applicable for 16th",
+    "244 Views"
+   ],
+   "after": [
+    "*Applicable for 18th",
+    "279 Views"
+   ],
+   "status": "new",
+   "title_before": "FD Interest Rates - Check Fixed Deposit Interest Rates (Dec 2026) | Axis Bank",
+   "title_after": "FD Interest Rates - Check Fixed Deposit Interest Rates (Dec 2026) | Axis Bank"
+  },
+  {
+   "id": "5b5a9d1d4fe70129",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://www.federal.bank.in/deposit-rate",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "priority",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=cae352e0-0bf6-4923-8e29-dd03d9743f1b&ssb=93068392253&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fdeposit-rate&ssi=22e3efc6-e42i-49e7-8578-e5736bce4f5f&ssk=botmanager_support@radware.com&ssm=06389983352650082108596889489176&ssn=385e145123efba03bbf0d6dc153d6473e3df91f12cfa-3b4a-4a1c-99cb59&sso=c3a5ebf0-32b39c6d3069b14f39bccc0eff952599ee19854fe2790502&ssp=91090266491797507513179752368481227&ssq=95371607836883760828678368676837962815416&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA5MWYxMmNmYS0zYjRhLTRhMWMtOWJmMC0zMmIzOWM2ZDMwNjkxLTE3OTc1NzgzNjg2MDEwLTAwMTg3NTBjNTliNzZiMmRhYTgxMCIsInV6bXgiOiI3ZmMwMDA4NWI4NzY4YS04ZTE5LTQ0NGYtOGQ4Yy1jNTkzZmU5MDA5YTMxLTE3OTc1NzgzNjg2MDEwLTAxMjg2M2JmZDhjM2NlOTBlZTgxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0= (was https://validate.perfdrive.com/?ssa=ccdd8b6b-10dc-4cbc-9895-8e3eb8e607f8&ssb=44689360151&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fdeposit-rate&ssi=f7ea8fb2-e42i-4423-b2c7-486a28ad933e&ssk=botmanager_support@radware.com&ssm=06406391192775259102022727316628&ssn=1fdd2bccf74b60654ac1c8de399520744735037c7673-eb17-4422-915fa8&sso=40e2dfa1-bc014e12379690656837b1b2276539880d82a055466b4b7e&ssp=99916707111797431004179740801925508&ssq=63985347897047745448378970616979262362583&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsInV6bXgiOiI3ZmMwMDA5MDJmYTRjYy03OGZkLTRlYzctOTNiNi0zOTA0ZmQxNzI3ODMxLTE3OTc0Nzg5NzA1MjQwLTAxMjM1MDlmOTdjNWI2YjFhZTkxMCIsIl9fdXptZiI6IjdmOTAwMDAzN2M3NjczLWViMTctNDQyMi05ZmExLWJjMDE0ZTEyMzc5NjEtMTc5NzQ3ODk3MDUyNDAtMDAxZThmNWU0MDI4ZjRlMjU3ZjEwIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=ccdd8b6b-10dc-4cbc-9895-8e3eb8e607f8&ssb=44689360151&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fdeposit-rate&ssi=f7ea8fb2-e42i-4423-b2c7-486a28ad933e&ssk=botmanager_support@radware.com&ssm=06406391192775259102022727316628&ssn=1fdd2bccf74b60654ac1c8de399520744735037c7673-eb17-4422-915fa8&sso=40e2dfa1-bc014e12379690656837b1b2276539880d82a055466b4b7e&ssp=99916707111797431004179740801925508&ssq=63985347897047745448378970616979262362583&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsInV6bXgiOiI3ZmMwMDA5MDJmYTRjYy03OGZkLTRlYzctOTNiNi0zOTA0ZmQxNzI3ODMxLTE3OTc0Nzg5NzA1MjQwLTAxMjM1MDlmOTdjNWI2YjFhZTkxMCIsIl9fdXptZiI6IjdmOTAwMDAzN2M3NjczLWViMTctNDQyMi05ZmExLWJjMDE0ZTEyMzc5NjEtMTc5NzQ3ODk3MDUyNDAtMDAxZThmNWU0MDI4ZjRlMjU3ZjEwIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=cae352e0-0bf6-4923-8e29-dd03d9743f1b&ssb=93068392253&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fdeposit-rate&ssi=22e3efc6-e42i-49e7-8578-e5736bce4f5f&ssk=botmanager_support@radware.com&ssm=06389983352650082108596889489176&ssn=385e145123efba03bbf0d6dc153d6473e3df91f12cfa-3b4a-4a1c-99cb59&sso=c3a5ebf0-32b39c6d3069b14f39bccc0eff952599ee19854fe2790502&ssp=91090266491797507513179752368481227&ssq=95371607836883760828678368676837962815416&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA5MWYxMmNmYS0zYjRhLTRhMWMtOWJmMC0zMmIzOWM2ZDMwNjkxLTE3OTc1NzgzNjg2MDEwLTAwMTg3NTBjNTliNzZiMmRhYTgxMCIsInV6bXgiOiI3ZmMwMDA4NWI4NzY4YS04ZTE5LTQ0NGYtOGQ4Yy1jNTkzZmU5MDA5YTMxLTE3OTc1NzgzNjg2MDEwLTAxMjg2M2JmZDhjM2NlOTBlZTgxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "f3012f50b083730f",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Savings Account",
+   "url": "https://www.federal.bank.in/savings-rate",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "priority",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=4fd50ca8-b8e2-41c1-b45b-7b5ea247ee64&ssb=86167301384&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fsavings-rate&ssi=a0bc49bd-e42i-46ea-ae71-63fa5063a5bc&ssk=botmanager_support@radware.com&ssm=45678058049383161105975601288841&ssn=1901192c91f3c56f0dd2c8d29079b00dc50b568deac3-f6f5-45fe-81c4d8&sso=ff3dbb0a-59608de5b7429c92ba3efddbdac0db1e11c396a411ee1774&ssp=80275918311797504347179759585869326&ssq=57731307837089336802378370374905069762408&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDU2OGRlYWMzLWY2ZjUtNDVmZS04YjBhLTU5NjA4ZGU1Yjc0MjEtMTc5NzU3ODM3MDY0NjAtMDAxMWI3NDliNGU5YTI4N2VmMDEwIiwidXpteCI6IjdmYzAwMDVlZWRmNjUzLTdhZmEtNDFlOS05MTVjLWFlNjk1M2U4MmI1ZjEtMTc5NzU3ODM3MDY0NjAtMDEyMGU1MjY5YzllZGI5MzlhYTEwIn0= (was https://validate.perfdrive.com/?ssa=6038d160-ba52-4f0e-9d7f-9716690abbd4&ssb=34377377370&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fsavings-rate&ssi=1651ad69-e42i-472c-bf19-10e30d410a5d&ssk=botmanager_support@radware.com&ssm=54654568558077587107001242780903&ssn=fe6822284ca169b08bd94a45af52a7ae82fb1c2ccba8-a6e1-4aee-9055ab&sso=a80e27d1-ccff6deadae944d22a4d9a8916b06e0a085180d0dee8ed8b&ssp=55514738611797456933179740826706998&ssq=73148287897275416422178972672151339835934&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwN2UzZjk5MTEtMTRmMC00MDlhLWIzNDItY2U5YTVhYjFhNTViMS0xNzk3NDc4OTcyNDg5MC0wMTJlMjdiMWExZDUxNWU1MGMxMTAiLCJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDFjMmNjYmE4LWE2ZTEtNGFlZS05N2QxLWNjZmY2ZGVhZGFlOTEtMTc5NzQ3ODk3MjQ4OTAtMDAxOWY1ZTk2OWQ3OTFmZWMwNjEwIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=6038d160-ba52-4f0e-9d7f-9716690abbd4&ssb=34377377370&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fsavings-rate&ssi=1651ad69-e42i-472c-bf19-10e30d410a5d&ssk=botmanager_support@radware.com&ssm=54654568558077587107001242780903&ssn=fe6822284ca169b08bd94a45af52a7ae82fb1c2ccba8-a6e1-4aee-9055ab&sso=a80e27d1-ccff6deadae944d22a4d9a8916b06e0a085180d0dee8ed8b&ssp=55514738611797456933179740826706998&ssq=73148287897275416422178972672151339835934&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwN2UzZjk5MTEtMTRmMC00MDlhLWIzNDItY2U5YTVhYjFhNTViMS0xNzk3NDc4OTcyNDg5MC0wMTJlMjdiMWExZDUxNWU1MGMxMTAiLCJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDFjMmNjYmE4LWE2ZTEtNGFlZS05N2QxLWNjZmY2ZGVhZGFlOTEtMTc5NzQ3ODk3MjQ4OTAtMDAxOWY1ZTk2OWQ3OTFmZWMwNjEwIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=4fd50ca8-b8e2-41c1-b45b-7b5ea247ee64&ssb=86167301384&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fsavings-rate&ssi=a0bc49bd-e42i-46ea-ae71-63fa5063a5bc&ssk=botmanager_support@radware.com&ssm=45678058049383161105975601288841&ssn=1901192c91f3c56f0dd2c8d29079b00dc50b568deac3-f6f5-45fe-81c4d8&sso=ff3dbb0a-59608de5b7429c92ba3efddbdac0db1e11c396a411ee1774&ssp=80275918311797504347179759585869326&ssq=57731307837089336802378370374905069762408&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDU2OGRlYWMzLWY2ZjUtNDVmZS04YjBhLTU5NjA4ZGU1Yjc0MjEtMTc5NzU3ODM3MDY0NjAtMDAxMWI3NDliNGU5YTI4N2VmMDEwIiwidXpteCI6IjdmYzAwMDVlZWRmNjUzLTdhZmEtNDFlOS05MTVjLWFlNjk1M2U4MmI1ZjEtMTc5NzU3ODM3MDY0NjAtMDEyMGU1MjY5YzllZGI5MzlhYTEwIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "33b549b363764ea8",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.federal.bank.in/should-you-take-a-personal-loan-to-pay-off-credit-card-debt",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "rotation",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=924f9760-e47e-4787-80eb-4a9e34c67d9f&ssb=38818348102&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fshould-you-take-a-personal-loan-to-pay-off-credit-card-debt&ssi=e57bb306-e42i-45ec-b7a3-1c2a299b4515&ssk=botmanager_support@radware.com&ssm=66057835625346758100692298579542&ssn=bd4058b737106d34dd7776e3b4bf40b95c2316040af1-1887-49dc-96bc08&sso=1b8578e5-8ac5b9d618a22a7c44a8b0c04b3ffdfb6cc36236de890872&ssp=30887469741797554534179756327766367&ssq=77293187840080327647878400032135663970681&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTAwNGEwMzAtMmVjZC00MDhhLWJjMjEtY2FjZGI5MWU2MTNhMS0xNzk3NTc4NDAwNjcxMC0wMTJmMDg5MjlhNjJmZGQ3MzA4MTAiLCJfX3V6bWYiOiI3ZjkwMDAxNjA0MGFmMS0xODg3LTQ5ZGMtOThlNS04YWM1YjlkNjE4YTIxLTE3OTc1Nzg0MDA2NzEwLTAwMTNlNDM2YTFhZjY4MzNlNmExMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0= (was https://validate.perfdrive.com/?ssa=3c53c84a-7924-4a48-bb3a-4565c2e8ab23&ssb=53186300892&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fshould-you-take-a-personal-loan-to-pay-off-credit-card-debt&ssi=fbbd6da3-e42i-4726-adab-59aed7ea20cd&ssk=botmanager_support@radware.com&ssm=96176870044630137107868808168147&ssn=352a8d7db80a677dece025abf1810792c88c1abefc09-2e9b-442c-9e566e&sso=7e48a57d-75affe8327c572b9e209a580928e92a1d88917808e35d950&ssp=36053035261797479772179744287984247&ssq=17129617912568953031779125770205015711506&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDFhYmVmYzA5LTJlOWItNDQyYy05NTdkLTc1YWZmZTgzMjdjNTEtMTc5NzQ3OTEyNTU0NTAtMDAxZTU2NjA5YmIzODRkMDc3NzEwIiwidXpteCI6IjdmYzAwMGM1Mjc0M2E0LWEyM2QtNDU5Zi05NTA2LWIzMmU3Mjk1YmFjMTEtMTc5NzQ3OTEyNTU0NTAtMDEyMTNiODgxNjUwNTc3Mzk3ZDEwIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=3c53c84a-7924-4a48-bb3a-4565c2e8ab23&ssb=53186300892&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fshould-you-take-a-personal-loan-to-pay-off-credit-card-debt&ssi=fbbd6da3-e42i-4726-adab-59aed7ea20cd&ssk=botmanager_support@radware.com&ssm=96176870044630137107868808168147&ssn=352a8d7db80a677dece025abf1810792c88c1abefc09-2e9b-442c-9e566e&sso=7e48a57d-75affe8327c572b9e209a580928e92a1d88917808e35d950&ssp=36053035261797479772179744287984247&ssq=17129617912568953031779125770205015711506&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDFhYmVmYzA5LTJlOWItNDQyYy05NTdkLTc1YWZmZTgzMjdjNTEtMTc5NzQ3OTEyNTU0NTAtMDAxZTU2NjA5YmIzODRkMDc3NzEwIiwidXpteCI6IjdmYzAwMGM1Mjc0M2E0LWEyM2QtNDU5Zi05NTA2LWIzMmU3Mjk1YmFjMTEtMTc5NzQ3OTEyNTU0NTAtMDEyMTNiODgxNjUwNTc3Mzk3ZDEwIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=924f9760-e47e-4787-80eb-4a9e34c67d9f&ssb=38818348102&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fshould-you-take-a-personal-loan-to-pay-off-credit-card-debt&ssi=e57bb306-e42i-45ec-b7a3-1c2a299b4515&ssk=botmanager_support@radware.com&ssm=66057835625346758100692298579542&ssn=bd4058b737106d34dd7776e3b4bf40b95c2316040af1-1887-49dc-96bc08&sso=1b8578e5-8ac5b9d618a22a7c44a8b0c04b3ffdfb6cc36236de890872&ssp=30887469741797554534179756327766367&ssq=77293187840080327647878400032135663970681&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZTAwNGEwMzAtMmVjZC00MDhhLWJjMjEtY2FjZGI5MWU2MTNhMS0xNzk3NTc4NDAwNjcxMC0wMTJmMDg5MjlhNjJmZGQ3MzA4MTAiLCJfX3V6bWYiOiI3ZjkwMDAxNjA0MGFmMS0xODg3LTQ5ZGMtOThlNS04YWM1YjlkNjE4YTIxLTE3OTc1Nzg0MDA2NzEwLTAwMTNlNDM2YTFhZjY4MzNlNmExMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "d4a0f9b243591b89",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Home Loan",
+   "url": "https://www.federal.bank.in/housing-loans",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "rotation",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=3ccd507f-a543-482c-9e66-4a1fdeb5b65d&ssb=73661367025&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fhousing-loans&ssi=5003a651-e42i-4721-998d-99aa4191740a&ssk=botmanager_support@radware.com&ssm=62687310221201941100292037606443&ssn=94cefcf44700db1e0b79fbe02fc7bcc806ee77c8ab50-35bd-4dd7-9e2fec&sso=c3485eaa-935c5e7d02ae471740255f639423a4d88f8a983d1a2cda62&ssp=50233782511797590148179754237925268&ssq=06889987844066579192078440005276188287741&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3N2M4YWI1MC0zNWJkLTRkZDctOWVhYS05MzVjNWU3ZDAyYWUxLTE3OTc1Nzg0NDA2MTkwLTAwMWQxYzMyNDFkNmNjMzAwOTQxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIiwidXpteCI6IjdmYzAwMGFkYmNhNzAwLWZkOWMtNGNiNi1hYThkLTAwMGRiZWE5ODAyNDEtMTc5NzU3ODQ0MDYxOTAtMDEyYzhkOGM3MTU1YjhjZWE4MzEwIn0= (was https://validate.perfdrive.com/?ssa=30d9890a-a3a6-47f8-b7cc-dc05a8fe58fb&ssb=22101348333&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fhousing-loans&ssi=8b813582-e42i-40d2-a8fb-5f80ea5baee9&ssk=botmanager_support@radware.com&ssm=19893089420010384102565756376535&ssn=35e018897f158e9344b5f4244182eb7ef370405b4f7c-49b2-476c-86030f&sso=6b04fb44-ada140e2a986a8af27b934e174e56780717c48af7118acd4&ssp=59681185291797448813179749635003955&ssq=87210267906299782614279062742854369189521&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNTdiY2Q0M2MtMGQxOC00OTA4LTliMzUtNTkzN2MzYTI4Yjg2MS0xNzk3NDc5MDYyNjgxMC0wMTIwN2NmY2VlMjJhMWUyNDE1MTAiLCJfX3V6bWYiOiI3ZjkwMDA0MDViNGY3Yy00OWIyLTQ3NmMtOGI0NC1hZGExNDBlMmE5ODYxLTE3OTc0NzkwNjI2ODEwLTAwMWNlMWIwYWEzY2Q4NzFjNTQxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=30d9890a-a3a6-47f8-b7cc-dc05a8fe58fb&ssb=22101348333&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fhousing-loans&ssi=8b813582-e42i-40d2-a8fb-5f80ea5baee9&ssk=botmanager_support@radware.com&ssm=19893089420010384102565756376535&ssn=35e018897f158e9344b5f4244182eb7ef370405b4f7c-49b2-476c-86030f&sso=6b04fb44-ada140e2a986a8af27b934e174e56780717c48af7118acd4&ssp=59681185291797448813179749635003955&ssq=87210267906299782614279062742854369189521&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNTdiY2Q0M2MtMGQxOC00OTA4LTliMzUtNTkzN2MzYTI4Yjg2MS0xNzk3NDc5MDYyNjgxMC0wMTIwN2NmY2VlMjJhMWUyNDE1MTAiLCJfX3V6bWYiOiI3ZjkwMDA0MDViNGY3Yy00OWIyLTQ3NmMtOGI0NC1hZGExNDBlMmE5ODYxLTE3OTc0NzkwNjI2ODEwLTAwMWNlMWIwYWEzY2Q4NzFjNTQxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=3ccd507f-a543-482c-9e66-4a1fdeb5b65d&ssb=73661367025&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fhousing-loans&ssi=5003a651-e42i-4721-998d-99aa4191740a&ssk=botmanager_support@radware.com&ssm=62687310221201941100292037606443&ssn=94cefcf44700db1e0b79fbe02fc7bcc806ee77c8ab50-35bd-4dd7-9e2fec&sso=c3485eaa-935c5e7d02ae471740255f639423a4d88f8a983d1a2cda62&ssp=50233782511797590148179754237925268&ssq=06889987844066579192078440005276188287741&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3N2M4YWI1MC0zNWJkLTRkZDctOWVhYS05MzVjNWU3ZDAyYWUxLTE3OTc1Nzg0NDA2MTkwLTAwMWQxYzMyNDFkNmNjMzAwOTQxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIiwidXpteCI6IjdmYzAwMGFkYmNhNzAwLWZkOWMtNGNiNi1hYThkLTAwMGRiZWE5ODAyNDEtMTc5NzU3ODQ0MDYxOTAtMDEyYzhkOGM3MTU1YjhjZWE4MzEwIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "6477dc8170210e73",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Debit Cards",
+   "url": "https://www.federal.bank.in/100-cashback-debit-card-early-activation-tnc",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "rotation",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=d37d390e-1ae1-4895-a75c-79085ac92951&ssb=26806354674&ssc=https%3A%2F%2Fwww.federal.bank.in%2F100-cashback-debit-card-early-activation-tnc&ssi=e03658bd-e42i-48e0-a5f6-9561c195e9d9&ssk=botmanager_support@radware.com&ssm=09489050253345555107058002668414&ssn=6d816595a50c32e770157990cf8a42a02ad5aca28a1c-752a-4846-aaba06&sso=0d8d51f8-63ff143d198d61bdb3f6f19e928fe97ba24b5d38a9985cc3&ssp=69753978631797515285179759222408411&ssq=71142057845866309868878458425984433215876&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMGFjYTI4YTFjLTc1MmEtNDg0Ni1hMWY4LTYzZmYxNDNkMTk4ZDEtMTc5NzU3ODQ1ODYxMDAtMDAxMWQ2NjExNmJiMWQwMTljNjEwIiwidXpteCI6IjdmYzAwMGE3MTc2NmZiLThiMGQtNGZjOS1iYmNiLTc0OWMyNDhmMGVmMDEtMTc5NzU3ODQ1ODYxMDAtMDEyM2Y3MjNkYmM3ZWE2MmI4MTEwIn0= (was https://validate.perfdrive.com/?ssa=66a3657d-efc0-43aa-a826-18a3fb161b58&ssb=43045377537&ssc=https%3A%2F%2Fwww.federal.bank.in%2F100-cashback-debit-card-early-activation-tnc&ssi=1f9ff168-e42i-4cb6-a8b1-a4569485e282&ssk=botmanager_support@radware.com&ssm=26962120403493768103492208818622&ssn=9e02076b0b7bee02f0f2d12d27c29eb021613b089aae-6ace-4394-8dd99e&sso=9bedf65c-d1a2cf5b6e37bdc8c26ac408f31860cfe753968a7d0f4131&ssp=58030615681797444021179745179277871&ssq=57868807897660227728878976140652072994963&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYjUwMDdiNDEtYWFiOC00NThiLWIyNDAtMmQ3ZmI4MmJlMDdkMS0xNzk3NDc4OTc2OTIyMC0wMTI5NTVlNzNkMmY1OTU5YTM1MTAiLCJfX3V6bWYiOiI3ZjkwMDAzYjA4OWFhZS02YWNlLTQzOTQtODY1Yy1kMWEyY2Y1YjZlMzcxLTE3OTc0Nzg5NzY5MjIwLTAwMWM1NTdlNDhjNzVlYmE4ZmYxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=66a3657d-efc0-43aa-a826-18a3fb161b58&ssb=43045377537&ssc=https%3A%2F%2Fwww.federal.bank.in%2F100-cashback-debit-card-early-activation-tnc&ssi=1f9ff168-e42i-4cb6-a8b1-a4569485e282&ssk=botmanager_support@radware.com&ssm=26962120403493768103492208818622&ssn=9e02076b0b7bee02f0f2d12d27c29eb021613b089aae-6ace-4394-8dd99e&sso=9bedf65c-d1a2cf5b6e37bdc8c26ac408f31860cfe753968a7d0f4131&ssp=58030615681797444021179745179277871&ssq=57868807897660227728878976140652072994963&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwYjUwMDdiNDEtYWFiOC00NThiLWIyNDAtMmQ3ZmI4MmJlMDdkMS0xNzk3NDc4OTc2OTIyMC0wMTI5NTVlNzNkMmY1OTU5YTM1MTAiLCJfX3V6bWYiOiI3ZjkwMDAzYjA4OWFhZS02YWNlLTQzOTQtODY1Yy1kMWEyY2Y1YjZlMzcxLTE3OTc0Nzg5NzY5MjIwLTAwMWM1NTdlNDhjNzVlYmE4ZmYxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=d37d390e-1ae1-4895-a75c-79085ac92951&ssb=26806354674&ssc=https%3A%2F%2Fwww.federal.bank.in%2F100-cashback-debit-card-early-activation-tnc&ssi=e03658bd-e42i-48e0-a5f6-9561c195e9d9&ssk=botmanager_support@radware.com&ssm=09489050253345555107058002668414&ssn=6d816595a50c32e770157990cf8a42a02ad5aca28a1c-752a-4846-aaba06&sso=0d8d51f8-63ff143d198d61bdb3f6f19e928fe97ba24b5d38a9985cc3&ssp=69753978631797515285179759222408411&ssq=71142057845866309868878458425984433215876&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMGFjYTI4YTFjLTc1MmEtNDg0Ni1hMWY4LTYzZmYxNDNkMTk4ZDEtMTc5NzU3ODQ1ODYxMDAtMDAxMWQ2NjExNmJiMWQwMTljNjEwIiwidXpteCI6IjdmYzAwMGE3MTc2NmZiLThiMGQtNGZjOS1iYmNiLTc0OWMyNDhmMGVmMDEtMTc5NzU3ODQ1ODYxMDAtMDEyM2Y3MjNkYmM3ZWE2MmI4MTEwIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "a7dc812bba5c1461",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Debit Cards",
+   "url": "https://www.federal.bank.in/federal-bank-debit-card-offer-non-ecom-premium",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "rotation",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=3d87b453-e863-445b-8530-979cd4f4613a&ssb=04229347999&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-debit-card-offer-non-ecom-premium&ssi=85ea891a-e42i-40e7-92a5-70fe3a0ac126&ssk=botmanager_support@radware.com&ssm=19033360853952337108822977585051&ssn=e53d703d5b20f557e4457cdc351c176c24c0c8737809-64cc-40d4-b9a7be&sso=529f909d-bffa42a978256be5825ec12702a4017ba626d38bebb5405e&ssp=91475049841797567966179750445895621&ssq=42087767846079931641278460417547516939014&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjODczNzgwOS02NGNjLTQwZDQtYjA5ZC1iZmZhNDJhOTc4MjUxLTE3OTc1Nzg0NjA2MzEwLTAwMTU3MGE0NWY5MWNiM2E3YTAxMCIsInV6bXgiOiI3ZmMwMDA3NzdmYjQ1Yi0yNjkyLTRkZDMtYTdiZC1iMDU5MjlhNTRjMDYxLTE3OTc1Nzg0NjA2MzEwLTAxMmFmYjMzNDUzNThiY2EyYTgxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0= (was https://validate.perfdrive.com/?ssa=a5cc7295-0245-47b2-8991-6ea851cd131b&ssb=89110399203&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-debit-card-offer-non-ecom-premium&ssi=cb0d4502-e42i-490c-806c-747dac3fc3ce&ssk=botmanager_support@radware.com&ssm=08124346235487885105263070009789&ssn=c57aed790307de4f89465e49806856f12579b3a2c7c0-cd70-4ca9-acc142&sso=22997346-52f83ce015cb1248e8ef4f43a985d53c74b2596be6963f54&ssp=85809277211797400951179741465560090&ssq=05275927903761921052679037034866509544561&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMzMxMDQyMjgtZjY3OS00MjIzLWFhMjYtNGUzNDM4MDAyOTAwMS0xNzk3NDc5MDM3Mzg5MC0wMTI5N2EyM2YwYTljZGU5YjUzMTAiLCJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMGIzYTJjN2MwLWNkNzAtNGNhOS1hMzQ2LTUyZjgzY2UwMTVjYjEtMTc5NzQ3OTAzNzM4OTAtMDAxZGFlN2RmNTUyNDIzM2Y1MjEwIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=a5cc7295-0245-47b2-8991-6ea851cd131b&ssb=89110399203&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-debit-card-offer-non-ecom-premium&ssi=cb0d4502-e42i-490c-806c-747dac3fc3ce&ssk=botmanager_support@radware.com&ssm=08124346235487885105263070009789&ssn=c57aed790307de4f89465e49806856f12579b3a2c7c0-cd70-4ca9-acc142&sso=22997346-52f83ce015cb1248e8ef4f43a985d53c74b2596be6963f54&ssp=85809277211797400951179741465560090&ssq=05275927903761921052679037034866509544561&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMzMxMDQyMjgtZjY3OS00MjIzLWFhMjYtNGUzNDM4MDAyOTAwMS0xNzk3NDc5MDM3Mzg5MC0wMTI5N2EyM2YwYTljZGU5YjUzMTAiLCJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMGIzYTJjN2MwLWNkNzAtNGNhOS1hMzQ2LTUyZjgzY2UwMTVjYjEtMTc5NzQ3OTAzNzM4OTAtMDAxZGFlN2RmNTUyNDIzM2Y1MjEwIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=3d87b453-e863-445b-8530-979cd4f4613a&ssb=04229347999&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-debit-card-offer-non-ecom-premium&ssi=85ea891a-e42i-40e7-92a5-70fe3a0ac126&ssk=botmanager_support@radware.com&ssm=19033360853952337108822977585051&ssn=e53d703d5b20f557e4457cdc351c176c24c0c8737809-64cc-40d4-b9a7be&sso=529f909d-bffa42a978256be5825ec12702a4017ba626d38bebb5405e&ssp=91475049841797567966179750445895621&ssq=42087767846079931641278460417547516939014&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjODczNzgwOS02NGNjLTQwZDQtYjA5ZC1iZmZhNDJhOTc4MjUxLTE3OTc1Nzg0NjA2MzEwLTAwMTU3MGE0NWY5MWNiM2E3YTAxMCIsInV6bXgiOiI3ZmMwMDA3NzdmYjQ1Yi0yNjkyLTRkZDMtYTdiZC1iMDU5MjlhNTRjMDYxLTE3OTc1Nzg0NjA2MzEwLTAxMmFmYjMzNDUzNThiY2EyYTgxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "4ab4c6065aab3e38",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Debit Cards",
+   "url": "https://www.federal.bank.in/federal-bank-debit-card-offer-below-spc-premium",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "rotation",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=d9983132-69ed-4c6b-a73a-e9eb616aa292&ssb=59496300124&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-debit-card-offer-below-spc-premium&ssi=7e6d667f-e42i-4814-b0b8-6a18cd8e0dfa&ssk=botmanager_support@radware.com&ssm=62723627622994321104845258789969&ssn=9d93dcd225aab14d5784f6224b60eed4a66b0f4a2aa7-f73d-42a9-ae0291&sso=799f1d3a-35de831ced8136cfc31555da1983d5f9f0d85b5e0d0baf04&ssp=98838052141797588775179756776292341&ssq=43444737846216633324378462144024386464843&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOTUzN2JmMzMtYjI2Zi00NjQ0LTk2YTYtNjU3YTlkYjhmZGUzMS0xNzk3NTc4NDYyNjYwMC0wMTJiYzgyMDVhYWMzNjY3YjZlMTAiLCJfX3V6bWYiOiI3ZjkwMDAwZjRhMmFhNy1mNzNkLTQyYTktYWQzYS0zNWRlODMxY2VkODExLTE3OTc1Nzg0NjI2NjAwLTAwMTExYmVkMTcxZjliMjQ2OGMxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0= (was https://validate.perfdrive.com/?ssa=e117297b-d7f2-436b-a24e-616c25445902&ssb=96422348450&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-debit-card-offer-below-spc-premium&ssi=66dd8c10-e42i-42f1-a1ac-b94a98b3bc44&ssk=botmanager_support@radware.com&ssm=28906910541643833102943412064458&ssn=83e112b8bdbcc2e310a31b9d9178be9a183df3ab5f2c-4bf1-43e7-a60270&sso=8fcb9798-2e3efa3917d4acc55bc1e9e5fd87d52c173c1a36ea1bb418&ssp=39475049101797433770179749068765022&ssq=64670957903515743736479035671852856139803&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsInV6bXgiOiI3ZmMwMDA4YzA1YjEwOS01ZDc0LTQ0NWYtOWJhNS0yYTViOGZlMmU3YjIxLTE3OTc0NzkwMzUyODgwLTAxMmNiMzdiMGY2YzgxZjhhYTMxMCIsIl9fdXptZiI6IjdmOTAwMGYzYWI1ZjJjLTRiZjEtNDNlNy1hNzk4LTJlM2VmYTM5MTdkNDEtMTc5NzQ3OTAzNTI4ODAtMDAxYTRlNDMwOWEzNGI2YWU1NDEwIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=e117297b-d7f2-436b-a24e-616c25445902&ssb=96422348450&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-debit-card-offer-below-spc-premium&ssi=66dd8c10-e42i-42f1-a1ac-b94a98b3bc44&ssk=botmanager_support@radware.com&ssm=28906910541643833102943412064458&ssn=83e112b8bdbcc2e310a31b9d9178be9a183df3ab5f2c-4bf1-43e7-a60270&sso=8fcb9798-2e3efa3917d4acc55bc1e9e5fd87d52c173c1a36ea1bb418&ssp=39475049101797433770179749068765022&ssq=64670957903515743736479035671852856139803&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsInV6bXgiOiI3ZmMwMDA4YzA1YjEwOS01ZDc0LTQ0NWYtOWJhNS0yYTViOGZlMmU3YjIxLTE3OTc0NzkwMzUyODgwLTAxMmNiMzdiMGY2YzgxZjhhYTMxMCIsIl9fdXptZiI6IjdmOTAwMGYzYWI1ZjJjLTRiZjEtNDNlNy1hNzk4LTJlM2VmYTM5MTdkNDEtMTc5NzQ3OTAzNTI4ODAtMDAxYTRlNDMwOWEzNGI2YWU1NDEwIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=d9983132-69ed-4c6b-a73a-e9eb616aa292&ssb=59496300124&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-debit-card-offer-below-spc-premium&ssi=7e6d667f-e42i-4814-b0b8-6a18cd8e0dfa&ssk=botmanager_support@radware.com&ssm=62723627622994321104845258789969&ssn=9d93dcd225aab14d5784f6224b60eed4a66b0f4a2aa7-f73d-42a9-ae0291&sso=799f1d3a-35de831ced8136cfc31555da1983d5f9f0d85b5e0d0baf04&ssp=98838052141797588775179756776292341&ssq=43444737846216633324378462144024386464843&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOTUzN2JmMzMtYjI2Zi00NjQ0LTk2YTYtNjU3YTlkYjhmZGUzMS0xNzk3NTc4NDYyNjYwMC0wMTJiYzgyMDVhYWMzNjY3YjZlMTAiLCJfX3V6bWYiOiI3ZjkwMDAwZjRhMmFhNy1mNzNkLTQyYTktYWQzYS0zNWRlODMxY2VkODExLTE3OTc1Nzg0NjI2NjAwLTAwMTExYmVkMTcxZjliMjQ2OGMxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "8b37b34b72d1f548",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Offers",
+   "url": "https://www.federal.bank.in/celesta-milestone-campaign",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "rotation",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=ab6bce9e-74a5-49e1-b869-0606ab75a244&ssb=47732374179&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcelesta-milestone-campaign&ssi=c0693426-e42i-4be2-a4dd-25c9dac59c82&ssk=botmanager_support@radware.com&ssm=19485990789515523106873042685631&ssn=ee95d7d096ce9e88de2ae0dbeb91a979a1bccfa0520a-2515-4ea7-a78a05&sso=17e9da7c-d6735013eae6cb2a494d997633d8e41fe7e974552439e37a&ssp=05639299461797535326179756891170828&ssq=52018947847285413857878472194478666656507&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwM2MyM2Q1YTYtZDExNy00YWE2LTgxYzItYTI1OWY1ODg2YTNjMS0xNzk3NTc4NDcyNjE3MC0wMTIzOWZiMDBkYjAzOTczMjUyMTAiLCJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMGNmYTA1MjBhLTI1MTUtNGVhNy1hYTdjLWQ2NzM1MDEzZWFlNjEtMTc5NzU3ODQ3MjYxNzAtMDAxMDkzM2EyNWMzNjJkMDQwNTEwIn0= (was https://validate.perfdrive.com/?ssa=feb75bf5-012c-4109-a696-a0a1070ef0d6&ssb=34680386584&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcelesta-milestone-campaign&ssi=b7b39cc1-e42i-43da-b379-3968c19a791b&ssk=botmanager_support@radware.com&ssm=79845267782016277101111918097429&ssn=51c3d509f1971050192e2e42b18f5e071c2060b466d5-95a7-4c2c-b9023f&sso=13852493-de37368aff0e5bd6215e90da3b4cd34b6d8d889af73a312b&ssp=19225444281797412910179749608643820&ssq=31285757900138829630979001399777151186028&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDYwYjQ2NmQ1LTk1YTctNGMyYy1iNDkzLWRlMzczNjhhZmYwZTEtMTc5NzQ3OTAwMTMwMjAtMDAxM2U1YmIxNDYyNDBkOWJhNzEwIiwidXpteCI6IjdmYzAwMDhmNjVhZTczLTA5ZTctNDU1OS05YjBjLTg1MGU1MjQxMmNhZTEtMTc5NzQ3OTAwMTMwMjAtMDEyNzM2YTdlZTY0YzdhZDZjMTEwIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=feb75bf5-012c-4109-a696-a0a1070ef0d6&ssb=34680386584&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcelesta-milestone-campaign&ssi=b7b39cc1-e42i-43da-b379-3968c19a791b&ssk=botmanager_support@radware.com&ssm=79845267782016277101111918097429&ssn=51c3d509f1971050192e2e42b18f5e071c2060b466d5-95a7-4c2c-b9023f&sso=13852493-de37368aff0e5bd6215e90da3b4cd34b6d8d889af73a312b&ssp=19225444281797412910179749608643820&ssq=31285757900138829630979001399777151186028&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDYwYjQ2NmQ1LTk1YTctNGMyYy1iNDkzLWRlMzczNjhhZmYwZTEtMTc5NzQ3OTAwMTMwMjAtMDAxM2U1YmIxNDYyNDBkOWJhNzEwIiwidXpteCI6IjdmYzAwMDhmNjVhZTczLTA5ZTctNDU1OS05YjBjLTg1MGU1MjQxMmNhZTEtMTc5NzQ3OTAwMTMwMjAtMDEyNzM2YTdlZTY0YzdhZDZjMTEwIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=ab6bce9e-74a5-49e1-b869-0606ab75a244&ssb=47732374179&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcelesta-milestone-campaign&ssi=c0693426-e42i-4be2-a4dd-25c9dac59c82&ssk=botmanager_support@radware.com&ssm=19485990789515523106873042685631&ssn=ee95d7d096ce9e88de2ae0dbeb91a979a1bccfa0520a-2515-4ea7-a78a05&sso=17e9da7c-d6735013eae6cb2a494d997633d8e41fe7e974552439e37a&ssp=05639299461797535326179756891170828&ssq=52018947847285413857878472194478666656507&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwM2MyM2Q1YTYtZDExNy00YWE2LTgxYzItYTI1OWY1ODg2YTNjMS0xNzk3NTc4NDcyNjE3MC0wMTIzOWZiMDBkYjAzOTczMjUyMTAiLCJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMGNmYTA1MjBhLTI1MTUtNGVhNy1hYTdjLWQ2NzM1MDEzZWFlNjEtMTc5NzU3ODQ3MjYxNzAtMDAxMDkzM2EyNWMzNjJkMDQwNTEwIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "fc0c157f794828d6",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.federal.bank.in/credit-card-emi-tnc",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-deep",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=e65a714e-579c-4471-a289-e5d999f56db0&ssb=00731342346&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcredit-card-emi-tnc&ssi=3ceca284-e42i-4ef7-a652-a2e6fd03d1b7&ssk=botmanager_support@radware.com&ssm=15029768509870730100323654466241&ssn=88b25f96f7a8504ccd94377da708c29966ae5d3dec35-8900-4053-ac321a&sso=70f6ba28-ef7d0484aca038634cbff2e46af43d4b98b0160449ae5cdf&ssp=14187847491797548705179750855380214&ssq=99331747853280357738978532786214459357833&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1ZDNkZWMzNS04OTAwLTQwNTMtYWEyOC1lZjdkMDQ4NGFjYTAxLTE3OTc1Nzg1MzI2MTYwLTAwMTBmOGIzMjFkZGYxZDAxMTYxMCIsInV6bXgiOiI3ZmMwMDA5ZjE3MDJjMy1mNGQ2LTQ5NWUtODllNS1kZWExNTdmMTAxMzkxLTE3OTc1Nzg1MzI2MTYwLTAxMjFlOGNhZjJmZDcxZWM5YjMxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0= (was https://validate.perfdrive.com/?ssa=c73a074d-cd0d-4e81-916b-2243a3c0a0a6&ssb=90997374132&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcredit-card-emi-tnc&ssi=a2ea2afb-e42i-4f29-834c-965976486825&ssk=botmanager_support@radware.com&ssm=57351353259299021104163373268744&ssn=a04cfcd41415e98ab743006d3729fdce8a692bc92721-3788-468d-938a05&sso=048c8947-5f7f43ab7832c2404318b427143f0cdeb92c36b4e41db370&ssp=16802058471797464126179744914498795&ssq=12518317901462585796479014999780885803740&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDJiYzkyNzIxLTM3ODgtNDY4ZC05OTQ3LTVmN2Y0M2FiNzgzMjEtMTc5NzQ3OTAxNDI2MDAtMDAxMGE3NjMwOWUzYWE1MjZhNTEwIiwidXpteCI6IjdmYzAwMDViYjNkZGZlLWE1YjItNDFhNy04ZTFlLTU3MTgxMTkyYjEwZTEtMTc5NzQ3OTAxNDI2MDAtMDEyZmNjZDZmZThkNjI5YzYxYzEwIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=c73a074d-cd0d-4e81-916b-2243a3c0a0a6&ssb=90997374132&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcredit-card-emi-tnc&ssi=a2ea2afb-e42i-4f29-834c-965976486825&ssk=botmanager_support@radware.com&ssm=57351353259299021104163373268744&ssn=a04cfcd41415e98ab743006d3729fdce8a692bc92721-3788-468d-938a05&sso=048c8947-5f7f43ab7832c2404318b427143f0cdeb92c36b4e41db370&ssp=16802058471797464126179744914498795&ssq=12518317901462585796479014999780885803740&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDJiYzkyNzIxLTM3ODgtNDY4ZC05OTQ3LTVmN2Y0M2FiNzgzMjEtMTc5NzQ3OTAxNDI2MDAtMDAxMGE3NjMwOWUzYWE1MjZhNTEwIiwidXpteCI6IjdmYzAwMDViYjNkZGZlLWE1YjItNDFhNy04ZTFlLTU3MTgxMTkyYjEwZTEtMTc5NzQ3OTAxNDI2MDAtMDEyZmNjZDZmZThkNjI5YzYxYzEwIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=e65a714e-579c-4471-a289-e5d999f56db0&ssb=00731342346&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcredit-card-emi-tnc&ssi=3ceca284-e42i-4ef7-a652-a2e6fd03d1b7&ssk=botmanager_support@radware.com&ssm=15029768509870730100323654466241&ssn=88b25f96f7a8504ccd94377da708c29966ae5d3dec35-8900-4053-ac321a&sso=70f6ba28-ef7d0484aca038634cbff2e46af43d4b98b0160449ae5cdf&ssp=14187847491797548705179750855380214&ssq=99331747853280357738978532786214459357833&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA1ZDNkZWMzNS04OTAwLTQwNTMtYWEyOC1lZjdkMDQ4NGFjYTAxLTE3OTc1Nzg1MzI2MTYwLTAwMTBmOGIzMjFkZGYxZDAxMTYxMCIsInV6bXgiOiI3ZmMwMDA5ZjE3MDJjMy1mNGQ2LTQ5NWUtODllNS1kZWExNTdmMTAxMzkxLTE3OTc1Nzg1MzI2MTYwLTAxMjFlOGNhZjJmZDcxZWM5YjMxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "3d3b57fff7b0d9e5",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.federal.bank.in/co-branded-credit-cards",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-deep",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=5a4519d7-ba2d-4fc0-86ed-e5c0180c05b5&ssb=76651307965&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fco-branded-credit-cards&ssi=e07fbc59-e42i-4891-8dbc-0b641f73c878&ssk=botmanager_support@radware.com&ssm=93074572935585664106472402005015&ssn=e5c9276cbd978352bb225173ef73885ecc40c7db3624-fcec-4aab-8f02b0&sso=de3c19af-a07c8775a92627246f157fd036f5827c24616e07b2b57726&ssp=95622760631797575156179759619285772&ssq=70510937855016289729578550701619652707258&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjN2RiMzYyNC1mY2VjLTRhYWItODlhZi1hMDdjODc3NWE5MjYxLTE3OTc1Nzg1NTA2MjcwLTAwMTYyZTFmNTM3YmQ2NzgzNmUxMCIsInV6bXgiOiI3ZmMwMDBiNzQyNjI5Yy1mNjIxLTRkZDYtYWYxMC0yY2QxZDg4OWEzZTQxLTE3OTc1Nzg1NTA2MjcwLTAxMjIzOGFjMzNiZDg5YTlmYTQxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0= (was https://validate.perfdrive.com/?ssa=06e56f7c-f27d-412b-879b-c5bd37a921dd&ssb=50314383772&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fco-branded-credit-cards&ssi=60fb18ac-e42i-4d24-8731-0acc1ce1abf6&ssk=botmanager_support@radware.com&ssm=24565501121976432100270548819411&ssn=15647f0f6aa1f5ed5b30791318b1e21c83c29fa7758d-f768-4e47-b54b0a&sso=d3b56082-6ed19b44ebddc7c537e88b563b29a4e45a7ed04474632800&ssp=15935648911797479644179748736127980&ssq=16433277900261679620379002127100345795899&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMDkxNzkyNWMtYmU0Zi00ZGM1LTk5YjItMzAwMzcxYzI4NGEyMS0xNzk3NDc5MDAyMzY1MC0wMTIxMDM4N2NmZDI4ZmU5NzQxMTAiLCJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDlmYTc3NThkLWY3NjgtNGU0Ny1iMDgyLTZlZDE5YjQ0ZWJkZDEtMTc5NzQ3OTAwMjM2NTAtMDAxYjg0NmE1ZjNjYjVkNGRmODEwIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=06e56f7c-f27d-412b-879b-c5bd37a921dd&ssb=50314383772&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fco-branded-credit-cards&ssi=60fb18ac-e42i-4d24-8731-0acc1ce1abf6&ssk=botmanager_support@radware.com&ssm=24565501121976432100270548819411&ssn=15647f0f6aa1f5ed5b30791318b1e21c83c29fa7758d-f768-4e47-b54b0a&sso=d3b56082-6ed19b44ebddc7c537e88b563b29a4e45a7ed04474632800&ssp=15935648911797479644179748736127980&ssq=16433277900261679620379002127100345795899&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMDkxNzkyNWMtYmU0Zi00ZGM1LTk5YjItMzAwMzcxYzI4NGEyMS0xNzk3NDc5MDAyMzY1MC0wMTIxMDM4N2NmZDI4ZmU5NzQxMTAiLCJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDlmYTc3NThkLWY3NjgtNGU0Ny1iMDgyLTZlZDE5YjQ0ZWJkZDEtMTc5NzQ3OTAwMjM2NTAtMDAxYjg0NmE1ZjNjYjVkNGRmODEwIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=5a4519d7-ba2d-4fc0-86ed-e5c0180c05b5&ssb=76651307965&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fco-branded-credit-cards&ssi=e07fbc59-e42i-4891-8dbc-0b641f73c878&ssk=botmanager_support@radware.com&ssm=93074572935585664106472402005015&ssn=e5c9276cbd978352bb225173ef73885ecc40c7db3624-fcec-4aab-8f02b0&sso=de3c19af-a07c8775a92627246f157fd036f5827c24616e07b2b57726&ssp=95622760631797575156179759619285772&ssq=70510937855016289729578550701619652707258&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjN2RiMzYyNC1mY2VjLTRhYWItODlhZi1hMDdjODc3NWE5MjYxLTE3OTc1Nzg1NTA2MjcwLTAwMTYyZTFmNTM3YmQ2NzgzNmUxMCIsInV6bXgiOiI3ZmMwMDBiNzQyNjI5Yy1mNjIxLTRkZDYtYWYxMC0yY2QxZDg4OWEzZTQxLTE3OTc1Nzg1NTA2MjcwLTAxMjIzOGFjMzNiZDg5YTlmYTQxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "7a0dd87ed2987db4",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.federal.bank.in/federal-bank-credit-card-voucher-feb",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-deep",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=b015b9e1-20f4-42b6-832a-4b5ce441e596&ssb=51071384050&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-credit-card-voucher-feb&ssi=b0415d90-e42i-4cbd-bb4a-d5c0ee296be9&ssk=botmanager_support@radware.com&ssm=70644771668628222109563412678760&ssn=6cc5425ca68fd701f0d02f9720931a3ac32acc3cd795-5983-4d1c-b2cf90&sso=b10896df-b7136f7f9c37515ab10747a9bc499919819a881a1f601040&ssp=63721969641797500300179758999609418&ssq=50999377860224095575478602304850050871753&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMGNjM2NkNzk1LTU5ODMtNGQxYy1iNmRmLWI3MTM2ZjdmOWMzNzEtMTc5NzU3ODYwMjYyMDAtMDAxYWFmM2ZkNzQ0OGMzNDQ4NDEwIiwidXpteCI6IjdmYzAwMGE2OGQ1YTlkLTA1NTItNGJkYS05NjIwLWQ4NjI1OTI3OTdhZjEtMTc5NzU3ODYwMjYyMDAtMDEyY2NiNmMyNDQ2OTQ1MGJmNjEwIn0= (was https://validate.perfdrive.com/?ssa=3946974a-756e-412c-b4dc-013c6c797bdf&ssb=05328322023&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-credit-card-voucher-feb&ssi=55aaa589-e42i-427d-a34b-ad8f7e5cbbe4&ssk=botmanager_support@radware.com&ssm=68034218697804373108013940567195&ssn=29f499102d64bf18305ef5b3c74eb2214b9a45dcef0c-d8c3-4418-847279&sso=efcd7959-9760d63fd9a61f055518ac16c406f46d60ec06151ad22cf8&ssp=50743286231797428335179747610554347&ssq=57881677902989541189579029991162220337205&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDQ1ZGNlZjBjLWQ4YzMtNDQxOC04OTU5LTk3NjBkNjNmZDlhNjEtMTc5NzQ3OTAyOTIwNTAtMDAxNDMyZDIyY2RhM2I2N2UzYzEwIiwidXpteCI6IjdmYzAwMDE4Mjg1MDA3LTYyZDktNGE2MC1iMDMzLTcyYmE3MDc0ZWM3NjEtMTc5NzQ3OTAyOTIwNTAtMDEyMjY5ZTQ2MDUyYTYzOTY4NDEwIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=3946974a-756e-412c-b4dc-013c6c797bdf&ssb=05328322023&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-credit-card-voucher-feb&ssi=55aaa589-e42i-427d-a34b-ad8f7e5cbbe4&ssk=botmanager_support@radware.com&ssm=68034218697804373108013940567195&ssn=29f499102d64bf18305ef5b3c74eb2214b9a45dcef0c-d8c3-4418-847279&sso=efcd7959-9760d63fd9a61f055518ac16c406f46d60ec06151ad22cf8&ssp=50743286231797428335179747610554347&ssq=57881677902989541189579029991162220337205&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDQ1ZGNlZjBjLWQ4YzMtNDQxOC04OTU5LTk3NjBkNjNmZDlhNjEtMTc5NzQ3OTAyOTIwNTAtMDAxNDMyZDIyY2RhM2I2N2UzYzEwIiwidXpteCI6IjdmYzAwMDE4Mjg1MDA3LTYyZDktNGE2MC1iMDMzLTcyYmE3MDc0ZWM3NjEtMTc5NzQ3OTAyOTIwNTAtMDEyMjY5ZTQ2MDUyYTYzOTY4NDEwIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=b015b9e1-20f4-42b6-832a-4b5ce441e596&ssb=51071384050&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-credit-card-voucher-feb&ssi=b0415d90-e42i-4cbd-bb4a-d5c0ee296be9&ssk=botmanager_support@radware.com&ssm=70644771668628222109563412678760&ssn=6cc5425ca68fd701f0d02f9720931a3ac32acc3cd795-5983-4d1c-b2cf90&sso=b10896df-b7136f7f9c37515ab10747a9bc499919819a881a1f601040&ssp=63721969641797500300179758999609418&ssq=50999377860224095575478602304850050871753&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMGNjM2NkNzk1LTU5ODMtNGQxYy1iNmRmLWI3MTM2ZjdmOWMzNzEtMTc5NzU3ODYwMjYyMDAtMDAxYWFmM2ZkNzQ0OGMzNDQ4NDEwIiwidXpteCI6IjdmYzAwMGE2OGQ1YTlkLTA1NTItNGJkYS05NjIwLWQ4NjI1OTI3OTdhZjEtMTc5NzU3ODYwMjYyMDAtMDEyY2NiNmMyNDQ2OTQ1MGJmNjEwIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "808b944a1850e783",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.federal.bank.in/paisabazaar-federal-cobranded-credit-card",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-deep",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=decdb888-b79d-4b58-8202-bb00188029ce&ssb=90382324391&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fpaisabazaar-federal-cobranded-credit-card&ssi=b387008b-e42i-4d77-b282-c8dcddffef0f&ssk=botmanager_support@radware.com&ssm=91246261480182778109879567608645&ssn=25b55c2534b1d70c551ea7b670523ba78f419ec6d598-6a13-4405-8bb083&sso=5cc1091d-b9c8efa52fb4b617a7de1201e416e123c3018a5e0ce18cd0&ssp=32943645361797518936179759562126965&ssq=60858917861480788917278614431480574215713&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA5ZWM2ZDU5OC02YTEzLTQ0MDUtODkxZC1iOWM4ZWZhNTJmYjQxLTE3OTc1Nzg2MTQ2MTkwLTAwMWMxMjU4ZTc0OTk4NGVkMDkxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIiwidXpteCI6IjdmYzAwMDlkYjc3OWUwLTIwYTEtNDQxOC1iM2JkLTE0ZThlZGUxMTJiMTEtMTc5NzU3ODYxNDYxOTAtMDEyZWRiNmRiZDE3ODYyODBjZjEwIn0= (was https://validate.perfdrive.com/?ssa=3ae22f25-6fee-4e1f-832a-cab70f455b76&ssb=37902371798&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fpaisabazaar-federal-cobranded-credit-card&ssi=e89cee95-e42i-4cac-a2a5-7ebc56440306&ssk=botmanager_support@radware.com&ssm=43967945345797806102732602122341&ssn=4fb2c016cc432dca7f8e076574cb58c24a68afa689bb-9edc-4553-b67e48&sso=da37fa43-205690859618cf4d86846845b4e5c636f690c6e0bfb0ffcd&ssp=67192310701797475506179747489861899&ssq=05820437910335447420079103305161288034022&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMGFmYTY4OWJiLTllZGMtNDU1My1iYTQzLTIwNTY5MDg1OTYxODEtMTc5NzQ3OTEwMzQ1MzAtMDAxNTQ0ZWI1MTZmNDhjNmUwYjEwIiwidXpteCI6IjdmYzAwMDc4MmE1YzJiLWY2OWQtNGJkYy05YzE1LTg4ZjE3NWUzMmQwMTEtMTc5NzQ3OTEwMzQ1MzAtMDEyMzRiNDgxZDZkNTE2ZDYzNDEwIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=3ae22f25-6fee-4e1f-832a-cab70f455b76&ssb=37902371798&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fpaisabazaar-federal-cobranded-credit-card&ssi=e89cee95-e42i-4cac-a2a5-7ebc56440306&ssk=botmanager_support@radware.com&ssm=43967945345797806102732602122341&ssn=4fb2c016cc432dca7f8e076574cb58c24a68afa689bb-9edc-4553-b67e48&sso=da37fa43-205690859618cf4d86846845b4e5c636f690c6e0bfb0ffcd&ssp=67192310701797475506179747489861899&ssq=05820437910335447420079103305161288034022&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMGFmYTY4OWJiLTllZGMtNDU1My1iYTQzLTIwNTY5MDg1OTYxODEtMTc5NzQ3OTEwMzQ1MzAtMDAxNTQ0ZWI1MTZmNDhjNmUwYjEwIiwidXpteCI6IjdmYzAwMDc4MmE1YzJiLWY2OWQtNGJkYy05YzE1LTg4ZjE3NWUzMmQwMTEtMTc5NzQ3OTEwMzQ1MzAtMDEyMzRiNDgxZDZkNTE2ZDYzNDEwIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=decdb888-b79d-4b58-8202-bb00188029ce&ssb=90382324391&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fpaisabazaar-federal-cobranded-credit-card&ssi=b387008b-e42i-4d77-b282-c8dcddffef0f&ssk=botmanager_support@radware.com&ssm=91246261480182778109879567608645&ssn=25b55c2534b1d70c551ea7b670523ba78f419ec6d598-6a13-4405-8bb083&sso=5cc1091d-b9c8efa52fb4b617a7de1201e416e123c3018a5e0ce18cd0&ssp=32943645361797518936179759562126965&ssq=60858917861480788917278614431480574215713&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA5ZWM2ZDU5OC02YTEzLTQ0MDUtODkxZC1iOWM4ZWZhNTJmYjQxLTE3OTc1Nzg2MTQ2MTkwLTAwMWMxMjU4ZTc0OTk4NGVkMDkxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIiwidXpteCI6IjdmYzAwMDlkYjc3OWUwLTIwYTEtNDQxOC1iM2JkLTE0ZThlZGUxMTJiMTEtMTc5NzU3ODYxNDYxOTAtMDEyZWRiNmRiZDE3ODYyODBjZjEwIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "cf5c7231604a5844",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.federal.bank.in/tnc-federal-rupay-wave-credit-card-cashback",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-deep",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=ca66f95b-ca2e-40a5-b977-ba46cd40410a&ssb=21011311661&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ftnc-federal-rupay-wave-credit-card-cashback&ssi=419b4c84-e42i-400c-a429-cb143cc2ee22&ssk=botmanager_support@radware.com&ssm=44060807078866553101997758030347&ssn=f754d59d09fe059baeb53ff5e33804631a0d1de14b48-89e4-40af-8abc8d&sso=70620201-f89367ba752b1ff3fe424587198d905e3667209f72747584&ssp=42963204071797572307179755331301814&ssq=68228147861660531516578616279902686075822&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDFkZTE0YjQ4LTg5ZTQtNDBhZi04MjAxLWY4OTM2N2JhNzUyYjEtMTc5NzU3ODYxNjYyNjAtMDAxNmJiNTQ5ZjM5MTMwNDY4ZTEwIiwidXpteCI6IjdmYzAwMGU5YzYzNTZkLWY4NzYtNDA2NC04NDMyLTEwNjJjZThkZDFlMjEtMTc5NzU3ODYxNjYyNjAtMDEyYjkwMmYyNDRlMDhkMTVjZTEwIn0= (was https://validate.perfdrive.com/?ssa=4dec775b-fad1-45f1-8c89-f19a4c5b8b7f&ssb=47836302242&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ftnc-federal-rupay-wave-credit-card-cashback&ssi=df0a5aba-e42i-48de-b1ea-704acf538a44&ssk=botmanager_support@radware.com&ssm=50327852873854421103671320068392&ssn=b3442198efdba0cc61b2b8b89007b0a72d7ac139598d-4d6b-4609-8baaa3&sso=762eb0a8-3ebaba11b34fbb2e77484547a012dff868f4ede061065498&ssp=65260799781797424155179741474656397&ssq=95204487914103099030279141503072564542155&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjMTM5NTk4ZC00ZDZiLTQ2MDktODBhOC0zZWJhYmExMWIzNGYxLTE3OTc0NzkxNDE1MjUwLTAwMTVjNjRmNWMwZmYxMjJkOWIxMCIsInV6bXgiOiI3ZmMwMDA4MmU3NzdiZS1hZGNlLTRjZWMtYjQwMi1kNDM0NGE0YmIxODkxLTE3OTc0NzkxNDE1MjUwLTAxMjkzNjdjZDI4ZWZiYjhiZWYxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=4dec775b-fad1-45f1-8c89-f19a4c5b8b7f&ssb=47836302242&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ftnc-federal-rupay-wave-credit-card-cashback&ssi=df0a5aba-e42i-48de-b1ea-704acf538a44&ssk=botmanager_support@radware.com&ssm=50327852873854421103671320068392&ssn=b3442198efdba0cc61b2b8b89007b0a72d7ac139598d-4d6b-4609-8baaa3&sso=762eb0a8-3ebaba11b34fbb2e77484547a012dff868f4ede061065498&ssp=65260799781797424155179741474656397&ssq=95204487914103099030279141503072564542155&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjMTM5NTk4ZC00ZDZiLTQ2MDktODBhOC0zZWJhYmExMWIzNGYxLTE3OTc0NzkxNDE1MjUwLTAwMTVjNjRmNWMwZmYxMjJkOWIxMCIsInV6bXgiOiI3ZmMwMDA4MmU3NzdiZS1hZGNlLTRjZWMtYjQwMi1kNDM0NGE0YmIxODkxLTE3OTc0NzkxNDE1MjUwLTAxMjkzNjdjZDI4ZWZiYjhiZWYxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=ca66f95b-ca2e-40a5-b977-ba46cd40410a&ssb=21011311661&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ftnc-federal-rupay-wave-credit-card-cashback&ssi=419b4c84-e42i-400c-a429-cb143cc2ee22&ssk=botmanager_support@radware.com&ssm=44060807078866553101997758030347&ssn=f754d59d09fe059baeb53ff5e33804631a0d1de14b48-89e4-40af-8abc8d&sso=70620201-f89367ba752b1ff3fe424587198d905e3667209f72747584&ssp=42963204071797572307179755331301814&ssq=68228147861660531516578616279902686075822&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDFkZTE0YjQ4LTg5ZTQtNDBhZi04MjAxLWY4OTM2N2JhNzUyYjEtMTc5NzU3ODYxNjYyNjAtMDAxNmJiNTQ5ZjM5MTMwNDY4ZTEwIiwidXpteCI6IjdmYzAwMGU5YzYzNTZkLWY4NzYtNDA2NC04NDMyLTEwNjJjZThkZDFlMjEtMTc5NzU3ODYxNjYyNjAtMDEyYjkwMmYyNDRlMDhkMTVjZTEwIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "67a0bf1d0b5cd7a3",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.federal.bank.in/common-myths-about-credit-card-emis-debunked",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-deep",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=d75d6ccb-d1cd-46b0-844a-668ae007e4ee&ssb=22907352580&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcommon-myths-about-credit-card-emis-debunked&ssi=ed9a9d5a-e42i-4874-bf4c-ae67d7f84ab9&ssk=botmanager_support@radware.com&ssm=05070644611391936102457403850539&ssn=2144b25e4092f9996b11f62513e1d2fd844058c2ee0e-ea47-4b29-8e2326&sso=3d6fb9f2-1a45c4c2fd7c7af16dfdd5d24d062daba304431e1f272fe6&ssp=17623728181797558045179751363926177&ssq=69068507861822786809678618474147815365670&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDU4YzJlZTBlLWVhNDctNGIyOS04OWYyLTFhNDVjNGMyZmQ3YzEtMTc5NzU3ODYxODYxMzAtMDAxMGJjMTUzMTcyZDRhOWRiNTEwIiwidXpteCI6IjdmYzAwMGNhMWYxNDdiLWRiMTgtNDNkNC1iNGIzLTYyMGM2ZDEzMDI5YjEtMTc5NzU3ODYxODYxMzAtMDEyYmFlZDJlOGZmYjdlMTNkZjEwIn0= (was https://validate.perfdrive.com/?ssa=a1249a40-671a-4076-b919-8e2136e4cb09&ssb=67147320571&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcommon-myths-about-credit-card-emis-debunked&ssi=a34e85af-e42i-4a7e-b9cd-2e839add4203&ssk=botmanager_support@radware.com&ssm=73608408814823268107464417650631&ssn=1f0859913e4eadbaa2b06ea7275aefdbe126a755bd5c-aa57-4788-9211a2&sso=454ba90e-a868669e68b53a514d4b5b7750e261834266cbbedab9dd2e&ssp=80550557411797430021179749208063172&ssq=07133247900401006549979004332302124348066&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZjU2OTY5MDAtMzIyMS00NTljLWI2ZjMtNDA2NDQ0YTdkNjI5MS0xNzk3NDc5MDA0MjcwMC0wMTI4MTg0YmE4N2Q3YzA2YmRhMTAiLCJfX3V6bWYiOiI3ZjkwMDBhNzU1YmQ1Yy1hYTU3LTQ3ODgtOTkwZS1hODY4NjY5ZTY4YjUxLTE3OTc0NzkwMDQyNzAwLTAwMTFlYjdiZmQzMGYzODM3NDgxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=a1249a40-671a-4076-b919-8e2136e4cb09&ssb=67147320571&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcommon-myths-about-credit-card-emis-debunked&ssi=a34e85af-e42i-4a7e-b9cd-2e839add4203&ssk=botmanager_support@radware.com&ssm=73608408814823268107464417650631&ssn=1f0859913e4eadbaa2b06ea7275aefdbe126a755bd5c-aa57-4788-9211a2&sso=454ba90e-a868669e68b53a514d4b5b7750e261834266cbbedab9dd2e&ssp=80550557411797430021179749208063172&ssq=07133247900401006549979004332302124348066&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZjU2OTY5MDAtMzIyMS00NTljLWI2ZjMtNDA2NDQ0YTdkNjI5MS0xNzk3NDc5MDA0MjcwMC0wMTI4MTg0YmE4N2Q3YzA2YmRhMTAiLCJfX3V6bWYiOiI3ZjkwMDBhNzU1YmQ1Yy1hYTU3LTQ3ODgtOTkwZS1hODY4NjY5ZTY4YjUxLTE3OTc0NzkwMDQyNzAwLTAwMTFlYjdiZmQzMGYzODM3NDgxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=d75d6ccb-d1cd-46b0-844a-668ae007e4ee&ssb=22907352580&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcommon-myths-about-credit-card-emis-debunked&ssi=ed9a9d5a-e42i-4874-bf4c-ae67d7f84ab9&ssk=botmanager_support@radware.com&ssm=05070644611391936102457403850539&ssn=2144b25e4092f9996b11f62513e1d2fd844058c2ee0e-ea47-4b29-8e2326&sso=3d6fb9f2-1a45c4c2fd7c7af16dfdd5d24d062daba304431e1f272fe6&ssp=17623728181797558045179751363926177&ssq=69068507861822786809678618474147815365670&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDU4YzJlZTBlLWVhNDctNGIyOS04OWYyLTFhNDVjNGMyZmQ3YzEtMTc5NzU3ODYxODYxMzAtMDAxMGJjMTUzMTcyZDRhOWRiNTEwIiwidXpteCI6IjdmYzAwMGNhMWYxNDdiLWRiMTgtNDNkNC1iNGIzLTYyMGM2ZDEzMDI5YjEtMTc5NzU3ODYxODYxMzAtMDEyYmFlZDJlOGZmYjdlMTNkZjEwIn0="
+   ],
+   "status": "new"
+  },
+  {
+   "id": "014f2eb76d186f96",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.federal.bank.in/federal-bank-debit-cards-credit-cards-airport-lounge-program",
+   "detected_at": "2026-12-18T07:01:38.067691Z",
+   "source_layer": "sitemap-deep",
+   "category": "Redirect changed",
+   "importance": "Medium",
+   "summary": "Page now redirects to https://validate.perfdrive.com/?ssa=d743feaa-b2ab-4a44-86f2-e490d92399dc&ssb=39214373153&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-debit-cards-credit-cards-airport-lounge-program&ssi=81933add-e42i-452c-995b-f738c8f13319&ssk=botmanager_support@radware.com&ssm=27786425091306891105375436098253&ssn=caa3773162b93ff5aa269b123c302295efa756fc2a8b-87ad-4c49-a58d5d&sso=5bef39e3-9a3fd23848d4b16393724aae5ff69d1b39af4c56baa02df0&ssp=62438451651797505612179759124560602&ssq=28823217864899385158078648115042494559955&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOTAyYmFhOWYtYzVjZC00YWIxLWFiOTEtMmIxMjhhNDkzOThiMS0xNzk3NTc4NjQ4NjcwMC0wMTIzNzc0YzVmYjdkYWQ3OGM2MTAiLCJfX3V6bWYiOiI3ZjkwMDA1NmZjMmE4Yi04N2FkLTRjNDktYTllMy05YTNmZDIzODQ4ZDQxLTE3OTc1Nzg2NDg2NzAwLTAwMTc5Yjc1ZTFiMzY1MzUzZmExMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0= (was https://validate.perfdrive.com/?ssa=8d478e1a-b058-46a5-9993-4bd58f94c992&ssb=64982350305&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-debit-cards-credit-cards-airport-lounge-program&ssi=3e5d9d55-e42i-42d6-a94b-2f8803fa44f0&ssk=botmanager_support@radware.com&ssm=98058072308723797109947265830608&ssn=2b791b90f07ab34b47852dca2ea7c3bd6fca9b9388b0-522e-4bb9-90f364&sso=3352bca5-0ecd66aaca4bc5faf69cae39497b04d12eb58be6f840e90e&ssp=41447839311797482854179740232362648&ssq=56653817903971029548879039422683696727486&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDliOTM4OGIwLTUyMmUtNGJiOS05Y2E1LTBlY2Q2NmFhY2E0YjEtMTc5NzQ3OTAzOTM0MzAtMDAxZTc2OGZlNTBmYzY0MzU0MDEwIiwidXpteCI6IjdmYzAwMDY2ZTgyMjhkLWMyMTAtNGNkZS1iZjg3LTMzMzJjYzg2NzRhYjEtMTc5NzQ3OTAzOTM0MzAtMDEyZmM0OTkwYjFjZDJkY2Q0MjEwIn0=); tracking target moved",
+   "before": [
+    "https://validate.perfdrive.com/?ssa=8d478e1a-b058-46a5-9993-4bd58f94c992&ssb=64982350305&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-debit-cards-credit-cards-airport-lounge-program&ssi=3e5d9d55-e42i-42d6-a94b-2f8803fa44f0&ssk=botmanager_support@radware.com&ssm=98058072308723797109947265830608&ssn=2b791b90f07ab34b47852dca2ea7c3bd6fca9b9388b0-522e-4bb9-90f364&sso=3352bca5-0ecd66aaca4bc5faf69cae39497b04d12eb58be6f840e90e&ssp=41447839311797482854179740232362648&ssq=56653817903971029548879039422683696727486&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDliOTM4OGIwLTUyMmUtNGJiOS05Y2E1LTBlY2Q2NmFhY2E0YjEtMTc5NzQ3OTAzOTM0MzAtMDAxZTc2OGZlNTBmYzY0MzU0MDEwIiwidXpteCI6IjdmYzAwMDY2ZTgyMjhkLWMyMTAtNGNkZS1iZjg3LTMzMzJjYzg2NzRhYjEtMTc5NzQ3OTAzOTM0MzAtMDEyZmM0OTkwYjFjZDJkY2Q0MjEwIn0="
+   ],
+   "after": [
+    "https://validate.perfdrive.com/?ssa=d743feaa-b2ab-4a44-86f2-e490d92399dc&ssb=39214373153&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffederal-bank-debit-cards-credit-cards-airport-lounge-program&ssi=81933add-e42i-452c-995b-f738c8f13319&ssk=botmanager_support@radware.com&ssm=27786425091306891105375436098253&ssn=caa3773162b93ff5aa269b123c302295efa756fc2a8b-87ad-4c49-a58d5d&sso=5bef39e3-9a3fd23848d4b16393724aae5ff69d1b39af4c56baa02df0&ssp=62438451651797505612179759124560602&ssq=28823217864899385158078648115042494559955&ssr=My40Mi4xNTcuNDU=&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwOTAyYmFhOWYtYzVjZC00YWIxLWFiOTEtMmIxMjhhNDkzOThiMS0xNzk3NTc4NjQ4NjcwMC0wMTIzNzc0YzVmYjdkYWQ3OGM2MTAiLCJfX3V6bWYiOiI3ZjkwMDA1NmZjMmE4Yi04N2FkLTRjNDktYTllMy05YTNmZDIzODQ4ZDQxLTE3OTc1Nzg2NDg2NzAwLTAwMTc5Yjc1ZTFiMzY1MzUzZmExMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0="
+   ],
+   "status": "new"
+  }
+ ]
 }

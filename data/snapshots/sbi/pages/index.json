@@ -1,11 +1,12 @@
 {
  "https://sbi.bank.in/": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "517ca28bfad8f2e5.json",
   "final_url": "https://sbi.bank.in/",
-  "last_checked_at": "2026-12-17T03:22:38.284562Z",
-  "page_type": "Homepage"
+  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "page_type": "Homepage",
+  "title": "Request Rejected"
  },
  "https://sbi.bank.in/web/agri-rural/agriculture-banking/government-schemes/weaver-s-credit-card-wms-": {
   "baseline": true,

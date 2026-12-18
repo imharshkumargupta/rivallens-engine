@@ -1,11 +1,12 @@
 {
  "https://www.hdfc.bank.in/": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "41e9d7b8977dc034.json",
   "final_url": "https://www.hdfc.bank.in/",
-  "last_checked_at": "2026-12-17T03:22:38.284562Z",
-  "page_type": "Homepage"
+  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "page_type": "Homepage",
+  "title": "Personal Banking & Netbanking Services | HDFC Bank"
  },
  "https://www.hdfc.bank.in/accounts/support/deposit-slip-tnc": {
   "baseline": true,
@@ -648,11 +649,12 @@
   "page_type": "Loans (other)"
  },
  "https://www.hdfc.bank.in/interest-rates": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "c20acf04ea20dc80.json",
   "final_url": "https://www.hdfc.bank.in/interest-rates",
-  "last_checked_at": "2026-12-17T03:22:38.284562Z",
-  "page_type": "FD Rates"
+  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "page_type": "FD Rates",
+  "title": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank"
  }
 }
