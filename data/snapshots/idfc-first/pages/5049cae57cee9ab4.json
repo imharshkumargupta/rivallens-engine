@@ -1,6 +1,6 @@
 {
  "ctas": [],
- "hash": "b37d16be0c14d601",
+ "hash": "43c1da0553be5c10",
  "headings": [
   "Overview",
   "Features and benefits",
@@ -168,7 +168,7 @@
   "FAQs",
   "Manage your Passkey",
   "Payment Passkey for IDFC FIRST Bank Visa Credit Cards",
-  "A faster, safer way to approve online payments- no OTP required",
+  "A faster, safer way to approve online payments - no OTP required",
   "What is Payment Passkey",
   "Payment Passkey is a secure way to authenticate online card payments using your fingerprint, Face ID, device PIN, or unlock pattern instead of an OTP. IDFC FIRST Bank is introducing Payment Passkey on its Visa Credit Cards, enabling faster, safer, and hassle-free payments across Passkey-enabled merchants with a simple one-time setup.",
   "What are the benefits of Payment Passkey?",
@@ -212,7 +212,7 @@
   "What happens if my device is lost, stolen, or replaced?",
   "If your phone is lost or stolen, your Passkey cannot be used without your fingerprint, Face ID, device PIN, or unlock pattern. Even if someone gains possession of your device, they cannot authenticate payments without this verification.",
   "Can I use my Passkey on a shared device?",
-  "Payment Passkey is designed for personal devices only. IDFC FIRST Bank recommends using it only on your personal devices only.",
+  "Payment Passkey is designed for personal devices only. IDFC FIRST Bank recommends using it only on your personal devices.",
   "What happens if my IDFC FIRST Bank Credit Card is lost or replaced?",
   "Once you receive your replacement card, no immediate action is required. Simply use the new card for an online transaction, and you will be guided through the Passkey setup process during checkout.",
   "Can I delete or disable my Payment Passkey?",

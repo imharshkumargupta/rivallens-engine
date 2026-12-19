@@ -1,0 +1,27 @@
+{
+ "ctas": [],
+ "hash": "a8356d5278f61444",
+ "headings": [
+  "Disclaimer"
+ ],
+ "lines": [
+  "Cards",
+  "Credit Card",
+  "Scan and Pay Credit Card Bill",
+  "Scan and Pay ICICI Bank Credit Card Bill",
+  "To make the payment, follow the simple steps:",
+  "1. Click on \u2018Proceed\u2019 and enter your credit card number, as required.",
+  "2. Check and verify the details displayed.",
+  "3. Enter the amount you wish to pay (we recommend that you clear the entire overdue amount to avoid any future late payment charges).",
+  "4. Click on \u2018Generate QR Code\u2019.",
+  "5. Log in to any UPI enabled app or BHIM app on your phone and scan the generated QR code.",
+  "6. Proceed with making the payment.",
+  "7. Once the payment is processed, you will receive a success confirmation along with the transaction number.",
+  "Proceed",
+  "View demo",
+  "close disclaimer modal",
+  "Disclaimer"
+ ],
+ "meta_description": "Pay ICICI Bank credit card bills through UPI for a smooth and secure online experience. Manage payments anytime with ease.",
+ "title": "Scan & Pay ICICI Bank Credit Card Bill Instantly via UPI"
+}

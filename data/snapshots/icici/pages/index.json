@@ -4,7 +4,7 @@
   "consecutive_failures": 0,
   "file": "00cb4bd94788ce2f.json",
   "final_url": "https://www.icici.bank.in/",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Homepage",
   "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
  },
@@ -192,6 +192,24 @@
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Credit Cards"
  },
+ "https://www.icici.bank.in/account-aggregator": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "409931002526909a.json",
+  "final_url": "https://www.icici.bank.in/account-aggregator",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Accounts (other)",
+  "title": "ICICI Bank Account Aggregator: Share Financial Data Securely"
+ },
+ "https://www.icici.bank.in/account-aggregator/banks-list": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "64b8f78caf77d8ce.json",
+  "final_url": "https://www.icici.bank.in/account-aggregator/banks-list",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Accounts (other)",
+  "title": "Live Banks on Account Aggregator"
+ },
  "https://www.icici.bank.in/blogs/corporate-fixed-deposits/understanding-overdraft-against-fixed-deposit-and-its-benefits": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -255,6 +273,96 @@
   "final_url": "https://www.icici.bank.in/personal-banking/blogs/accounts/saving-account/dishonoured-cheque",
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Savings Account"
+ },
+ "https://www.icici.bank.in/business-banking/business-loans/commercial-business-loans/commercial-bussiness-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "858c1cb884fad272.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/commercial-business-loans/commercial-bussiness-loan",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Commercial Business Loans for Vehicles, Machinery & Construction Equipment's - ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/business-loans/commercial-business-loans/construction-equipment-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "151b3ce88c99dfa1.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/commercial-business-loans/construction-equipment-loans",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Construction Equipment Loans - Finance for Machinery - ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c2629ccfb3d47938.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "healthcare-equipment-loans"
+ },
+ "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/application-process": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "19d599298298f332.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/application-process",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Healthcare Equipment Loans Application Process - ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e9042dbc684e2f0a.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/eligibility",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Healthcare Equipment Loans Eligibility - ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/interest-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f289fa215be0a06c.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/interest-rates",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Healthcare Equipment Loans Interest Rates - ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/loan-amount": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "10a424f0b2729033.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/loan-amount",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Healthcare Equipment Loans Loan Amount - ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/repayment": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e3b557fc2a42eb2c.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/repayment",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Healthcare Equipment Loans Repayment - ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/sanctioning": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ad16a20f31c25b42.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/sanctioning",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Healthcare Equipment Loans Sanctioning - ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/service-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "576ca30e1dd0861d.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/healthcare-equipment-loans/service-charges",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Healthcare Equipment Loans Service Charges and Fees - ICICI Bank"
  },
  "https://www.icici.bank.in/business-banking/business-loans/insta-od": {
   "baseline": true,
@@ -349,6 +457,87 @@
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Cards (other)"
  },
+ "https://www.icici.bank.in/business-banking/finance/business-term-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a37854290fe07ec4.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/term-loan",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Term Loan- ICICI Bank Business loans"
+ },
+ "https://www.icici.bank.in/business-banking/finance/fd-overdraft": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "61ac4f90136055af.json",
+  "final_url": "https://www.icici.bank.in/business-banking/finance/fd-overdraft",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "FD / Deposits",
+  "title": "Request FDOD Closure with ICICI Bank Online"
+ },
+ "https://www.icici.bank.in/business-banking/finance/gst-business-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "dae7194176a5bc91.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/working-capital-basis-gst-returns",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "GST Business Loan: Loan against GST Returns | ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/finance/instaod-savings-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6fb4b32df948221f.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/insta-od/savings-account",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Savings Account",
+  "title": "InstaOD for Savings Account (SAOD) | ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/finance/loans-business-expansion": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e51330f74a51423a.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/term-loan",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Term Loan- ICICI Bank Business loans"
+ },
+ "https://www.icici.bank.in/business-banking/finance/loans-charges-applicable": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ade0cd5430b2c8cd.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/schedule-of-charges",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Schedule of Charges"
+ },
+ "https://www.icici.bank.in/business-banking/finance/loans-for-new-entities": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ad711c4bde8a2796.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Get Business Loans Online Instantly | ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/finance/loans-importers-exporters": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5217bde0079e20c9.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Get Business Loans Online Instantly | ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/finance/loans-without-financials": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0c465e12b5e832be.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Get Business Loans Online Instantly | ICICI Bank"
+ },
  "https://www.icici.bank.in/business-banking/fixed-deposit": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -383,6 +572,492 @@
   "final_url": "https://www.icici.bank.in/business-banking/iplay/manage-your-fixed-deposit-on-corporate-internet-banking",
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/corporate/cardless-cash-withdrawal": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "02dcd2cd19572d70.json",
+  "final_url": "https://www.icici.bank.in/business-banking/cms/payment-solutions",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Cards (other)",
+  "title": "Payment Solutions"
+ },
+ "https://www.icici.bank.in/corporate/custodialservices/fundaccounting": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4e90013bc3478266.json",
+  "final_url": "https://www.icici.bank.in/business-banking/capital-market-and-securities-market-services/custodial-services/fund-accounting-services",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Accounts (other)",
+  "title": "Fund Accounting Services"
+ },
+ "https://www.icici.bank.in/corporate/custodialservices/step-by-step-procedure-for-opening-a-new-demat-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8251339c6ff82c20.json",
+  "final_url": "https://www.icici.bank.in/business-banking/capital-market-and-securities-market-services/custodial-services/digital-demat-account-opening-for-pms-end-clients",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Investments / Mutual Funds",
+  "title": "Digital Demat Account Opening for PMS end Clients"
+ },
+ "https://www.icici.bank.in/corporate/fixed-deposit/corporate-fd-interest-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b115db0b6aca4c7a.json",
+  "final_url": "https://www.icici.bank.in/business-banking/fixed-deposit/fd-interest-rates",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "FD / Deposits",
+  "title": "FD Interest Rates - Check Current 2024 Fixed Deposit Rates"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/bespoke-services": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "797f55b4129fee2e.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/derivatives",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Derivatives - Interest Rate Swaps - ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/bespoke-services/bespoke-services": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "abf7a96f2af3f40d.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/derivatives",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Derivatives - Interest Rate Swaps - ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/bespoke-services/collateralised": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "abb257c06d42d2ff.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/derivatives",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Derivatives - Interest Rate Swaps - ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/bond-desk/bond-desk": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d5b5c086519a8fca.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/bonds?ITM=nli_contactUs_na_megamenuItem_4_CMS_globalMarketServices_bondDesk_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Bonds"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/customer-centric/customer-centric": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a712a1ef7546625d.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/derivatives",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Derivatives - Interest Rate Swaps - ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/derivatives-desk": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6b383e0e0a690a25.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/derivatives",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Derivatives - Interest Rate Swaps - ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/derivatives-desk/currency-futures": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1c6ce8793057c313.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/derivatives",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Derivatives - Interest Rate Swaps - ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/derivatives-desk/currency-swaps": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "40320ac6978141ff.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/derivatives",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Derivatives - Interest Rate Swaps - ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/derivatives-desk/derivatives-desk": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6151094f23da72e4.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/derivatives?ITM=nli_notice_na_megamenuItem_2_CMS_globalMarketServices_derivativesDesk_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Derivatives - Interest Rate Swaps - ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/derivatives-desk/options": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4db4d31af9468094.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/derivatives",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Derivatives - Interest Rate Swaps - ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/forex/overview": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9db4c4f0d19bae41.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets?ITM=nli_rdInterestRates_na_megamenuItem_1CTA_CMS_globalMarketServices_viewAll_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Global Market Services & Treasury Solutions"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/forex/overview-1": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0c17122c1580bbe5.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Global Market Services & Treasury Solutions"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/forexdesk/forex-desk": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "93958255e3be9791.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/forex?ITM=nli_ifscCode_na_megamenuItem_1_CMS_globalMarketServices_forexDesk_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Forex"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/gold-metal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8dd8579603829341.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/bullion?ITM=nli_customerCare_na_megamenuItem_3_CMS_globalMarketServices_bullionDesk_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Bullion"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/gold-metal-loan/gold-outright-sale": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9bb993904b9f68f6.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/bullion?ITM=nli_ifscCode_na_megamenuItem_8_CMS_globalMarketServices_goldOutrightSale_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Bullion"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/product-disclosure": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7d61c41c88c4f520.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/product-disclosure",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "ICICI Bank.com : Corporate Banking | Global Markets | Forex Desk"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/remittances": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e4c3acaed5687503.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/forex",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Forex"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/remittances/edealz": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "49d73cb5adce54ad.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/forex",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Forex"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/remittances/fx-markets": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c65fd7683170d845.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/forex",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Forex"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/remittances/fx-on-call": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "01f689ce99e10a14.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/forex",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Forex"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/remittances/fxonline": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2a68856e978d4fd9.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/forex",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Forex"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/remittances/fxretail": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "65bb2d8cff069178.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/forex",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Forex"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/remittances/itreasury": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0b15068ac0fc81ac.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/forex",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Forex"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/structured/private-banking": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f455e0950f572062.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Global Market Services & Treasury Solutions"
+ },
+ "https://www.icici.bank.in/corporate/forex-treasury-ser/structured/structured": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2ac449e7e56a5f3e.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Global Market Services & Treasury Solutions"
+ },
+ "https://www.icici.bank.in/corporate/generalbanking/fixed-deposit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6d3224fe328ae8d5.json",
+  "final_url": "https://www.icici.bank.in/business-banking/fixed-deposit?ITM=nli_lifeInsurance_insurance_lifeInsurance_megamenuItem_2CTA_CMS_deposits_openFd_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "FD / Deposits",
+  "title": "Corporate Fixed Deposit"
+ },
+ "https://www.icici.bank.in/corporate/generalbanking/fixed-deposit/overdraft-against-fixed-deposits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2da2d804b861158b.json",
+  "final_url": "https://www.icici.bank.in/business-banking/fixed-deposit/overdraft-against-fd",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "FD / Deposits",
+  "title": "Corporate FDOD: Avail Overdraft Against Fixed Deposit"
+ },
+ "https://www.icici.bank.in/corporate/generalbanking/fixeddeposit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cd67966d959b7e54.json",
+  "final_url": "https://www.icici.bank.in/business-banking/fixed-deposit?ITM=nli_lifeInsurance_insurance_lifeInsurance_megamenuItem_2CTA_CMS_deposits_openFd_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "FD / Deposits",
+  "title": "Corporate Fixed Deposit"
+ },
+ "https://www.icici.bank.in/corporate/generalbanking/fixeddeposit/eligibility-and-benefits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a5320e6d134110c5.json",
+  "final_url": "https://www.icici.bank.in/business-banking/fixed-deposit",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "FD / Deposits",
+  "title": "Corporate Fixed Deposit"
+ },
+ "https://www.icici.bank.in/corporate/generalbanking/fixeddeposit/overdraft-fd": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f59610e85fcb9317.json",
+  "final_url": "https://www.icici.bank.in/business-banking/fixed-deposit/overdraft-against-fd",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "FD / Deposits",
+  "title": "Corporate FDOD: Avail Overdraft Against Fixed Deposit"
+ },
+ "https://www.icici.bank.in/corporate/generalbanking/fixeddeposit/types-of-fd": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "522e31296031a0b6.json",
+  "final_url": "https://www.icici.bank.in/business-banking/fixed-deposit",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "FD / Deposits",
+  "title": "Corporate Fixed Deposit"
+ },
+ "https://www.icici.bank.in/corporate/generalbanking/fixeddeposit/ways-to-book-fd": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5ff6c611a27a762b.json",
+  "final_url": "https://www.icici.bank.in/business-banking/fixed-deposit",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "FD / Deposits",
+  "title": "Corporate Fixed Deposit"
+ },
+ "https://www.icici.bank.in/corporate/generalbanking/industry-current-accounts": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9922578eb224de55.json",
+  "final_url": "https://www.icici.bank.in/business-banking",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Current Account",
+  "title": "Business Banking: Current Accounts, Loans & Trade | ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/generalbanking/overdraft-against-fixed-deposit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "de61e9eb75a24d8a.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/overdraft-against-fd",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "FD / Deposits",
+  "title": "Avail Overdraft Against FD - Eligibility, Low Interest Rate | ICICI Bank | ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/global-markets/forex/adii-ffmc-for-currency-notes": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0c456c734f80e700.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/forex/forex-card-rates/adii-ffmc-for-currency-notes",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "ICICI Bank Forex Card Rates for ADII/FFMC for Currency Notes"
+ },
+ "https://www.icici.bank.in/corporate/global-markets/forex/forex-card-rate": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cd4565e5c3882c1d.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/forex/forex-card-rates",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Forex Rates | Foreign Exchange Rate in India \u2013 ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/globaltradeservice/remittances": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a537e9a9af5de5f9.json",
+  "final_url": "https://www.icici.bank.in/business-banking/trade-solutions/remittances",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Remittances"
+ },
+ "https://www.icici.bank.in/corporate/gold-metal-loan-lead-disc": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4be65ffea128c2b3.json",
+  "final_url": "https://www.icici.bank.in/business-banking/global-markets/bullion",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Bullion"
+ },
+ "https://www.icici.bank.in/corporate/investment": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b8587c276b44595b.json",
+  "final_url": "https://www.icici.bank.in/corporate/investment/corp-investment",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Investments / Mutual Funds",
+  "title": "Investment | Investment Banking - ICICI Bank Corporate Banking"
+ },
+ "https://www.icici.bank.in/corporate/investment/corp-investment-1": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "587db5c153543423.json",
+  "final_url": "https://www.icici.bank.in/business-banking?ITM=nli_c6152_na_megamenuItem_1_CMS_exploreBusinessBanking_mergersAndAcquisitionsAdvisoryGroup_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Investments / Mutual Funds",
+  "title": "Business Banking: Current Accounts, Loans & Trade | ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/investment/corp-investment-4": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5da7c31abc0c1d83.json",
+  "final_url": "https://www.icici.bank.in/business-banking?ITM=nli_solutionsForImporters_na_megamenuItem_2_CMS_exploreBusinessBanking_internationalSyndicationGroup_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Investments / Mutual Funds",
+  "title": "Business Banking: Current Accounts, Loans & Trade | ICICI Bank"
+ },
+ "https://www.icici.bank.in/corporate/investment/debenture-trustee": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c1f15dfb32f1388d.json",
+  "final_url": "https://www.icici.bank.in/business-banking/debenture-trustee?ITM=nli_corporateForexCard_na_megamenuItem_3_CMS_exploreBusinessBanking_debentureTrusteeship_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Investments / Mutual Funds",
+  "title": "Debenture Trustee"
+ },
+ "https://www.icici.bank.in/home-buyers-guide/documents-required-home-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7b65337e44892c9f.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/documents-required",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Home Loan",
+  "title": "Documents Required for Home Loan 2026 \u2013 Checklist | ICICI Bank"
+ },
+ "https://www.icici.bank.in/interest-rate": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "06998c7c1f6ea0a5.json",
+  "final_url": "https://www.icici.bank.in/interest-rate",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Rates & Charges",
+  "title": "ICICI Bank Interest Rates Overview \u2013 2026 Updates"
+ },
+ "https://www.icici.bank.in/knowledge-hub/infographics/how-does-my-cibil-score-affect-my-home-loan-application": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2914114a94df8d5e.json",
+  "final_url": "https://www.icici.bank.in/blogs",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Home Loan",
+  "title": "Banking Blogs | Guide to Loans, Credit Cards, Insurance and Investments | ICICI Blog"
+ },
+ "https://www.icici.bank.in/knowledge-hub/infographics/icici-convenient-repayment-options-for-home-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c6548a5dd969d7f8.json",
+  "final_url": "https://www.icici.bank.in/blogs",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Home Loan",
+  "title": "Banking Blogs | Guide to Loans, Credit Cards, Insurance and Investments | ICICI Blog"
+ },
+ "https://www.icici.bank.in/knowledge-hub/infographics/interest-rates-overview-for-top-up-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "50c6c4188c172803.json",
+  "final_url": "https://www.icici.bank.in/blogs",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Rates & Charges",
+  "title": "Banking Blogs | Guide to Loans, Credit Cards, Insurance and Investments | ICICI Blog"
+ },
+ "https://www.icici.bank.in/knowledge-hub/infographics/the-interest-rate-on-your-home-loan-can-be-affected-by-these-factors": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "51847e243e8a40af.json",
+  "final_url": "https://www.icici.bank.in/blogs",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Home Loan",
+  "title": "Banking Blogs | Guide to Loans, Credit Cards, Insurance and Investments | ICICI Blog"
+ },
+ "https://www.icici.bank.in/knowledge-hub/infographics/top-up-loan-vs-personal-loan-everything-you-need-to-know": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a88daae9790b37d4.json",
+  "final_url": "https://www.icici.bank.in/knowledge-hub/infographics/top-up-loan-vs-personal-loan-everything-you-need-to-know",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Personal Loan",
+  "title": "Top up loan vs Personal Loan: Everything You Need To Know"
+ },
+ "https://www.icici.bank.in/knowledge-hub/infographics/what-are-the-factors-affecting-top-up-loan-interest-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "dd513f5b8bc74bc7.json",
+  "final_url": "https://www.icici.bank.in/knowledge-hub/infographics/what-are-the-factors-affecting-top-up-loan-interest-rates",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Rates & Charges",
+  "title": "7 Factors Affecting your Top-Up Loan Interest Rates | ICICI Bank"
  },
  "https://www.icici.bank.in/nri-banking/accounts/family-banking": {
   "baseline": true,
@@ -495,6 +1170,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "FD / Deposits",
   "title": "RFC Deposit Interest Rates \u2013 RFC Account | ICICI Bank"
+ },
+ "https://www.icici.bank.in/nri-banking/documents-form": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b14e75ccc3e3760b.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/documents-form",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "NRI Accounts",
+  "title": "Download NRI Account Forms & Documents - ICICI Bank"
  },
  "https://www.icici.bank.in/nri-banking/loans/home-improvement-loan": {
   "baseline": true,
@@ -616,6 +1300,15 @@
   "final_url": "https://www.icici.bank.in/nri-banking/videos/fd-demo",
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b8f460e4618e93e9.json",
+  "final_url": "https://www.icici.bank.in/offers",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Offers",
+  "title": "ICICI Bank Deals and Online Payment Offers: Coupons, & Promo Codes"
  },
  "https://www.icici.bank.in/offers/10-percent-instant-discount-up-to-on-tata-cliq-luxury": {
   "baseline": true,
@@ -1469,6 +2162,357 @@
   "page_type": "Debit Cards",
   "title": "Get 25% off on Zoho Books Subscription Plans"
  },
+ "https://www.icici.bank.in/offers/nearby-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4409eae08bad680c.json",
+  "final_url": "https://www.icici.bank.in/offers/nearby-offers",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Offers",
+  "title": "Deals & Offers, Discount Coupons & Vouchers - ICICI Internet Banking"
+ },
+ "https://www.icici.bank.in/online-services/atmfixeddeposit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "eb41fe426d2be814.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/iplay",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "FD / Deposits",
+  "title": "iPlay"
+ },
+ "https://www.icici.bank.in/online-services/clicktopayloan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "38e0bca89510130c.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/ways-to-bank/net-banking/online-services?ITM=nli_reraAccount_na_megamenuItem_2_CMS_payments_overdueLoanPayment_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Net Banking Services - ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/clicktopayloan/index": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ecd3fd92e3a334d2.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/ways-to-bank/net-banking/online-services",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Net Banking Services - ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/clicktopayloandc": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a571242715b2b2d0.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/credit-card-bill-payment",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Credit Card Bill Payment Online | ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/clicktopayloandc/diversion": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "78dad62fdab2a2b7.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/credit-card-bill-payment",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Credit Card Bill Payment Online | ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/clicktopayloandc/index": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d9836f6b15bbfb29.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/credit-card-bill-payment",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Credit Card Bill Payment Online | ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/forex": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8730ce2714be6be6.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services?ITM=nli_iplay_iplay_megamenuItem_3_CMS_payments_forexServices_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/forex/campaign": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "acd19dbf4806ab12.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services?ITM=nli_iplay_iplay_megamenuItem_3_CMS_payments_forexServices_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Offers",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/forex/foreign-exchange-need": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "027dd565a85b335f.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services?ITM=nli_iplay_iplay_megamenuItem_3_CMS_payments_forexServices_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/forex/forex40-tnc": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "54a698642f9c75e8.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services?ITM=nli_iplay_iplay_megamenuItem_3_CMS_payments_forexServices_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/forex/index": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "64084ec6abce7f93.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/forex/online-forex": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f1a5c510fcc8321f.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services?ITM=nli_iplay_iplay_megamenuItem_3_CMS_payments_forexServices_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/forex/smart_solutions": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "56f6e703964f7386.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services?ITM=nli_iplay_iplay_megamenuItem_3_CMS_payments_forexServices_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/forex/student-proposition/abbreviations": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d8ea5f43e758731f.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services?ITM=nli_iplay_iplay_megamenuItem_3_CMS_payments_forexServices_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/forex/student-proposition/calculate-your-finances": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f609ee2b7fe2ed59.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services?ITM=nli_iplay_iplay_megamenuItem_3_CMS_payments_forexServices_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/forex/student-proposition/exciting-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c923b7978d141aba.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services?ITM=nli_iplay_iplay_megamenuItem_3_CMS_payments_forexServices_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/forex/student-proposition/forex-solutions": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "138fd23808724251.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services/forex-solutions",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Forex Solutions - Student Forex Services - Student Finance"
+ },
+ "https://www.icici.bank.in/online-services/forex/student-proposition/international-student-identity-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "02d29b097eee01d0.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services/international-student-idcard",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "ISIC Card - Get International Student Identity Card | ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/forex/student-proposition/outward-remittances": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f0e7c783f832db9d.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services?ITM=nli_iplay_iplay_megamenuItem_3_CMS_payments_forexServices_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/forex/student-proposition/student-travel-insurance": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5a2ebbdb8c073d4e.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services?ITM=nli_iplay_iplay_megamenuItem_3_CMS_payments_forexServices_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Insurance",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/forex/test": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0211341855725321.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/monthly-average-balance-calculator",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Monthly Average Balance Calculator - MAB Calculator | ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/forex/you_need": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "898a24314cdfeb8c.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/forex-services?ITM=nli_iplay_iplay_megamenuItem_3_CMS_payments_forexServices_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "Buy Forex Online | Fast & Secure Foreign Currency Exchange"
+ },
+ "https://www.icici.bank.in/online-services/insurance": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "93f091f4bf7909ce.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/insurance",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Insurance",
+  "title": "ICICI Bank Insurance Plans | Life, Health & General Insurance"
+ },
+ "https://www.icici.bank.in/online-services/offer-zone": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1cbef4ec42c007ae.json",
+  "final_url": "https://www.icici.bank.in/offers",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Offers",
+  "title": "ICICI Bank Deals and Online Payment Offers: Coupons, & Promo Codes"
+ },
+ "https://www.icici.bank.in/online-services/offer-zone/tcfq": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e4321ee69da39580.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Offers",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/online-services/offer-zone/tcfq/cashbacktnc": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "806d0ebd7f1205f1.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/net-banking",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Offers",
+  "title": "Net Banking Offers: Exclusive Deals, Discounts & Promo Codes | ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/offer-zone/tcfq/offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1d5e73bdf726bd56.json",
+  "final_url": "https://www.icici.bank.in/offers",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Offers",
+  "title": "ICICI Bank Deals and Online Payment Offers: Coupons, & Promo Codes"
+ },
+ "https://www.icici.bank.in/online-services/offer-zone/tcfq/offers/ezeegors5000tncoct2013": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ff8590d864ce7575.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/net-banking",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Offers",
+  "title": "Net Banking Offers: Exclusive Deals, Discounts & Promo Codes | ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/offer-zone/tcfq/offers/magictncoct2013": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "78bcfe08bb0e368e.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/net-banking",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Offers",
+  "title": "Net Banking Offers: Exclusive Deals, Discounts & Promo Codes | ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/online-recharge/data-card-recharge": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "eef3b217909d1cd1.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/bill-payments-and-recharges",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Cards (other)",
+  "title": "Bill Payment - Pay Bills Online Quickly & Securely | ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/online-recharge/reliance-netconnect-data-card-online-recharge": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "efb4375055027cee.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/bill-payments-and-recharges",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Cards (other)",
+  "title": "Bill Payment - Pay Bills Online Quickly & Securely | ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/scan-to-pay/cards-payment": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "10cd9ba1824591fa.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/credit-card-bill-payment/scan-to-pay",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Cards (other)",
+  "title": "Scan & Pay ICICI Bank Credit Card Bill Instantly via UPI"
+ },
+ "https://www.icici.bank.in/online-services/scan-to-pay/loans-payment": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "351ae8438fe088c2.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/loan-payment",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Scan and Pay Loan Payments Online - ICICI Bank"
+ },
+ "https://www.icici.bank.in/online-services/three-in-one-account/main": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b5de55358fb28933.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/investments/three-in-one-account?ITM=nli_custodialServices_na_megamenuItem_2_CMS_explorePersonalBanking_investInStocks_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Accounts (other)",
+  "title": "Open 3-in-1 Account: Online Trading, Demat and Banking"
+ },
+ "https://www.icici.bank.in/online-services/three-in-one-account/moderate": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "309d51b3c7bea181.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Accounts (other)",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/online-services/three-in-one-account/neo-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "588a5e98b3449bae.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/investments/three-in-one-account?ITM=nli_custodialServices_na_megamenuItem_2_CMS_explorePersonalBanking_investInStocks_NLI",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Accounts (other)",
+  "title": "Open 3-in-1 Account: Online Trading, Demat and Banking"
+ },
+ "https://www.icici.bank.in/online-services/three-in-one-account/prime-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5989338ab66c56b2.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/investments/three-in-one-account/brokerage-plan",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Accounts (other)",
+  "title": "ICICI Bank Brokerage Plans & Trading Charges | 3-in-1 Account Charges"
+ },
+ "https://www.icici.bank.in/online-services/three-in-one-account/review": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "240e939d3ff6bd35.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Accounts (other)",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
  "https://www.icici.bank.in/personal-banking/accounts/savings-account/cashwithdrawl-non-iciciatm-query": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1654,7 +2698,7 @@
   "consecutive_failures": 0,
   "file": "cb52cd0f4cf32c48.json",
   "final_url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "FD Rates",
   "title": "FD Interest Rates - Check Latest Fixed Deposit Rates | ICICI Bank"
  },
@@ -1915,7 +2959,7 @@
   "consecutive_failures": 0,
   "file": "de102b6116fa66f4.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-interest-rates",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Personal Loan",
   "title": "Personal Loan Interest Rate (Dec'26) - Starts @ 10.25% | ICICI Bank"
  },
@@ -1936,6 +2980,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Personal Loan",
   "title": "Apply for a Instant Personal Loan in Vadodara | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/payments/fastag/fastag-portability-one-tag-overview": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f8fbc8477fd29044.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/fastag/fastag-portability-one-tag-overview",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "FASTag",
+  "title": "FASTag Portability (One Tag): Overview"
  },
  "https://www.icici.bank.in/personal-banking/payments/money-transfer/charges-limits-timings": {
   "baseline": true,
@@ -1972,5 +3025,266 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Business / MSME Loan",
   "title": "Eligibility Criteria - Working Capital Loans - Rural Banking"
+ },
+ "https://www.icici.bank.in/rural/agricorporate/forex": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ff77c96e75646c59.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Forex / Remittance",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/agritraders/loan-against-warehouse": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5d383932d7ad67d8.json",
+  "final_url": "https://www.icici.bank.in/rural/agritraders/loan-against-warehouse",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "Loan against Warehouse Receipt - Finance against Agri Commodities - ICICI Bank"
+ },
+ "https://www.icici.bank.in/rural/agritraders/loan-against-warehouse/cbfin": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e487a7f15a6acfe0.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/agritraders/loan-against-warehouse/document": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "138d1bb73ebe5c0c.json",
+  "final_url": "https://www.icici.bank.in/rural/agritraders/loan-against-warehouse/document",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "Documents required for Loan against Warehouse Receipt - Rural Banking"
+ },
+ "https://www.icici.bank.in/rural/agritraders/loan-against-warehouse/documents": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "76d3442030e0dc11.json",
+  "final_url": "https://www.icici.bank.in/rural/agritraders/loan-against-warehouse/documents",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "Documents Required for Loan Against Warehouse Receipt | ICICI Bank"
+ },
+ "https://www.icici.bank.in/rural/agritraders/loan-against-warehouse/moderate": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "799da702b2e6a8b7.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/agritraders/loan-against-warehouse/review": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6884eb5fcff66219.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/agritraders/working-capital-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "83cd6bbff8f1350f.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/agritraders/working-capital-loan/document": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "361fb4f6521ec018.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/agritraders/working-capital-loan/eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2b1d1549170728f1.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/agritraders/working-capital-loan/moderate": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5113df6f2291f40d.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/agritraders/working-capital-loan/review": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8af8c33f65e29ba5.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/agritraders/working-capital-loan/swcl": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9977b005f91c5269.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/agritraders/working-capital-loan/test": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d578681a1291a9fe.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Business / MSME Loan",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "af1c23924e98e2a3.json",
+  "final_url": "https://www.icici.bank.in/rural/loans",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Eligibility Criteria for Tractor Loan, Tractor Finance - Rural Banking"
+ },
+ "https://www.icici.bank.in/rural/loans/farmer-finance": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6bf0f6028fadc40d.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/kisan-credit-card",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Kisan Credit Card - Agri & Rural banking"
+ },
+ "https://www.icici.bank.in/rural/loans/farmer-finance/documents": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "afb9d6f621af9b36.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/kisan-credit-card",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Kisan Credit Card - Agri & Rural banking"
+ },
+ "https://www.icici.bank.in/rural/loans/farmer-finance/eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e5383b6ab21f30ad.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/kisan-credit-card",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Kisan Credit Card - Agri & Rural banking"
+ },
+ "https://www.icici.bank.in/rural/loans/farmer-finance/index": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b01c51a82fdcc3cc.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/kisan-credit-card",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Kisan Credit Card - Agri & Rural banking"
+ },
+ "https://www.icici.bank.in/rural/loans/farmer-finance/moderate": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "232084ff7d6614af.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/loans/farmer-finance/review": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "864a4b9cc0ab935b.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/loans/farmer-finance/rule-test": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7ceff3eea56fb1b1.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/kisan-credit-card",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Kisan Credit Card - Agri & Rural banking"
+ },
+ "https://www.icici.bank.in/rural/loans/farmer-finance/service-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cf414a04916c32b1.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/kisan-credit-card/service-charges",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Rates & Charges",
+  "title": "ICICI Bank.com : Agri & Rural Banking |loans| Farmer Finance | Service charges"
+ },
+ "https://www.icici.bank.in/rural/loans/loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5b3c09e586573c5a.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/tractor-loan",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Apply for Farm Equipment Loan Online | ICICI Bank"
+ },
+ "https://www.icici.bank.in/rural/loans/moderate": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b7000a638c48e2aa.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/loans/review": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2c5151546ee5181a.json",
+  "final_url": "https://www.icici.bank.in/",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
+ },
+ "https://www.icici.bank.in/rural/loans/tractor-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "df60347405d9af1b.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/tractor-loan",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Apply for Farm Equipment Loan Online | ICICI Bank"
+ },
+ "https://www.icici.bank.in/rural/loans/tractor-loan/documents": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f802a8298b86ca99.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/tractor-loan/documents-eligibility",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Documents Required for Tractor Loan"
+ },
+ "https://www.icici.bank.in/rural/loans/tractor-loan/eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "db171458f93a1ee7.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/tractor-loan/documents-eligibility",
+  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "page_type": "Loans (other)",
+  "title": "Documents Required for Tractor Loan"
  }
 }
