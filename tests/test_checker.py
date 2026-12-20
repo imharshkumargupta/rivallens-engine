@@ -41,12 +41,15 @@ class TestSitemapDiff(unittest.TestCase):
         old, _ = checker.parse_sitemap((FIXTURES / "sitemap-v1.xml").read_text())
         new, _ = checker.parse_sitemap((FIXTURES / "sitemap-v2.xml").read_text())
         records, queue = checker.diff_sitemap(
-            COMPANY, old, new, checker.now_utc())
+            COMPANY, old, new,
+            datetime(2026, 12, 19, tzinfo=timezone.utc))
         cats = {(r["category"], r["page_type"]) for r in records}
         self.assertIn(("New page", "Credit Cards"), cats)
         self.assertIn(("Page removed", "Offers"), cats)
-        self.assertTrue(any(r["category"].startswith("Page updated")
-                            for r in records))
+        # A moved lastmod alone is never a feed record; it only
+        # queues a deep diff (asserted via queue below).
+        self.assertFalse(any(r["category"].startswith("Page updated")
+                             for r in records))
         # blog lastmod must not surface as a DA record
         self.assertFalse(any(r["page_type"] == "Blog / Content"
                              for r in records))
@@ -284,13 +287,15 @@ class TestPdpSitemapDiff(unittest.TestCase):
                "https://b.invalid/savings-account": "2026-12-16",
                "https://b.invalid/branch/new-branch": "2026-12-16"}
         records, queue = checker.diff_sitemap(
-            COMPANY, old, new, checker.now_utc())
+            COMPANY, old, new,
+            datetime(2026, 12, 19, tzinfo=timezone.utc))
         by_cat = {(r["category"], r["page_type"], r["importance"])
                   for r in records}
         self.assertIn(("New page", "Credit Cards", "High"), by_cat)
         self.assertIn(("Page removed", "Credit Cards", "Medium"), by_cat)
-        self.assertTrue(any(r["category"].startswith("Page updated")
-                            for r in records))
+        # lastmod move: queued for deep diff, not a feed record
+        self.assertFalse(any(r["category"].startswith("Page updated")
+                             for r in records))
         # blog/branch churn produces nothing
         self.assertFalse(any("blog" in r["url"] or "branch" in r["url"]
                              for r in records))
@@ -512,3 +517,139 @@ class TestPdpsCatalogue(unittest.TestCase):
         self.assertEqual(checker.coverage_status(
             {"sitemap_entry_count": 10, "priority_pages_checked": 2,
              "priority_pages_failed": 1}), "partial")
+
+
+class TestFeedNoiseGuards(unittest.TestCase):
+    """20 Dec 2026: first-discovery/bot-wall noise must never reach
+    the team feed; genuine new pages still must."""
+
+    DAY = datetime(2026, 12, 19, tzinfo=timezone.utc)
+
+    def test_stale_lastmod_first_discovery_baselines_silently(self):
+        old = {"https://b.invalid/credit-card/old": "2026-12-01"}
+        new = dict(old, **{
+            "https://b.invalid/credit-card/legacy": "2022-02-17"})
+        stats = {}
+        records, queue = checker.diff_sitemap(
+            COMPANY, old, new, self.DAY, stats=stats)
+        self.assertEqual(records, [])
+        self.assertEqual(queue, [])
+        self.assertEqual(stats["new_pages_silenced"], 1)
+
+    def test_fresh_new_page_still_surfaces(self):
+        old = {"https://b.invalid/credit-card/old": "2026-12-01"}
+        new = dict(old, **{
+            "https://b.invalid/credit-card/new-metal": "2026-12-18"})
+        records, queue = checker.diff_sitemap(COMPANY, old, new, self.DAY)
+        self.assertEqual(len(records), 1)
+        self.assertEqual(records[0]["category"], "New page")
+        self.assertEqual(records[0]["importance"], "High")
+        self.assertEqual(queue[0][0],
+                         "https://b.invalid/credit-card/new-metal")
+
+    def test_bulk_sitemap_expansion_rebaselines_silently(self):
+        old = {"https://b.invalid/credit-card/old": "2026-12-01"}
+        new = dict(old)
+        for i in range(checker.BULK_SITEMAP_CHANGE_LIMIT + 5):
+            new[f"https://b.invalid/credit-card/card-{i}"] = "2026-12-18"
+        stats = {}
+        records, queue = checker.diff_sitemap(
+            COMPANY, old, new, self.DAY, stats=stats)
+        self.assertEqual(records, [])
+        self.assertEqual(queue, [])
+        self.assertTrue(stats["bulk_sitemap_rebaseline"])
+
+    def test_bulk_removal_rebaselines_silently(self):
+        old = {f"https://b.invalid/credit-card/card-{i}": "2026-12-01"
+               for i in range(checker.BULK_SITEMAP_CHANGE_LIMIT + 5)}
+        records, _ = checker.diff_sitemap(COMPANY, old, {}, self.DAY)
+        self.assertEqual(records, [])
+
+    def test_bot_wall_is_failure_not_redirect_change(self):
+        fd_v1 = (FIXTURES / "fake-bank-fd-v1.html").read_text()
+        sm_v1 = (FIXTURES / "sitemap-v1.xml").read_text()
+        day1 = datetime(2026, 12, 18, 1, 30, tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp) / "data"
+            pages = {"https://example.invalid/sitemap.xml": sm_v1,
+                     "https://example.invalid/fixed-deposit": fd_v1}
+            checker.run(fake_config(), data, FakeFetcher(pages), day1)
+            wall = FakeFetcher(pages, redirects={
+                "https://example.invalid/fixed-deposit":
+                    "https://validate.perfdrive.com/?ssa=token1"})
+            meta = checker.run(fake_config(), data, wall,
+                               day1 + timedelta(days=1))
+            changes = json.loads((data / "changes.json").read_text())
+            self.assertNotIn("Redirect changed",
+                             {c["category"] for c in changes["changes"]})
+            self.assertIn("Bot wall", " ".join(
+                a["reason"] for a in meta["alerts"]))
+            # Third run, wall token changed: still no feed record.
+            wall2 = FakeFetcher(pages, redirects={
+                "https://example.invalid/fixed-deposit":
+                    "https://validate.perfdrive.com/?ssa=token2"})
+            checker.run(fake_config(), data, wall2,
+                        day1 + timedelta(days=2))
+            changes = json.loads((data / "changes.json").read_text())
+            self.assertEqual(changes["change_count"], 0)
+
+    def test_query_token_only_redirect_is_not_a_change(self):
+        fd_v1 = (FIXTURES / "fake-bank-fd-v1.html").read_text()
+        sm_v1 = (FIXTURES / "sitemap-v1.xml").read_text()
+        day1 = datetime(2026, 12, 18, 1, 30, tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp) / "data"
+            pages = {"https://example.invalid/sitemap.xml": sm_v1,
+                     "https://example.invalid/fixed-deposit": fd_v1}
+            checker.run(fake_config(), data, FakeFetcher(pages, redirects={
+                "https://example.invalid/fixed-deposit":
+                    "https://example.invalid/fixed-deposit?x=1"}), day1)
+            checker.run(fake_config(), data, FakeFetcher(pages, redirects={
+                "https://example.invalid/fixed-deposit":
+                    "https://example.invalid/fixed-deposit?x=2"}),
+                day1 + timedelta(days=1))
+            changes = json.loads((data / "changes.json").read_text())
+            self.assertEqual(changes["change_count"], 0)
+
+    def test_clean_history_records_removes_only_noise(self):
+        def rec(layer, category, day="2026-12-19", summary="x"):
+            return {"company_id": "b", "source_layer": layer,
+                    "category": category, "summary": summary,
+                    "before": [], "after": [],
+                    "detected_at": f"{day}T00:00:00Z"}
+        records = [rec("priority", "Rate change"),
+                   rec("sitemap-lastmod", "Page updated (lastmod)"),
+                   rec("rotation", "Redirect changed",
+                       summary="to https://validate.perfdrive.com/?a=1"),
+                   rec("sitemap-new", "New page", day="2026-12-18")]
+        records += [rec("sitemap-new", "New page")
+                    for _ in range(checker.BULK_SITEMAP_CHANGE_LIMIT + 1)]
+        kept, removed = checker.clean_history_records(records)
+        self.assertEqual(removed,
+                         2 + checker.BULK_SITEMAP_CHANGE_LIMIT + 1)
+        self.assertEqual({r["category"] for r in kept},
+                         {"Rate change", "New page"})
+        self.assertEqual(len(kept), 2)
+
+    def test_partial_sitemap_skips_inventory_diff(self):
+        fd_v1 = (FIXTURES / "fake-bank-fd-v1.html").read_text()
+        sm_v1 = (FIXTURES / "sitemap-v1.xml").read_text()
+        day1 = datetime(2026, 12, 18, 1, 30, tzinfo=timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp) / "data"
+            pages = {"https://example.invalid/sitemap.xml": sm_v1,
+                     "https://example.invalid/fixed-deposit": fd_v1}
+            checker.run(fake_config(), data, FakeFetcher(pages), day1)
+            stored = (data / "snapshots" / "fakebank"
+                      / "sitemap.json").read_text()
+            # Next run the sitemap fetch fails: no fake mass removal,
+            # stored inventory untouched.
+            meta = checker.run(fake_config(), data, FakeFetcher(
+                pages, fail={"https://example.invalid/sitemap.xml"}),
+                day1 + timedelta(days=1))
+            changes = json.loads((data / "changes.json").read_text())
+            self.assertEqual(changes["change_count"], 0)
+            self.assertEqual((data / "snapshots" / "fakebank"
+                              / "sitemap.json").read_text(), stored)
+            self.assertFalse(
+                meta["companies"]["fakebank"]["sitemap_complete"])
