@@ -4,7 +4,7 @@
   "consecutive_failures": 0,
   "file": "a02a6bbf0754f818.json",
   "final_url": "https://www.idfcfirst.bank.in/",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Homepage",
   "title": "IDFC FIRST Bank - Personal Banking, Loans, Accounts, Cards, Investment | IDFC FIRST Bank"
  },
@@ -43,11 +43,11 @@
   "title": "Compare and Choose the Best Current Account for Your Business | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/capital-account-services/external-commercial-borrowing-and-trade-credits": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "1e439746f0535b87.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions/capital-account-services/external-commercial-borrowing-and-trade-credits",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Accounts (other)",
   "title": "External Commercial Borrowings (ECB) | IDFC FIRST Bank"
  },
@@ -70,11 +70,11 @@
   "title": "Overseas Direct Investment by Indian Entities (ODI) | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/capital-account-services/special-non-resident-rupee-account": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "5a44c463a108594e.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions/capital-account-services/special-non-resident-rupee-account",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Accounts (other)",
   "title": "Special Non-Resident Rupee Account | IDFC FIRST Bank"
  },
@@ -106,11 +106,11 @@
   "title": "Silver Current Account Online for everyday Business Banking | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/current-account/world-business-account": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "445ec3a7a1fb6c1a.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/current-account/world-business-account",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Current Account",
   "title": "World Business Account - Current Account for Business | IDFC FIRST Bank"
  },
@@ -133,11 +133,11 @@
   "title": "EEFC Accounts | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/fcra-account": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "3aca95b21d5d95ad.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/fcra-account",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Accounts (other)",
   "title": "FCRA Account | IDFC FIRST Bank"
  },
@@ -151,11 +151,11 @@
   "title": "Liaison Office Account - Business Banking Solutions | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/loans/agriculture-infrastructure-fund-scheme-aif": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "a4194354fd7021f9.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/agriculture-infrastructure-fund-scheme-aif",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Loans (other)",
   "title": "Agriculture Infrastructure Fund Scheme | IDFC FIRST Bank"
  },
@@ -196,29 +196,29 @@
   "title": "Business Loan Fees & Charges - Check Costs | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/loans/commercial-vehicle-loan/fees-and-charges": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "5cd0ba62ae213c93.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/commercial-vehicle-loan/fees-and-charges",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Car / Auto Loan",
   "title": "Commercial Vehicle Loan Fees and Charges - Business Banking Loans - IDFC FIRST Bank | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/loans/construction-equipment-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "2839aba9069d09ca.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/construction-equipment-loan",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Loans (other)",
   "title": "Get Construction Equipment Loan Online \u2013 Easy EMI & Quick Disbursal | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/loans/construction-equipment-loan/fees-and-charges": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "a261c2104456b9d8.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/construction-equipment-loan/fees-and-charges",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Rates & Charges",
   "title": "Construction Equipment Loan Fees and Charges in 2025 | IDFC FIRST Bank"
  },
@@ -274,20 +274,20 @@
   "page_type": "Loans (other)"
  },
  "https://www.idfcfirst.bank.in/business-banking/loans/professional-loans/doctor-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "8b775d31aa068da9.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/professional-loans/doctor-loan",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Loans (other)",
   "title": "Doctor Loan - Professional Loan up to \u20b91 Cr | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/loans/professional-loans/documentation": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "55d1c9c57cd0265c.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/loans/professional-loans/documentation",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Loans (other)",
   "title": "Documents Required for Professional Loan | IDFC FIRST Bank"
  },
@@ -353,20 +353,20 @@
   "title": "RERA Account | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/retail-services/escrow-account-services": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "f3c32422a579b7cb.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/retail-services/escrow-account-services",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Accounts (other)",
   "title": "Escrow Service for Businesses | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "a60e25365b5c1f26.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Forex / Remittance",
   "title": "Trade and Forex Solutions | IDFC FIRST Bank"
  },
@@ -380,11 +380,11 @@
   "title": "Electronic Bank Guarantee | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions/capital-account-services/demat-account": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "4674c96b6795ce5d.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions/capital-account-services/demat-account",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Investments / Mutual Funds",
   "title": "Demat Account | IDFC FIRST Bank"
  },
@@ -407,11 +407,11 @@
   "title": "Foreign Direct Investment (FDI) | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions/capital-account-services/special-non-resident-rupee-account": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "ad0d984a808acc7f.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions/capital-account-services/special-non-resident-rupee-account",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Forex / Remittance",
   "title": "Special Non-Resident Rupee Account | IDFC FIRST Bank"
  },
@@ -461,11 +461,11 @@
   "title": "Import Solutions | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions/import-solutions/advance-import-payment": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "8d65f3cd2ac96582.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions/import-solutions/advance-import-payment",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Forex / Remittance",
   "title": "Advance Import Payment | IDFC FIRST Bank"
  },
@@ -479,20 +479,20 @@
   "title": "Inland Trade | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions/inland-trade/inland-letter-of-credit": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "01fbb6c6d0e68d6a.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/trade-forex-solutions/inland-trade/inland-letter-of-credit",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Forex / Remittance",
   "title": "Inland Letter of Credit | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/business-banking/zero-charges-platinum-current-account": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "cb285dd52341b080.json",
   "final_url": "https://www.idfcfirst.bank.in/business-banking/zero-charges-platinum-current-account",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Current Account",
   "title": "Zero Charges on Banking Services - Platinum Current Account | IDFC FIRST Bank"
  },
@@ -529,11 +529,11 @@
   "page_type": "Loans (other)"
  },
  "https://www.idfcfirst.bank.in/cibil-score/personal-loan-eligibility-by-cibil-score": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "75eaac1077077b68.json",
   "final_url": "https://www.idfcfirst.bank.in/cibil-score/personal-loan-eligibility-by-cibil-score",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "Personal Loan Eligibility by CIBIL Score | IDFC FIRST Bank"
  },
@@ -550,7 +550,7 @@
   "consecutive_failures": 0,
   "file": "bc716b6c4ea2aa5b.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Credit Card - Apply for Credit Card Online & Get Instant Approval | IDFC FIRST Bank"
  },
@@ -559,7 +559,7 @@
   "consecutive_failures": 0,
   "file": "9f8daa91f2e67a90.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/FIRSTPrivateCreditCard",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "FIRST Private Credit Card | IDFC FIRST Bank"
  },
@@ -568,7 +568,7 @@
   "consecutive_failures": 0,
   "file": "4d630078a905d74c.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/Quick-Cash",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Quick Cash- Loan on Credit Card | IDFC FIRST Bank"
  },
@@ -577,7 +577,7 @@
   "consecutive_failures": 0,
   "file": "af3d457874042843.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/activate-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Credit Card Activation - How to activate Credit Card Online | IDFC FIRST Bank"
  },
@@ -586,7 +586,7 @@
   "consecutive_failures": 0,
   "file": "a837857b9e899496.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/add-on-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Add on Credit Card Online | IDFC FIRST Bank"
  },
@@ -595,7 +595,7 @@
   "consecutive_failures": 0,
   "file": "099cc8a5d81ae9a6.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/benefits",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Explore the Best Credit Card Benefits: Rewards, Perks, and More | IDFC FIRST Bank"
  },
@@ -604,16 +604,16 @@
   "consecutive_failures": 0,
   "file": "ecd9e45f621252a5.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/benefits/entertainment",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Exclusive Entertainment & Movie Ticket Offers on Credit Card | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/credit-card/benefits/forex-mark-up": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "a6e1d69fdec4d723.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/benefits/forex-mark-up",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Unlock the Advantages of Forex for Smooth International Trips | IDFC FIRST Bank"
  },
@@ -622,7 +622,7 @@
   "consecutive_failures": 0,
   "file": "f6216a4cb1527109.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/benefits/golf",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Exclusive Golf Benefits with Credit Card Golf Privileges | IDFC FIRST Bank"
  },
@@ -636,11 +636,11 @@
   "title": "Credit Card Insurance & Travel Protection Benefits | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "939f2dadbf51901b.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Enjoy Airport Lounge Access Benefits with Your Credit Card | IDFC FIRST Bank"
  },
@@ -649,7 +649,7 @@
   "consecutive_failures": 0,
   "file": "445a21f2f7ffda0b.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/benefits/rewards-points",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Credit Card Reward Points & Program | IDFC FIRST Bank"
  },
@@ -658,7 +658,7 @@
   "consecutive_failures": 0,
   "file": "b30ac702aed9e02a.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/business-credit-card-sme",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for SME Business Credit Card | IDFC FIRST Bank"
  },
@@ -667,7 +667,7 @@
   "consecutive_failures": 0,
   "file": "9047d2ea614c0705.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/business-max-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for the Business Max Credit Card Online | IDFC FIRST Bank"
  },
@@ -676,7 +676,7 @@
   "consecutive_failures": 0,
   "file": "64380da555d8caba.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/business-multiplier-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Business Multiplier Credit Card Online | IDFC FIRST Bank"
  },
@@ -685,7 +685,7 @@
   "consecutive_failures": 0,
   "file": "fb00e468bbaccd90.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/cashback-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Cashback Credit Card in India | IDFC FIRST Bank"
  },
@@ -694,7 +694,7 @@
   "consecutive_failures": 0,
   "file": "ccf6e1811cbb25bc.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/classic",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for FIRST Classic Credit Card - Lifetime Free Card | IDFC FIRST Bank"
  },
@@ -703,7 +703,7 @@
   "consecutive_failures": 0,
   "file": "04746c00a4b899fe.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/corporate-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Corporate Credit Card Online | IDFC FIRST Bank"
  },
@@ -712,7 +712,7 @@
   "consecutive_failures": 0,
   "file": "ad1684c038acdae2.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/credit-card-against-fixed-deposits",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "FD Credit Card - Apply for Credit card against FD Instantly | IDFC FIRST Bank"
  },
@@ -721,7 +721,7 @@
   "consecutive_failures": 0,
   "file": "592bf1a95fc6e999.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/credit-card-balance-conversion",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Credit Card Balance to EMI Conversion | IDFC FIRST Bank"
  },
@@ -730,7 +730,7 @@
   "consecutive_failures": 0,
   "file": "b8af35c8340533fb.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/credit-card-balance-transfer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Credit Card Balance Transfer | IDFC FIRST Bank"
  },
@@ -739,7 +739,7 @@
   "consecutive_failures": 0,
   "file": "40e34290fb313bc6.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/credit-card-referral-program",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Credit Card Referral Program - Refer & Earn Rewards | IDFC FIRST Bank"
  },
@@ -748,7 +748,7 @@
   "consecutive_failures": 0,
   "file": "8e8b3e9a0e82456c.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/diamond-reserve-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Diamond Reserve Credit Card - Premium Travel & Lifestyle Benefits | IDFC FIRST Bank"
  },
@@ -757,7 +757,7 @@
   "consecutive_failures": 0,
   "file": "6c9c74fce16a1f82.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/forex-cards",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Zero Forex Markup Credit Cards for International Travel | IDFC FIRST Bank"
  },
@@ -766,7 +766,7 @@
   "consecutive_failures": 0,
   "file": "3eb96c512e595478.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/fuel-credit-cards",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Fuel Credit Card in India | IDFC FIRST Bank"
  },
@@ -775,7 +775,7 @@
   "consecutive_failures": 0,
   "file": "a1cda45cc8da4167.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/hello-cashback-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Hello Cashback Credit Card - Earn Up to 5% Cashback | IDFC FIRST Bank"
  },
@@ -784,7 +784,7 @@
   "consecutive_failures": 0,
   "file": "895dde315681f1b0.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/hpcl-power-fuel-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for HPCL Fuel Credit Card Online | IDFC FIRST Bank"
  },
@@ -793,7 +793,7 @@
   "consecutive_failures": 0,
   "file": "9142ad7d015339cb.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/indigo-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for IndiGo IDFC FIRST Dual Credit Card | IDFC FIRST Bank"
  },
@@ -802,7 +802,7 @@
   "consecutive_failures": 0,
   "file": "9d967f48d81b5cd2.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/lic-classic-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for LIC Classic Credit Card Online | IDFC FIRST Bank"
  },
@@ -811,7 +811,7 @@
   "consecutive_failures": 0,
   "file": "c9e9c6ef760af85c.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/lic-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for LIC Select Credit Card Online | IDFC FIRST Bank"
  },
@@ -820,7 +820,7 @@
   "consecutive_failures": 0,
   "file": "c267cf84990e2952.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/lifestyle-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Lifestyle Credit Cards Online | IDFC FIRST Bank"
  },
@@ -829,7 +829,7 @@
   "consecutive_failures": 0,
   "file": "808e21eee1153cf3.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/lifetime-free-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Lifetime Free Credit Card with No Joining & Annual Fees | IDFC FIRST Bank"
  },
@@ -838,7 +838,7 @@
   "consecutive_failures": 0,
   "file": "25967ac7e0794493.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/lounge-access-cards",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Airport Lounge Access Credit Card | IDFC FIRST Bank"
  },
@@ -847,25 +847,25 @@
   "consecutive_failures": 0,
   "file": "1710839c242c392b.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/metal-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Metal Credit Card - Premium Travel Perks | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/credit-card/metal-credit-card/ashva": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "e3a11d6d1cdfe92f.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/metal-credit-card/ashva",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Ashva Credit Card - Zero Forex & Lounge Access | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/credit-card/metal-credit-card/gaj": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "711fc677725b836c.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/metal-credit-card/gaj",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Gaj Credit Card - Premium Metal, Invite Only Credit Card | IDFC FIRST Bank"
  },
@@ -874,7 +874,7 @@
   "consecutive_failures": 0,
   "file": "683de7830c36ecf0.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/micro-enterprise-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Micro Enterprise Credit Card for Business Owners | IDFC FIRST Bank"
  },
@@ -883,7 +883,7 @@
   "consecutive_failures": 0,
   "file": "136338a368efaeb5.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/millennia",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for FIRST Millennia Credit Card Online | IDFC FIRST Bank"
  },
@@ -892,7 +892,7 @@
   "consecutive_failures": 0,
   "file": "5049cae57cee9ab4.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/payment-passkey",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Set Up Payment Passkey for Credit Card Payments | IDFC FIRST Bank"
  },
@@ -901,7 +901,7 @@
   "consecutive_failures": 0,
   "file": "c859c721055ecd88.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/premium-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Premium Credit Cards - Luxury Travel Perks | IDFC FIRST Bank"
  },
@@ -910,7 +910,7 @@
   "consecutive_failures": 0,
   "file": "1d2081df6177c7b1.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/purchase-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for FIRST Purchases Card - Manage Business Spends | IDFC FIRST Bank"
  },
@@ -919,7 +919,7 @@
   "consecutive_failures": 0,
   "file": "e62abd8877c73ba4.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/quantum-plus-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Quantum+ Credit Card - Lifetime Free, FD Backed | IDFC FIRST Bank"
  },
@@ -928,7 +928,7 @@
   "consecutive_failures": 0,
   "file": "f30065974704b304.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/reward-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Rewards Credit Card - Rewards on Every Spend | IDFC FIRST Bank"
  },
@@ -937,7 +937,7 @@
   "consecutive_failures": 0,
   "file": "881844a72f3cc511.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/rupay",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply Now for RuPay Credit Cards | IDFC FIRST Bank"
  },
@@ -946,7 +946,7 @@
   "consecutive_failures": 0,
   "file": "b103059e16f2b005.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/secured-rupay-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for FIRST EARN Credit Card - FD Backed Virtual Credit Card | IDFC FIRST Bank"
  },
@@ -955,7 +955,7 @@
   "consecutive_failures": 0,
   "file": "950227b285076cd5.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/select",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for FIRST Select Credit Card - Lifetime Free with Travel Benefits | IDFC FIRST Bank"
  },
@@ -964,7 +964,7 @@
   "consecutive_failures": 0,
   "file": "508d6bb2498c7bd3.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/swyp-emi-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for FIRST SWYP Credit Card - Instant EMI & Rewards | IDFC FIRST Bank"
  },
@@ -973,7 +973,7 @@
   "consecutive_failures": 0,
   "file": "b5aabb8d3f152d0e.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/vistara-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Club Vistara IDFC FIRST Credit Card Online | IDFC FIRST Bank"
  },
@@ -982,7 +982,7 @@
   "consecutive_failures": 0,
   "file": "d6f1da7db642f6a6.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/wealth",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for FIRST Wealth Credit Card - Zero Forex Markup | IDFC FIRST Bank"
  },
@@ -991,7 +991,7 @@
   "consecutive_failures": 0,
   "file": "f640d34f12aeeaae.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/wow",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for FIRST WOW! - Zero Forex Markup Credit Card | IDFC FIRST Bank"
  },
@@ -1000,7 +1000,7 @@
   "consecutive_failures": 0,
   "file": "461317011108d6ee.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/wow-black-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for FIRST WOW! Black - FD Backed Premium Credit Card | IDFC FIRST Bank"
  },
@@ -1009,7 +1009,7 @@
   "consecutive_failures": 0,
   "file": "3f7541ef9aaeca74.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/wow/homemakers",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Credit Card for Homemakers | IDFC FIRST Bank"
  },
@@ -1018,7 +1018,7 @@
   "consecutive_failures": 0,
   "file": "640b8ad93e646abc.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/wow/nri-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for NRI Credit Card in India - Zero Forex & FD Backed | IDFC FIRST Bank"
  },
@@ -1027,7 +1027,7 @@
   "consecutive_failures": 0,
   "file": "fd803e138658ea7a.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/wow/salaried",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Credit card for salaried person Online Instantly | IDFC FIRST Bank"
  },
@@ -1036,7 +1036,7 @@
   "consecutive_failures": 0,
   "file": "91412d0b4071b73e.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/wow/self-employed",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Credit Card for Self-Employed - No ITR Required | IDFC FIRST Bank"
  },
@@ -1045,7 +1045,7 @@
   "consecutive_failures": 0,
   "file": "76ab1c5cb9a0f0e6.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/wow/senior-citizens",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Credit Card for Senior Citizens - Easy Approval | IDFC FIRST Bank"
  },
@@ -1054,7 +1054,7 @@
   "consecutive_failures": 0,
   "file": "2a6ec00224340691.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/wow/student",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Student Credit Card with No Income Proof | IDFC FIRST Bank"
  },
@@ -1063,7 +1063,7 @@
   "consecutive_failures": 0,
   "file": "d392926f2b3f6450.json",
   "final_url": "https://www.idfcfirst.bank.in/credit-card/wow/traveller",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Credit Card for travellers with Zero Forex | IDFC FIRST Bank"
  },
@@ -1197,11 +1197,11 @@
   "title": "Send Money to India from Canada | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/financial-literacy-campaign-english-2026": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "970fd95baec25a09.json",
   "final_url": "https://www.idfcfirst.bank.in/financial-literacy-campaign-english-2026",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Offers",
   "title": "Financial Literacy Campaign English-2026 | IDFC FIRST Bank"
  },
@@ -1519,11 +1519,11 @@
   "title": "GIFT City Fixed Deposits | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/gift-city/fees-and-charges": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "f84f15eaa9671971.json",
   "final_url": "https://www.idfcfirst.bank.in/gift-city/fees-and-charges",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Rates & Charges",
   "title": "GIFT City Fees and Charges | IDFC FIRST Bank"
  },
@@ -1564,11 +1564,11 @@
   "title": "FCNR Deposit: Open FCNR Account for NRI | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/nri-banking/nri-fixed-deposit/fcnr-deposit/interest-rates": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "0e231ea9442409f1.json",
   "final_url": "https://www.idfcfirst.bank.in/nri-banking/nri-fixed-deposit/fcnr-deposit/interest-rates",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "FD / Deposits",
   "title": "FCNR Deposit Rates 2026 | IDFC FIRST Bank"
  },
@@ -1582,11 +1582,11 @@
   "title": "NRE Fixed Deposit: Tax-Free Returns & Full Repatriability | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/nri-banking/nri-payments-transfers/bill-payments-recharge": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "d0cbdf6d870aab91.json",
   "final_url": "https://www.idfcfirst.bank.in/nri-banking/nri-payments-transfers/bill-payments-recharge",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "NRI Accounts",
   "title": "Bill Payments & Recharge | IDFC FIRST Bank"
  },
@@ -1600,11 +1600,11 @@
   "title": "NRI Account for Indians in UAE | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/nri-banking/nri-savings-account-in-uk": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "70bc1cab19e72e71.json",
   "final_url": "https://www.idfcfirst.bank.in/nri-banking/nri-savings-account-in-uk",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Savings Account",
   "title": "NRI Account for Indians in UK | IDFC FIRST Bank"
  },
@@ -1636,11 +1636,11 @@
   "title": "NRI Account Interest Rates - Up to 7% p.a. Returns | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/nri-banking/nri-savings-account/nri-pis/fees-and-charges": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "381ebe89172988b7.json",
   "final_url": "https://www.idfcfirst.bank.in/nri-banking/nri-savings-account/nri-pis/fees-and-charges",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Savings Account",
   "title": "NRI PIS Account Fees & Charges - IDFC FIRST Bank | IDFC FIRST Bank"
  },
@@ -1663,11 +1663,11 @@
   "title": "How to Transfer Money from NRO to NRE Account | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/nri-banking/nro-nre-transfers/nro-nre-doc-checklist": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "9a8981edecf8b829.json",
   "final_url": "https://www.idfcfirst.bank.in/nri-banking/nro-nre-transfers/nro-nre-doc-checklist",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "NRI Accounts",
   "title": "NRO to NRE Document Checklist | IDFC FIRST Bank"
  },
@@ -1694,7 +1694,7 @@
   "consecutive_failures": 0,
   "file": "ef2fe34d5868d703.json",
   "final_url": "https://www.idfcfirst.bank.in/offers/apple-credit-card-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Buy Apple Products with IDFC FIRST Bank Credit Card with no cost EMI & Instant Discount | IDFC FIRST Bank"
  },
@@ -1703,7 +1703,7 @@
   "consecutive_failures": 0,
   "file": "5520e3bc02476dde.json",
   "final_url": "https://www.idfcfirst.bank.in/offers/credit-card-dining-offers",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Credit Card Dining Offers | IDFC FIRST Bank"
  },
@@ -1712,16 +1712,16 @@
   "consecutive_failures": 0,
   "file": "2448c100f83f9211.json",
   "final_url": "https://www.idfcfirst.bank.in/offers/credit-card-merchant-offers",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Enjoy Exclusive Offers on Popular Brands with IDFC FIRST Bank Credit Card Merchant Offers | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/offers/debit-offers": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "c13c9ca1d9be7e8a.json",
   "final_url": "https://www.idfcfirst.bank.in/offers/debit-offers",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Offers",
   "title": "Debit Offers | IDFC FIRST Bank"
  },
@@ -1753,11 +1753,11 @@
   "title": "Rupay Offers | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/offers/visa-offers": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "6e20341aa8137845.json",
   "final_url": "https://www.idfcfirst.bank.in/offers/visa-offers",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Offers",
   "title": "Visa Offers | IDFC FIRST Bank"
  },
@@ -1780,20 +1780,20 @@
   "title": "Open Salary Account for Government Employees - Nation FIRST | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/accounts/nri-savings-account/nri-payments-transfers/crediting-from-overseas/bank-details": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "53ec0e584b55c394.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/accounts/nri-savings-account/nri-payments-transfers/crediting-from-overseas/bank-details",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Savings Account",
   "title": "Correspondent Bank Details | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "854145efe2720e51.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Savings Account",
   "title": "Savings Account - Open Bank Account Online in 5 Minutes | IDFC FIRST Bank"
  },
@@ -1825,11 +1825,11 @@
   "title": "Savings Account Interest Rates - Up to 7% p.a. Returns | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/medibuddy-tnc": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "11e2dbf7dd55dbd0.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/medibuddy-tnc",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Savings Account",
   "title": "MediBuddy - Terms and Conditions - IDFC FIRST Bank | IDFC FIRST Bank"
  },
@@ -1852,11 +1852,11 @@
   "title": "Earn Monthly Interest Credit on Savings Account | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/quantum-plus-savings-account/fees-and-charges": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "dc661e93ce2c89c9.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/quantum-plus-savings-account/fees-and-charges",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Savings Account",
   "title": "Quantum+ Savings Account Fees and Charges | IDFC FIRST Bank"
  },
@@ -1879,11 +1879,11 @@
   "title": "Exclusion | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/tripstacc": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "7a05e8e756067ee2.json",
   "final_url": "https://www.idfcfirst.bank.in/rewards-gallery",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Savings Account",
   "title": "Earn and Redeem Reward Points on Flights, Hotels, and Shopping with FIRST Rewards Gallery | IDFC FIRST Bank"
  },
@@ -1901,7 +1901,7 @@
   "consecutive_failures": 0,
   "file": "084931a924ff2a29.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/credit-card-merchant-emi-tnc",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Merchant EMI T&C Page | IDFC FIRST Bank"
  },
@@ -1933,11 +1933,11 @@
   "title": "RD Account - Open Recurring Deposit Account Online | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/fastag/fastag-fuel-station": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "3d819ac2a60ad653.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/fastag/fastag-fuel-station",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "FASTag",
   "title": "FASTag at Petrol Pump Near Me - Find Fuel Stations Instantly! | IDFC FIRST Bank"
  },
@@ -1951,20 +1951,20 @@
   "title": "Pay with FASTag at Parking - Locate Parking Stations Nearby | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/fastag/fees-and-charges": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "87678d24adb5056e.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/fastag/fees-and-charges",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Rates & Charges",
   "title": "FASTag Fees & Charges - Know All Costs Before You Buy! | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/fastag/find-agents": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "0a06f68bf0348ab7.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/fastag/find-agents",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "FASTag",
   "title": "Find FASTag Agents Near You - State wise list of FASTag Toll Plaza"
  },
@@ -2023,20 +2023,20 @@
   "title": "Eligibility Criteria for ABSLI Nishchit Aayush Plan | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/absli-akshaya-plan/documentation": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "ea8654bfe4b4b49c.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/absli-akshaya-plan/documentation",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "Eligibility Criteria for ABSLI Akshaya Plan | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/absli-param-suraksha": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "92af5e0dca9e8b4e.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/absli-param-suraksha",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "ABSLI Param Suraksha | IDFC FIRST Bank"
  },
@@ -2068,20 +2068,20 @@
   "title": "Bajaj Life ACE | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/bajaj-life-ace-advantage": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "4bb9fe1db02a4989.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/bajaj-life-ace-advantage",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "Bajaj Life ACE Advantage | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/bajaj-life-ace-advantage/documentation": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "9d4ccb73d11413cb.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/bajaj-life-ace-advantage/documentation",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "Eligibility Criteria for Bajaj Life ACE | IDFC FIRST Bank"
  },
@@ -2104,11 +2104,11 @@
   "title": "Bajaj Life Assured Wealth Goal Platinum | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/bajaj-life-etouch": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "807bc97ab6d15bba.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/bajaj-life-etouch",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "Bajaj Life eTOUCH | IDFC FIRST Bank"
  },
@@ -2158,11 +2158,11 @@
   "title": "Eligibility Criteria for HDFC Life Click 2 Achieve | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/hdfc-life-click-to-invest": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "fd722b157ac102ae.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/hdfc-life-click-to-invest",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "HDFC Life Click 2 Invest | IDFC FIRST Bank"
  },
@@ -2185,20 +2185,20 @@
   "title": "HDFC Life Pension Guaranteed Plan - Eligibility | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/hdfc-life-sampoorn-nivesh-plus": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "4f3795f486da4dcc.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/hdfc-life-sampoorn-nivesh-plus",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "HDFC Life Sampoorn Nivesh Plus | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/hdfc-life-sanchay-par-advantage": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "3904d69269351922.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/hdfc-life-sanchay-par-advantage",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "HDFC Life Sanchay Par Advantage | IDFC FIRST Bank"
  },
@@ -2257,11 +2257,11 @@
   "title": "Health Insurance - Buy Medical Insurance Plans | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/health-insurance/abhi-pa": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "b81a81913fb96a29.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/health-insurance/abhi-pa",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "Group Activ Secure -Personal Accident | IDFC FIRST Bank"
  },
@@ -2302,11 +2302,11 @@
   "title": "Health Recharge Insurance | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/health-insurance/health-shield-360": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "7e0bf060c5f9c42d.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/health-insurance/health-shield-360",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "Health Shield 360 | IDFC FIRST Bank"
  },
@@ -2338,11 +2338,11 @@
   "title": "Home Insurance - Buy Property Insurance | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/icici-lombard-complete-health-insurance": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "62a94809c16a6bf5.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/icici-lombard-complete-health-insurance",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "ICICI Lombard Complete Health Insurance | IDFC FIRST Bank"
  },
@@ -2383,11 +2383,11 @@
   "title": "ICICI Pru Gold Pension Savings Plan | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/icici-pru-guaranteed-income-for-tomorrow": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "ff7e134b73e37ee1.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/icici-pru-guaranteed-income-for-tomorrow",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "ICICI Pru Guaranteed Income For Tomorrow (GIFT) | IDFC FIRST Bank"
  },
@@ -2437,11 +2437,11 @@
   "title": "Eligibility Criteria for ICICI Pru Lakshya Lifelong Income | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/icici-pru-signature": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "16c24ff4abfaa430.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/icici-pru-signature",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "ICICI PRU Signature | IDFC FIRST Bank"
  },
@@ -2455,11 +2455,11 @@
   "title": "ICICI Pru Signature - Eligibility | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/icici-prudential-iprotect-smart": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "2d4387c19dc72acd.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/icici-prudential-iprotect-smart",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "ICICI Prudential iProtect Smart | IDFC FIRST Bank"
  },
@@ -2473,20 +2473,20 @@
   "title": "Eligibility Criteria for ICICI Prudential iProtect Smart | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/liability-insurance": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "727b556f98567c45.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/liability-insurance",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "Liability Insurance | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/marine-cargo-insurance": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "1b41d670a2018ce1.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/marine-cargo-insurance",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "Marine Cargo Insurance | IDFC FIRST Bank"
  },
@@ -2509,11 +2509,11 @@
   "title": "Motor Secure \u2013 Two Wheeler | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/pradhan-mantri-insurance": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "6663ae87174f45ed.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/pradhan-mantri-insurance",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "Pradhan Mantri Insurance Solutions | IDFC FIRST Bank"
  },
@@ -2536,11 +2536,11 @@
   "title": "Eligibility Criteria for Tata AIA Guaranteed Return Insurance Plan | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/tata-aia-life-insurance-smart-value-income-plan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "786fbeabd137ccac.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/tata-aia-life-insurance-smart-value-income-plan",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "Tata AIA Life Insurance Smart Value Income Plan | IDFC FIRST Bank"
  },
@@ -2554,11 +2554,11 @@
   "title": "Tata AIA Pro-Fit Plan - Health & Life Insurance Benefits | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/insurance/tata-aia-sampoorna-raksha-supreme/documentation": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "1fcaacde77be20d9.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/insurance/tata-aia-sampoorna-raksha-supreme/documentation",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "Eligibility Criteria for Tata AIA Sampoorna Raksha Supreme | IDFC FIRST Bank"
  },
@@ -2590,11 +2590,11 @@
   "title": "ASBA- Application supported by Blocked Amount | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/investment/investment-linked-insurance/hdfc-sl-progrowth-flexi": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "33db994556f91488.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/investment/investment-linked-insurance/hdfc-sl-progrowth-flexi",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "HDFC SL Progrowth Flexi | IDFC FIRST Bank"
  },
@@ -2635,20 +2635,20 @@
   "title": "Loans - Apply for Bank Loans in India | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/car-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "d605d18e09685b3b.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/car-loan",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Car / Auto Loan",
   "title": "Get Car Loan online - 50% Lower EMI and Interest Rate from 8.99% | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/car-loan/fees-and-charges": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "48785436f70991db.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/car-loan/fees-and-charges",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Car / Auto Loan",
   "title": "Car Loan Fees & Charges | IDFC FIRST Bank"
  },
@@ -2716,11 +2716,11 @@
   "title": "Loan Against Property Processing Fees and Charges for Mortgage Loan | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/loans-restructuring": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "21acd92486abe18c.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/loans-restructuring",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Loans (other)",
   "title": "RBI Loan Restructuring Scheme & Guidelines | IDFC FIRST Bank"
  },
@@ -2734,11 +2734,11 @@
   "title": "Personal Loan - Apply for Instant Personal Loan Up to \u20b915L Starting @ 9.99%* | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/12-lakh-personal-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "07c2d07db76e5adc.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/12-lakh-personal-loan",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "12 Lakh Loan - Apply for a \u20b912 Lakh Personal Loan Online @9.99% | IDFC FIRST Bank"
  },
@@ -2770,29 +2770,29 @@
   "title": "\u20b950000 personal loan Online - Apply for 50K Personal Loan | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/70000-personal-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "0b9150696b55c7ce.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/70000-personal-loan",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "Apply for 70000 Personal Loan Online at 9.99% | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/80000-personal-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "2bb97c9e1b830a82.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/80000-personal-loan",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "\u20b980,000 Personal Loan Online at 9.99% | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/digital-personal-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "6a056b4d33a2b8a9.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/digital-personal-loan",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "Digital Personal Loan Online - Instant Approval & Quick Disbursal | IDFC FIRST Bank"
  },
@@ -2810,7 +2810,7 @@
   "consecutive_failures": 0,
   "file": "b7df24cfe37db8d2.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/higher-limit",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "Apply for Personal Loan up to \u20b91Cr* at 10.50%* | IDFC FIRST Bank"
  },
@@ -2824,11 +2824,11 @@
   "title": "Home Renovation Loan - Personal Loan for Home Improvement | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/instant-cash-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "e0880dfef8014c03.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/instant-cash-loan",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "Instant Cash Loan - Apply for Cash Loan up to \u20b915 Lakh | IDFC FIRST Bank"
  },
@@ -2842,11 +2842,11 @@
   "title": "Personal Loan for Bike - Instant Bike Loan Online | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-for-contractual-employees": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "d8f84e6b43dd8557.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-for-contractual-employees",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "Personal Loan for Contractual Employees Up to \u20b915 Lakh | IDFC FIRST Bank"
  },
@@ -2869,11 +2869,11 @@
   "title": "Personal Loan for Railway Employees up to \u20b915 Lakh | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-for-rs-35000-salary": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "13717c4fa65c6445.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-for-rs-35000-salary",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "Personal Loan For \u20b935000 Salary - Rate @9.99% | IDFC FIRST Bank"
  },
@@ -2887,11 +2887,11 @@
   "title": "Loan for Women: Apply Personal Loan for Women Online | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-in-bhopal": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "6b55ffa8cf419275.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-in-bhopal",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "Personal Loan In Bhopal Up To \u20b915 Lakh | IDFC FIRST Bank"
  },
@@ -3013,20 +3013,20 @@
   "title": "Used Car Loan in Hyderabad - Lowest Interest Rates | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/pre-owned-car-loan/used-car-loan-in-jaipur": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "a9a98e91317de5f0.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/pre-owned-car-loan/used-car-loan-in-jaipur",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Car / Auto Loan",
   "title": "Used Car Loan in Jaipur - Lowest Interest Rates | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/pre-owned-car-loan/used-car-loan-in-kochi": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "c4feed80af804560.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/pre-owned-car-loan/used-car-loan-in-kochi",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Car / Auto Loan",
   "title": "Used Car Loan in Kochi - Low EMI & Fast Approval | IDFC FIRST Bank"
  },
@@ -3067,11 +3067,11 @@
   "title": "Used Car Loan in Nashik - Low Rates & Quick Disbursal | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/suvidha-shakti-loan/fees-and-charges": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "ef4da859c3bbc0e5.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/suvidha-shakti-loan/fees-and-charges",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Rates & Charges",
   "title": "Suvidha Shakti Loan Fees & Charges | IDFC FIRST Bank"
  },
@@ -3103,11 +3103,11 @@
   "title": "Best Bikes Under 2 Lakh in India 2026 | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/loans/two-wheeler-loan/cibil-score-required-for-bike-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "2fc9f621645fd962.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/loans/two-wheeler-loan/cibil-score-required-for-bike-loan",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Car / Auto Loan",
   "title": "Minimum CIBIL Score Required for Two Wheeler Loan | IDFC FIRST Bank"
  },
@@ -3130,47 +3130,47 @@
   "title": "Bike Loan Interest Rates 2026 Starting at 9% p.a. | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/payments/cards/co-branded-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "cddbe911241f16b2.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/payments/cards/co-branded-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Cards (other)",
   "title": "Co Branded Card - Apply for Best Co Branded Cards Online | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/payments/cards/debit-card-emi/fees-and-charges": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "4028ae8f9b020ea7.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/payments/cards/debit-card-emi/fees-and-charges",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Debit Cards",
   "title": "Schedule of Charges | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/payments/cards/debit-card/business-debit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "51e06ebada406a2e.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/payments/cards/debit-card/business-debit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Debit Cards",
   "title": "Visa Signature Business Debit Card | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/payments/cards/debit-card/firstap-sticker": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "f5e2c046cd76558d.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/payments/cards/debit-card/firstap-sticker",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Debit Cards",
   "title": "FIRSTAP Sticker | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/personal-banking/payments/cards/debit-card/mastercard-world-debit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "e77e91101bc526ed.json",
   "final_url": "https://www.idfcfirst.bank.in/personal-banking/payments/cards/debit-card/mastercard-world-debit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Debit Cards",
   "title": "WORLD DEBIT MASTERCARD\u00ae | IDFC FIRST Bank"
  },
@@ -3233,16 +3233,16 @@
   "consecutive_failures": 0,
   "file": "6ce3c46f5c3c9de5.json",
   "final_url": "https://www.idfcfirst.bank.in/rupay-credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Rupay Credit Card | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/rural-banking/accounts/basic-savings-bank-deposit-account/fees-and-charges": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "41d8dd8b4fcf19f2.json",
   "final_url": "https://www.idfcfirst.bank.in/rural-banking/accounts/basic-savings-bank-deposit-account/fees-and-charges",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Rates & Charges",
   "title": "Basic Savings Bank Deposit Account Fees & Charges | IDFC FIRST Bank"
  },
@@ -3251,7 +3251,7 @@
   "consecutive_failures": 0,
   "file": "5a9bbb5b03d5637e.json",
   "final_url": "https://www.idfcfirst.bank.in/rural-banking/credit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Credit Cards - Apply for Best Credit Card Online | IDFC FIRST Bank"
  },
@@ -3265,11 +3265,11 @@
   "title": "Kisan Card - Apply for Kisan Credit Card | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/rural-banking/loans/commercial-vehicle-loan-fees-and-charges": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "ed3aaa5d35f2f1b3.json",
   "final_url": "https://www.idfcfirst.bank.in/rural-banking/loans/commercial-vehicle-loan-fees-and-charges",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Car / Auto Loan",
   "title": "Commercial Vehicle Loan Fees and Charges - Rural Banking Loans - IDFC FIRST bank | IDFC FIRST Bank"
  },
@@ -3296,16 +3296,16 @@
   "consecutive_failures": 0,
   "file": "1e4133346cd42994.json",
   "final_url": "https://www.idfcfirst.bank.in/startup-banking/credit-card-with-step-up-credit",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Step Up Credit Card - Apply for Startup Credit Card | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/startup-banking/debit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "b5c3e1e90efaf769.json",
   "final_url": "https://www.idfcfirst.bank.in/startup-banking/debit-card",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Debit Cards",
   "title": "VISA Signature Debit Card for Startups | IDFC FIRST Bank"
  },
@@ -3328,11 +3328,11 @@
   "title": "Maximize Your Returns with IDFC First Bank's Secure Investment Bonds | IDFC FIRST Bank"
  },
  "https://www.idfcfirst.bank.in/wealth-management/mutual-funds": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "7c9e7b958d7a9792.json",
   "final_url": "https://www.idfcfirst.bank.in/wealth-management/mutual-funds",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Investments / Mutual Funds",
   "title": "Online Mutual Fund Investment & Portfolio Management | IDFC FIRST Bank"
  }

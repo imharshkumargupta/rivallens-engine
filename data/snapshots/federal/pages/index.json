@@ -689,7 +689,7 @@
   "consecutive_failures": 0,
   "file": "7935b36a7aab1cd1.json",
   "final_url": "https://www.federal.bank.in/digital-personal-loans",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "Digital Personal Loans"
  },
@@ -2018,11 +2018,11 @@
   "title": "Radware Block Page"
  },
  "https://www.federal.bank.in/safe-zindagi-learning-center/deposits/tds-on-recurring-deposits": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "95425321349291fb.json",
   "final_url": "https://www.federal.bank.in/safe-zindagi-learning-center/deposits/tds-on-recurring-deposits",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "FD / Deposits",
   "title": "Radware Page"
  },
