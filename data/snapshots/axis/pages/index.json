@@ -4,7 +4,7 @@
   "consecutive_failures": 0,
   "file": "5f3de76767bb6695.json",
   "final_url": "https://www.axis.bank.in/",
-  "last_checked_at": "2026-12-20T06:08:43.897229Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Homepage",
   "title": "Personal Banking | Internet Banking | Corporate, NRI Banking Services Online - Axis Bank"
  },
@@ -40,6 +40,24 @@
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Cards (other)"
  },
+ "https://www.axis.bank.in/accounts": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0b6091561fd99b95.json",
+  "final_url": "https://www.axis.bank.in/accounts",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Accounts (other)",
+  "title": "Check Different Types of Bank Accounts Online in India | Axis Bank"
+ },
+ "https://www.axis.bank.in/accounts/safe-custody": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ce29a75ad594c886.json",
+  "final_url": "https://www.axis.bank.in/accounts/safe-custody",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Accounts (other)",
+  "title": "Safe Custody - Bank Locker Service | Axis Bank"
+ },
  "https://www.axis.bank.in/accounts/safe-deposit-locker": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -73,6 +91,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Accounts (other)",
   "title": "Salary Account - Open Zero Balance Salary Account Online | Axis Bank"
+ },
+ "https://www.axis.bank.in/accounts/salary-account/burgundy-salary-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5b354e22503eaad5.json",
+  "final_url": "https://www.axis.bank.in/accounts/salary-account/burgundy-salary-account",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Accounts (other)",
+  "title": "Burgundy Salary Account - Open Burgundy Salary Account | Axis Bank"
  },
  "https://www.axis.bank.in/accounts/salary-account/defence-salary-account": {
   "baseline": true,
@@ -109,6 +136,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Accounts (other)",
   "title": "Employee Reimbursement Account - Salary Power Account at Axis Bank"
+ },
+ "https://www.axis.bank.in/accounts/salary-account/liberty-salary-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "06fb96da1f28a104.json",
+  "final_url": "https://www.axis.bank.in/accounts/salary-account/liberty-salary-account",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Accounts (other)",
+  "title": "Liberty Salary Account - Open Liberty Salary Account Online | Axis Bank"
  },
  "https://www.axis.bank.in/accounts/salary-account/prestige-salary-account": {
   "baseline": true,
@@ -269,6 +305,15 @@
   "page_type": "Savings Account",
   "title": "Savings Account Interest Rates in India (Dec 2026) | Axis Bank"
  },
+ "https://www.axis.bank.in/accounts/savings-account/senior-privilege-savings-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "224894c52d769311.json",
+  "final_url": "https://www.axis.bank.in/accounts/savings-account/senior-privilege-savings-account",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Savings Account",
+  "title": "Senior Citizen Account - Open Senior Privilege savings Account | Axis Bank"
+ },
  "https://www.axis.bank.in/agri-and-rural/accounts": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -321,6 +366,15 @@
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Loans (other)"
  },
+ "https://www.axis.bank.in/agri-and-rural/loans/farmer-funding/dairy-power": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "94a213dbf8ab0325.json",
+  "final_url": "https://www.axis.bank.in/agri-and-rural/loans/farmer-funding/dairy-power",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Loans (other)",
+  "title": "Dairy Power Loan - Apply for Dairy Farming Loan Online | Axis Bank"
+ },
  "https://www.axis.bank.in/agri-and-rural/loans/farmer-funding/kisan-matsya": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -349,12 +403,13 @@
   "title": "Kisan Tatkal - Farmer Funding Loans | Axis Bank"
  },
  "https://www.axis.bank.in/agri-and-rural/loans/farmer-funding/poultry-power": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "19b36029ad5215c2.json",
   "final_url": "https://www.axis.bank.in/agri-and-rural/loans/farmer-funding/poultry-power",
-  "last_checked_at": "2026-12-17T03:22:38.284562Z",
-  "page_type": "Loans (other)"
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Loans (other)",
+  "title": "Poultry Power - Apply for Poultry Farm Loan Online | Axis Bank"
  },
  "https://www.axis.bank.in/agri-and-rural/loans/farmer-funding/pradhan-mantri-kisan-urja-suraksha-evam-utthan-mahabhiyan-pmkususm": {
   "baseline": true,
@@ -365,13 +420,32 @@
   "page_type": "Loans (other)",
   "title": "PM Kusum Yojana - Kisan Urja Suraksha Evam Utthan Mahabhiyan | Axis Bank"
  },
- "https://www.axis.bank.in/agri-and-rural/loans/microfinance": {
+ "https://www.axis.bank.in/agri-and-rural/loans/micro-loans": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "91613f811819399c.json",
+  "final_url": "https://www.axis.bank.in/agri-and-rural/loans/micro-loans",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Loans (other)",
+  "title": "Apply for Micro Loans Easy Funding for Small Businesses | Axis Bank"
+ },
+ "https://www.axis.bank.in/agri-and-rural/loans/microfinance": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "4ec967fcecd3f576.json",
   "final_url": "https://www.axis.bank.in/agri-and-rural/loans/microfinance",
-  "last_checked_at": "2026-12-17T03:22:38.284562Z",
-  "page_type": "Loans (other)"
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Loans (other)",
+  "title": "Microfinance Loans - Get Loans for Financing Mfis | Axis Bank"
+ },
+ "https://www.axis.bank.in/agri-and-rural/loans/msme-samriddhi-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "eb8f2ff28f0d8a54.json",
+  "final_url": "https://www.axis.bank.in/agri-and-rural/loans/msme-samriddhi-loans",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Loans (other)",
+  "title": "Msme Samriddhi Loans - Apply for Msme Loan Online | Axis Bank"
  },
  "https://www.axis.bank.in/agri-and-rural/loans/tractor-loans/fair-practice-code-for-lenders": {
   "baseline": true,
@@ -389,6 +463,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Loans (other)",
   "title": "Warehouse Receipt Finance - Apply for Warehouse Receipt Loan Online | Axis Bank"
+ },
+ "https://www.axis.bank.in/amaze-digital-savings-account-campaign": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "de150c035002e90c.json",
+  "final_url": "https://www.axis.bank.in/amaze-digital-savings-account-campaign",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Savings Account",
+  "title": "Amaze Zero Balance Savings Account campaign"
  },
  "https://www.axis.bank.in/blogs/car-loan/car-loan-against-fixed-deposit": {
   "baseline": true,
@@ -928,6 +1011,42 @@
   "page_type": "Rates & Charges",
   "title": "rate cut cycle resumes after 9 month hiatus"
  },
+ "https://www.axis.bank.in/burgundy/wealth-management-personal": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f5d19baca0807673.json",
+  "final_url": "https://www.axis.bank.in/burgundy/wealth-management-personal",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Investments / Mutual Funds",
+  "title": "Burgundy Banking | Wealth Management Services | Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/business-banking-debit-cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ab3ddc5ae17efa70.json",
+  "final_url": "https://www.axis.bank.in/business-banking/business-banking-debit-cards",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Business Debit Cards - Apply for Business Debit Card |Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/corporate-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "54144e5ebc7e50bd.json",
+  "final_url": "https://www.axis.bank.in/business-banking/corporate-loans",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Loans (other)",
+  "title": "Working Capital Finance for Turnover > 250 Cr | Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/current-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8f9d681ca5701556.json",
+  "final_url": "https://www.axis.bank.in/business-banking/current-account",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Current Account",
+  "title": "Current Account - Open Current Account Online | Axis Bank"
+ },
  "https://www.axis.bank.in/business-banking/current-account/advantage-current-account": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -945,6 +1064,33 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Current Account",
   "title": "Open Channel One Current Account | Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/current-account/compare-current-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5219f7268ae46b39.json",
+  "final_url": "https://www.axis.bank.in/business-banking/current-account/compare-current-account",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Current Account",
+  "title": "Compare Current Accounts & Choose the Best Option | Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/current-account/current-account-eefc": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ecf71845dd0dcecb.json",
+  "final_url": "https://www.axis.bank.in/business-banking/current-account/current-account-eefc",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Current Account",
+  "title": "Open EEFC Current Account | Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/current-account/current-account-for-arthiyas": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cf7db58b86e8b8f1.json",
+  "final_url": "https://www.axis.bank.in/business-banking/current-account/current-account-for-arthiyas",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Current Account",
+  "title": "Open Current Account for Arthiyas of Farm Mandis Online | Axis Bank"
  },
  "https://www.axis.bank.in/business-banking/current-account/current-account-for-global-business/throughput-linked-concession": {
   "baseline": true,
@@ -964,6 +1110,24 @@
   "page_type": "Current Account",
   "title": "Open Current Account for Jewellers Online | Axis Bank"
  },
+ "https://www.axis.bank.in/business-banking/current-account/current-account-for-large-corporates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "40e464db9114f7c4.json",
+  "final_url": "https://www.axis.bank.in/business-banking/current-account/current-account-for-large-corporates",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Current Account",
+  "title": "Open Current account for Large Corporates | Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/current-account/current-account-government-organization": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0f9fe052a699ec9b.json",
+  "final_url": "https://www.axis.bank.in/business-banking/current-account/current-account-government-organization",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Current Account",
+  "title": "Current Account Government Organization | Axis Bank"
+ },
  "https://www.axis.bank.in/business-banking/current-account/delite-current-account": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -981,6 +1145,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Current Account",
   "title": "Liberty Digital Current Account - Current Account for Sol Prop | Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/current-account/normal-current-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "29eac2a148630fbf.json",
+  "final_url": "https://www.axis.bank.in/business-banking/current-account/normal-current-account",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Current Account",
+  "title": "Open Normal Current Account for Retailers & SME's | Axis Bank"
  },
  "https://www.axis.bank.in/business-banking/current-account/privilege-current-account": {
   "baseline": true,
@@ -1018,6 +1191,24 @@
   "page_type": "Forex / Remittance",
   "title": "Online Inward Remittance (OIRM) | Axis Bank"
  },
+ "https://www.axis.bank.in/business-banking/interest-rates-and-derivatives": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "609b734754353ff6.json",
+  "final_url": "https://www.axis.bank.in/business-banking/interest-rates-and-derivatives",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Rates & Charges",
+  "title": "Interest Rates and Derivatives | Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/loan-syndication": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8446aef84f4a9f59.json",
+  "final_url": "https://www.axis.bank.in/business-banking/loan-syndication",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Loans (other)",
+  "title": "Loan Syndication - Business Banking | Axis Bank"
+ },
  "https://www.axis.bank.in/business-banking/remittances/inward-remittances": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -1054,6 +1245,15 @@
   "page_type": "Business / MSME Loan",
   "title": "Business Loan Basis ITR | Axis Bank"
  },
+ "https://www.axis.bank.in/business-banking/small-business-banking/loans-for-self-employed-professionals/business-loan-for-self-employed": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9dae79d044f64a6f.json",
+  "final_url": "https://www.axis.bank.in/business-banking/small-business-banking/loans-for-self-employed-professionals/business-loan-for-self-employed",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Business Loan For Self Employed | Axis Bank"
+ },
  "https://www.axis.bank.in/business-banking/small-business-banking/long-term-loans": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1062,6 +1262,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Loans (other)",
   "title": "Long Term Loans - Business Banking Solutions for Msmes | Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/small-business-banking/long-term-loans/long-term-business-loan-basis-gst-returns": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "dd0dac5f2d4d59e3.json",
+  "final_url": "https://www.axis.bank.in/business-banking/small-business-banking/long-term-loans/long-term-business-loan-basis-gst-returns",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Long Term Business Loan Basis GST Returns | Axis Bank"
  },
  "https://www.axis.bank.in/business-banking/small-business-banking/long-term-loans/long-term-business-loan-basis-itr": {
   "baseline": true,
@@ -1099,6 +1308,24 @@
   "page_type": "Loans (other)",
   "title": "Long Term Secured Quick Term Loan - Business Banking | Axis Bank"
  },
+ "https://www.axis.bank.in/business-banking/small-business-banking/merchant-finance/merchant-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "17bfb1dad456e00b.json",
+  "final_url": "https://www.axis.bank.in/business-banking/small-business-banking/merchant-finance/merchant-loan",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Loans (other)",
+  "title": "Merchant Loan - Business Banking | Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/small-business-banking/unsecured-loans/unsecured-business-loan-basis-banking-conduct": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "72057d1d77f302e2.json",
+  "final_url": "https://www.axis.bank.in/business-banking/small-business-banking/unsecured-loans/unsecured-business-loan-basis-banking-conduct",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Unsecured Business Loan Basis Banking Conduct | Axis Bank"
+ },
  "https://www.axis.bank.in/business-banking/small-business-banking/unsecured-loans/unsecured-business-loan-basis-itr": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1107,6 +1334,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Business / MSME Loan",
   "title": "Unsecured Business Loan Basis ITR - Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/small-business-banking/unsecured-loans/unsecured-business-loans-for-self-employed-non-professionals": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5f16396fe5565d13.json",
+  "final_url": "https://www.axis.bank.in/business-banking/small-business-banking/unsecured-loans/unsecured-business-loans-for-self-employed-non-professionals",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Unsecured Business Loan for Self Employed Non Professionals | Axis Bank"
  },
  "https://www.axis.bank.in/business-banking/small-business-banking/unsecured-loans/unsecured-industrial-equipment-loan": {
   "baseline": true,
@@ -1134,6 +1370,24 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Business / MSME Loan",
   "title": "Cash Credit And Overdraft - Working Capital Loans | Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/small-business-banking/working-capital-loans/credit-guarantee-scheme-for-startups-cgss": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "97ef454402481cac.json",
+  "final_url": "https://www.axis.bank.in/business-banking/small-business-banking/working-capital-loans/credit-guarantee-scheme-for-startups-cgss",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Apply for Credit Guarantee Scheme for Startups (CGSS) | Axis Bank"
+ },
+ "https://www.axis.bank.in/business-banking/small-business-banking/working-capital-loans/gst-based-overdraft": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0df23aaef6cedffe.json",
+  "final_url": "https://www.axis.bank.in/business-banking/small-business-banking/working-capital-loans/gst-based-overdraft",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Business / MSME Loan",
+  "title": "GST Based Overdraft - Working Capital Loans | Axis Bank"
  },
  "https://www.axis.bank.in/business-banking/small-business-banking/working-capital-loans/quick-overdraft": {
   "baseline": true,
@@ -1179,6 +1433,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Cards (other)",
   "title": "Check Out Types of Bank Cards Online in India | Axis Bank"
+ },
+ "https://www.axis.bank.in/cards/commercial-credit-card/business-supreme-visa-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "832336396a916851.json",
+  "final_url": "https://www.axis.bank.in/cards/commercial-credit-card/business-supreme-visa-credit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Credit Cards",
+  "title": "Apply for Business Supreme Visa Credit Card | Axis Bank"
  },
  "https://www.axis.bank.in/cards/commercial-credit-card/corporate-card-with-individual-liability": {
   "baseline": true,
@@ -1230,7 +1493,7 @@
   "consecutive_failures": 0,
   "file": "eb52c00f80ce8f82.json",
   "final_url": "https://www.axis.bank.in/cards/credit-card",
-  "last_checked_at": "2026-12-20T06:08:43.897229Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Credit Cards",
   "title": "Credit Card - Apply for Credit Card Online & Get Instant Approval | Axis Bank"
  },
@@ -1251,6 +1514,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Credit Cards",
   "title": "ACE Credit Card: 5% Cashback on Bills, Lounge Access & Dining Offers | Axis Bank"
+ },
+ "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0249b3cbea699a60.json",
+  "final_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Credit Cards",
+  "title": "Atlas Credit Card - Apply or Axis Bank Atlas Credit Card | Axis Bank"
  },
  "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card/tiered-benefits": {
   "baseline": true,
@@ -1315,6 +1587,24 @@
   "page_type": "Credit Cards",
   "title": "Axis Bank Vistara Infinite Credit Card | Axis Bank"
  },
+ "https://www.axis.bank.in/cards/credit-card/axis-bank-vistara-signature-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b260757be77eea08.json",
+  "final_url": "https://www.axis.bank.in/cards/credit-card/axis-bank-vistara-signature-credit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Credit Cards",
+  "title": "Apply for Axis Bank Vistara Signature Credit Card | Axis Bank"
+ },
+ "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ba68b9199c2831d9.json",
+  "final_url": "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Credit Cards",
+  "title": "Apply for Axis Horizon Travel Credit Card Online | Axis Bank"
+ },
  "https://www.axis.bank.in/cards/credit-card/compare-credit-cards": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1342,6 +1632,15 @@
   "page_type": "Credit Cards",
   "title": "Apply Credit Card for Housewives Online in India | Axis Bank"
  },
+ "https://www.axis.bank.in/cards/credit-card/credit-card-referral-program": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7d4c1bcacb5ea424.json",
+  "final_url": "https://www.axis.bank.in/cards/credit-card/credit-card-referral-program",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Credit Cards",
+  "title": "Credit Card Referral Program Refer & Earn Rewards | Axis Bank"
+ },
  "https://www.axis.bank.in/cards/credit-card/dining-credit-card": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -1368,6 +1667,24 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Apply for Google Pay Flex Axis Bank Credit Card - Spend, Earn & Save Big | Axis Bank"
+ },
+ "https://www.axis.bank.in/cards/credit-card/indianoil-axis-bank-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6aedbcfc7b5b7ce0.json",
+  "final_url": "https://www.axis.bank.in/cards/credit-card/indianoil-axis-bank-credit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Credit Cards",
+  "title": "Fuel Credit Card - Apply for Indian Oil Credit Card | Axis Bank"
+ },
+ "https://www.axis.bank.in/cards/credit-card/indianoil-premium-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "23cd3a56edf4724a.json",
+  "final_url": "https://www.axis.bank.in/cards/credit-card/indianoil-premium-credit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Credit Cards",
+  "title": "Apply for IndianOil Premium Credit Card Online | Axis Bank"
  },
  "https://www.axis.bank.in/cards/credit-card/indigo-axis-bank-credit-card": {
   "baseline": true,
@@ -1423,6 +1740,15 @@
   "page_type": "Credit Cards",
   "title": "Apply for Platinum Credit Card Online | Axis Bank"
  },
+ "https://www.axis.bank.in/cards/credit-card/pre-approved-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "62092a2ad611433c.json",
+  "final_url": "https://www.axis.bank.in/cards/credit-card/pre-approved-credit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Credit Cards",
+  "title": "Apply for Pre Approved Credit Cards Online | Axis Bank"
+ },
  "https://www.axis.bank.in/cards/credit-card/pride-signature-credit-card": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1432,6 +1758,15 @@
   "page_type": "Credit Cards",
   "title": "Apply for PRIDE SIGNATURE Credit Card Online | Axis Bank"
  },
+ "https://www.axis.bank.in/cards/credit-card/privilege-easy-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4b814f244e938f26.json",
+  "final_url": "https://www.axis.bank.in/cards/credit-card/privilege-easy-credit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Credit Cards",
+  "title": "Apply for Privilege Easy Credit Card Online | Axis Bank"
+ },
  "https://www.axis.bank.in/cards/credit-card/reserve-credit-card/elevated-levels-of-service-and-comfort": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1440,6 +1775,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Credit Cards",
   "title": "Reserve Credit Card \u2013 Service & Comfort Redefined | Axis Bank"
+ },
+ "https://www.axis.bank.in/cards/credit-card/reserve-credit-card/tee-off-in-style": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "16bf521b18003e26.json",
+  "final_url": "https://www.axis.bank.in/cards/credit-card/reserve-credit-card/tee-off-in-style",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Credit Cards",
+  "title": "Get Complimentary Golf Rounds in India with Axis Bank Reserve Credit Card"
  },
  "https://www.axis.bank.in/cards/credit-card/samsung-axis-bank-signature-credit-card": {
   "baseline": false,
@@ -1504,6 +1848,15 @@
   "page_type": "Credit Cards",
   "title": "Travel Credit Card - Compare, Apply & Get Travel Benefits | Axis Bank"
  },
+ "https://www.axis.bank.in/cards/debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "00045d58fc5fab29.json",
+  "final_url": "https://www.axis.bank.in/cards/debit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Compare & Apply for Debit Card Online in India | Axis Bank"
+ },
  "https://www.axis.bank.in/cards/debit-card/arise-debit-card": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1540,6 +1893,24 @@
   "page_type": "Debit Cards",
   "title": "E-Debit Card - Cashback Benefit On Spends & free Movie Ticket Per Month"
  },
+ "https://www.axis.bank.in/cards/debit-card/flipkart-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "13d9ea4857eea0b6.json",
+  "final_url": "https://www.axis.bank.in/cards/debit-card/flipkart-debit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Apply for Flipkart Debit Card Get 5 Cashback on Flipkart | Axis Bank"
+ },
+ "https://www.axis.bank.in/cards/debit-card/liberty-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a546d1d67a1c1d97.json",
+  "final_url": "https://www.axis.bank.in/cards/debit-card/liberty-debit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Liberty Debit Card - Enjoy 5% Cashback on Food, Entertainment and Travel spends"
+ },
  "https://www.axis.bank.in/cards/debit-card/pmjdy-rupay-debit-card": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -1566,6 +1937,24 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Debit Cards",
   "title": "Prestige Debit Card- Cashback on Shopping, Travel & Fuel | Axis Bank"
+ },
+ "https://www.axis.bank.in/cards/debit-card/republic-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "99cdf359a92acc48.json",
+  "final_url": "https://www.axis.bank.in/cards/debit-card/republic-debit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Republic Debit Card - Lounge, Insurance & Cashback | Axis Bank"
+ },
+ "https://www.axis.bank.in/cards/debit-card/rewards-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "76f13f3a9902fb12.json",
+  "final_url": "https://www.axis.bank.in/cards/debit-card/rewards-debit-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Rewards+ Debit Card - Earn Returns on Purchases Worldwide | Axis Bank"
  },
  "https://www.axis.bank.in/cards/debit-card/rupay-classic-debit-card": {
   "baseline": false,
@@ -1621,6 +2010,15 @@
   "page_type": "Debit Cards",
   "title": "Virtual Debit Card - Get Instant Access & Secure Digital Payments | Axis Bank"
  },
+ "https://www.axis.bank.in/cards/prepaid-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "03cb95684f6d3ab6.json",
+  "final_url": "https://www.axis.bank.in/cards/prepaid-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Apply for Prepaid Cards Online in India | Axis Bank"
+ },
  "https://www.axis.bank.in/cards/prepaid-card/gift-card": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1666,6 +2064,15 @@
   "page_type": "Accounts (other)",
   "title": "Custodial and Capital Account Services in India | Axis Bank"
  },
+ "https://www.axis.bank.in/corporate/custodial-capital-account/custodial-services": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8e1fbd204180427b.json",
+  "final_url": "https://www.axis.bank.in/corporate/custodial-capital-account/custodial-services",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Accounts (other)",
+  "title": "Custody Services - Corporate Banking | Axis Bank"
+ },
  "https://www.axis.bank.in/corporate/custodial-capital-account/dividend-payment-services": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -1674,6 +2081,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Accounts (other)",
   "title": "Dividend Payment Services - Corporate Banking | Axis Bank"
+ },
+ "https://www.axis.bank.in/corporate/custodial-capital-account/external-commercial-borrowings-ecb": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "25c40d80db1bbe9c.json",
+  "final_url": "https://www.axis.bank.in/corporate/custodial-capital-account/external-commercial-borrowings-ecb",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Accounts (other)",
+  "title": "External Commercial Borrowings - Loan to Indian Corporates | Axis Bank"
  },
  "https://www.axis.bank.in/corporate/custodial-capital-account/foreign-investments-fi": {
   "baseline": true,
@@ -1693,6 +2109,15 @@
   "page_type": "Accounts (other)",
   "title": "Overseas Direct Investments (ODI) - Maximize Global Business Opportunities | Axis Bank"
  },
+ "https://www.axis.bank.in/corporate/financial-institutions/insurance-companies": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3174f6838dff4f4f.json",
+  "final_url": "https://www.axis.bank.in/corporate/financial-institutions/insurance-companies",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Insurance",
+  "title": "Insurance Companies - Corporate Banking | Axis Bank"
+ },
  "https://www.axis.bank.in/corporate/trade-finance/online-inward-remittance-oirm": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1701,6 +2126,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Forex / Remittance",
   "title": "Online Inward Remittance Services Guide | Axis Bank"
+ },
+ "https://www.axis.bank.in/corporate/trade-finance/outward-remittances": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a81eec9a5539f5af.json",
+  "final_url": "https://www.axis.bank.in/corporate/trade-finance/outward-remittances",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Forex / Remittance",
+  "title": "Outward Remittances - Corporate Banking | Axis Bank"
  },
  "https://www.axis.bank.in/corporate/treasury-and-markets/bullion-gold-metal-loan": {
   "baseline": true,
@@ -1720,6 +2154,24 @@
   "page_type": "Forex / Remittance",
   "title": "Foreign Exchange Options - Corporate Banking | Axis Bank"
  },
+ "https://www.axis.bank.in/corporate/treasury-and-markets/forex-cash-and-forwards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8a7af3bac25f37ef.json",
+  "final_url": "https://www.axis.bank.in/corporate/treasury-and-markets/forex-cash-and-forwards",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Forex / Remittance",
+  "title": "Forex Cash And Forwards - Corporate Banking | Axis Bank"
+ },
+ "https://www.axis.bank.in/corporate/treasury-and-markets/forex-remittances": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4503b440ff45c3cd.json",
+  "final_url": "https://www.axis.bank.in/corporate/treasury-and-markets/forex-remittances",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Forex / Remittance",
+  "title": "Forex Remittance & International Money Transfer Online | Axis Bank"
+ },
  "https://www.axis.bank.in/corporate/treasury-and-markets/interest-rate-swaps-and-options": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1738,6 +2190,15 @@
   "page_type": "Loans (other)",
   "title": "Loan Syndication - Corporate Banking Online | Axis Bank"
  },
+ "https://www.axis.bank.in/deposits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8ca3b32bc0055d36.json",
+  "final_url": "https://www.axis.bank.in/deposits",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "FD / Deposits",
+  "title": "Deposit Account - Invest in Different Types of Bank Deposits | Axis Bank"
+ },
  "https://www.axis.bank.in/deposits/digital-fixed-deposit": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1746,6 +2207,24 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "FD / Deposits",
   "title": "Digital FD - Open Digital Fixed Deposit Account Online | Axis Bank"
+ },
+ "https://www.axis.bank.in/deposits/fixed-deposit-plus": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7a1b4e69c4ca915f.json",
+  "final_url": "https://www.axis.bank.in/deposits/fixed-deposit-plus",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "FD / Deposits",
+  "title": "Fixed Deposit Plus: Get Attractive Interest Rate | Axis Bank"
+ },
+ "https://www.axis.bank.in/deposits/fixed-deposits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bffa2cb9b9909b60.json",
+  "final_url": "https://www.axis.bank.in/deposits/fixed-deposits",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "FD / Deposits",
+  "title": "Fixed Deposits \u2013 Open FD at Attractive Interest Rates | Axis Bank"
  },
  "https://www.axis.bank.in/deposits/fixed-deposits/change-in-interest-calculation-methodology": {
   "baseline": true,
@@ -1770,7 +2249,7 @@
   "consecutive_failures": 0,
   "file": "49a24b270068aefe.json",
   "final_url": "https://www.axis.bank.in/deposits/fixed-deposits/fd-interest-rates",
-  "last_checked_at": "2026-12-20T06:08:43.897229Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "FD Rates",
   "title": "FD Interest Rates - Check Fixed Deposit Interest Rates (Dec 2026) | Axis Bank"
  },
@@ -1900,6 +2379,15 @@
   "page_type": "Prepaid / Forex Cards",
   "title": "Diners Card - Apply Now for Secure and Convenient Payment Experience | Axis Bank"
  },
+ "https://www.axis.bank.in/forex/forex-card/world-traveller-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "120c5b985c6f5c1e.json",
+  "final_url": "https://www.axis.bank.in/forex/forex-card/world-traveller-card",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Apply for World Traveller Forex Card - Pay in 16 Currencies | Axis Bank"
+ },
  "https://www.axis.bank.in/forex/online-fund-transfer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1936,6 +2424,15 @@
   "page_type": "Forex / Remittance",
   "title": "Send Money to Australia From India Online | Axis Bank"
  },
+ "https://www.axis.bank.in/forex/send-money-abroad/send-money-to-canada": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c94eb77679cdeda4.json",
+  "final_url": "https://www.axis.bank.in/forex/send-money-abroad/send-money-to-canada",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Forex / Remittance",
+  "title": "Send Money to Canada From India Online | Axis Bank"
+ },
  "https://www.axis.bank.in/forex/send-money-abroad/send-money-to-middle-east": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1953,6 +2450,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Forex / Remittance",
   "title": "Send Money to the United Kingdom From India Online | Axis Bank"
+ },
+ "https://www.axis.bank.in/fraud-awareness/safe-banking/protecting-your-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1065951783288a88.json",
+  "final_url": "https://www.axis.bank.in/fraud-awareness/safe-banking/protecting-your-account",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Accounts (other)",
+  "title": "Tips to Protect Your Bank Account - Safe Banking | Axis Bank"
  },
  "https://www.axis.bank.in/ibu-gift-city/retail-current-account": {
   "baseline": true,
@@ -2143,6 +2649,33 @@
   "page_type": "Insurance",
   "title": "General Insurance for Home, Travel and Vehicle by Axis Bank"
  },
+ "https://www.axis.bank.in/insurance/general-insurance/digit-general-insurance": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "88ed15a6b070c2e0.json",
+  "final_url": "https://www.axis.bank.in/insurance/general-insurance/digit-general-insurance",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Insurance",
+  "title": "Apply for Digit General Insurance Online in India | Axis Bank"
+ },
+ "https://www.axis.bank.in/insurance/general-insurance/hdfc-ergo-general-insurance": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cb76a6f6e87f5d09.json",
+  "final_url": "https://www.axis.bank.in/insurance/general-insurance/hdfc-ergo-general-insurance",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Insurance",
+  "title": "Buy HDFC ERGO General Insurance Plans Online in India | Axis Bank"
+ },
+ "https://www.axis.bank.in/insurance/general-insurance/home-insurance": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e294f88d3fdf096d.json",
+  "final_url": "https://www.axis.bank.in/insurance/general-insurance/home-insurance",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Insurance",
+  "title": "Home Insurance - Apply for Home Insurance Policy Online | Axis Bank"
+ },
  "https://www.axis.bank.in/insurance/general-insurance/icici-lombard/home-insurance": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2188,6 +2721,15 @@
   "page_type": "Insurance",
   "title": "Aditya Birla Health Insurance\u2019s Activ Assure \u2013 Diamond Plan | Axis Bank"
  },
+ "https://www.axis.bank.in/insurance/health-insurance/aditya-birla-health-insurance/young-activ-health-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e8d7fff0e80d68f0.json",
+  "final_url": "https://www.axis.bank.in/insurance/health-insurance/aditya-birla-health-insurance/young-activ-health-plan",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Insurance",
+  "title": "Young Activ Health Plan by Aditya Birla - Child Health Coverage | Axis Bank"
+ },
  "https://www.axis.bank.in/insurance/health-insurance/tata-aig-general-insurance/group-hospital-cash": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -2232,6 +2774,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Insurance",
   "title": "Bajaj Life Assured Wealth Goal Second Income - Get the Second Income Online | Axis Bank"
+ },
+ "https://www.axis.bank.in/insurance/life-insurance/bajaj-life-insurance-limited/bajaj-life-etouch": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c154d1b34bae8d23.json",
+  "final_url": "https://www.axis.bank.in/insurance/life-insurance/bajaj-life-insurance-limited/bajaj-life-etouch",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Insurance",
+  "title": "Bajaj Life eTouch - Life Insurance Plans | Axis Bank"
  },
  "https://www.axis.bank.in/insurance/life-insurance/bajaj-life-insurance-limited/bajaj-life-flexi-income-goal": {
   "baseline": true,
@@ -2287,6 +2838,15 @@
   "page_type": "Investments / Mutual Funds",
   "title": "Open Capital Gain Account Scheme to Claim Tax Exemption | Axis Bank"
  },
+ "https://www.axis.bank.in/investment/government-products/kisan-vikas-patra": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "704ac2810d54ac2f.json",
+  "final_url": "https://www.axis.bank.in/investment/government-products/kisan-vikas-patra",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Investments / Mutual Funds",
+  "title": "KVP - Apply For Kisan Vikas Patra Scheme Online | Axis Bank"
+ },
  "https://www.axis.bank.in/investment/government-products/rbi-retail-direct-scheme": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2305,6 +2865,15 @@
   "page_type": "Investments / Mutual Funds",
   "title": "RBI Bond - Buy RBI Floating Rate Savings Bonds Online | Axis Bank"
  },
+ "https://www.axis.bank.in/investment/government-products/sovereign-gold-bond": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "dbb25b7556df0821.json",
+  "final_url": "https://www.axis.bank.in/investment/government-products/sovereign-gold-bond",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Investments / Mutual Funds",
+  "title": "Sovereign Gold Bonds - Invest in Sgb Scheme Online | Axis Bank"
+ },
  "https://www.axis.bank.in/investment/government-products/sukanya-samriddhi-yojana": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2313,6 +2882,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Investments / Mutual Funds",
   "title": "SSY - Open Sukanya Samriddhi Yojana Scheme Account | Axis Bank"
+ },
+ "https://www.axis.bank.in/investment/iposmart": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "378036f01019efcf.json",
+  "final_url": "https://www.axis.bank.in/investment/iposmart",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Investments / Mutual Funds",
+  "title": "IPOSmart - Invest in Initial Public Offerings (IPO) Online | Axis Bank"
  },
  "https://www.axis.bank.in/learning-hub/insurance": {
   "baseline": false,
@@ -2341,6 +2919,24 @@
   "page_type": "Business / MSME Loan",
   "title": "Business Loans - Apply For Business Loan without Collateral Online | Axis Bank"
  },
+ "https://www.axis.bank.in/loans/business-loan/business-loans-for-doctors": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f7629f1ec9b6e11d.json",
+  "final_url": "https://www.axis.bank.in/loans/business-loan/business-loans-for-doctors",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Apply for Business Loans For Doctors Online | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/business-loan/mudra-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f03ff2266edcbb6a.json",
+  "final_url": "https://www.axis.bank.in/loans/business-loan/mudra-loan",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Mudra Loan - Apply Pradhan Mantri Mudra Yojana Loan (PMMY) | Axis Bank"
+ },
  "https://www.axis.bank.in/loans/car-loan": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2367,6 +2963,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Car / Auto Loan",
   "title": "Car Loan Eligibility - Check Eligibility Criteria for Car Loan | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/car-loan/interest-rates-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "325af021ab088c7a.json",
+  "final_url": "https://www.axis.bank.in/loans/car-loan/interest-rates-charges",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Car / Auto Loan",
+  "title": "Car Loan Interest Rates & Charges (Dec 2026) in India | Axis Bank"
  },
  "https://www.axis.bank.in/loans/car-loan/loan-against-car": {
   "baseline": false,
@@ -2395,6 +3000,15 @@
   "page_type": "Loans (other)",
   "title": "Commercial Vehicle Loan - Contruction Equipment Loan Online | Axis Bank"
  },
+ "https://www.axis.bank.in/loans/commercial-vehicle-construction-equipment-loan/new-commercial-vehicle-construction-equipment-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a622b86cbabe1433.json",
+  "final_url": "https://www.axis.bank.in/loans/commercial-vehicle-construction-equipment-loan/new-commercial-vehicle-construction-equipment-loan",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Loans (other)",
+  "title": "New Commercial Vehicle & Construction Equipment Loan | Axis Bank"
+ },
  "https://www.axis.bank.in/loans/education-loan/central-scheme-subsidy": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2403,6 +3017,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Education Loan",
   "title": "Education Loan Subsidy - Avail Education Loan Interest Subsidy | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/education-loan/interest-rates-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9f33f7b7c1da3356.json",
+  "final_url": "https://www.axis.bank.in/loans/education-loan/interest-rates-charges",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Education Loan",
+  "title": "Check Education Loan Interest Rates Online (Dec 2026) | Axis Bank"
  },
  "https://www.axis.bank.in/loans/home-loan/1-crore-home-loan-emis": {
   "baseline": false,
@@ -2413,6 +3036,24 @@
   "page_type": "Home Loan",
   "title": "\u20b91 Crore Home Loan Emi for 10 to 25 Years @ 8.75 p.a. | Axis Bank"
  },
+ "https://www.axis.bank.in/loans/home-loan/15-lakh-home-loan-emis": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "47c54ca618d6e256.json",
+  "final_url": "https://www.axis.bank.in/loans/home-loan/15-lakh-home-loan-emis",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Home Loan",
+  "title": "15 Lakh Home Loan EMI Details and Calculator | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/home-loan/20-lakh-home-loan-emis": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ca5bd795d07bf450.json",
+  "final_url": "https://www.axis.bank.in/loans/home-loan/20-lakh-home-loan-emis",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Home Loan",
+  "title": "20 Lakh Home Loan Emi for 10 to 25 Years @ 8.75% p.a. | Axis Bank"
+ },
  "https://www.axis.bank.in/loans/home-loan/25-lakh-home-loan-emis": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2421,6 +3062,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Home Loan",
   "title": "25 Lakh Home Loan EMI Guide and Calculator | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/home-loan/40-lakh-home-loan-emis": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fa06440ea1803a15.json",
+  "final_url": "https://www.axis.bank.in/loans/home-loan/40-lakh-home-loan-emis",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Home Loan",
+  "title": "Apply for \u20b940 lakh Home Loan EMI Tenure upto 10 Years | Axis Bank"
  },
  "https://www.axis.bank.in/loans/home-loan/45-lakh-home-loan-emis": {
   "baseline": true,
@@ -2439,6 +3089,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Home Loan",
   "title": "Apply for \u20b95 lakh Home Loan EMI Tenure upto 10 Years | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/home-loan/50-lakh-home-loan-emis": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "80b0a204534fe9af.json",
+  "final_url": "https://www.axis.bank.in/loans/home-loan/50-lakh-home-loan-emis",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Home Loan",
+  "title": "\u20b950 Lakh Home Loan Emi for 10 to 25 Years @ 8.75% p.a. | Axis Bank"
  },
  "https://www.axis.bank.in/loans/home-loan/balance-transfer": {
   "baseline": false,
@@ -2466,6 +3125,24 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Home Loan",
   "title": "Fast Forward Home Loan Online - Get 12 EMIs OFF | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/home-loan/home-loan-in-ahmedabad": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fb651287c3524b78.json",
+  "final_url": "https://www.axis.bank.in/loans/home-loan/home-loan-in-ahmedabad",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Home Loan",
+  "title": "Apply for a Home Loan in Ahmedabad Online | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/home-loan/home-loan-in-chennai": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "92b4bdbb54378ffa.json",
+  "final_url": "https://www.axis.bank.in/loans/home-loan/home-loan-in-chennai",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Home Loan",
+  "title": "Home Loan in Chennai @ Attractive Interest Rates | Axis Bank"
  },
  "https://www.axis.bank.in/loans/home-loan/home-loan-in-delhi": {
   "baseline": true,
@@ -2521,6 +3198,15 @@
   "page_type": "Home Loan",
   "title": "Axis Bank Home Loan: \u20b976,000 - \u20b91 Lakh Salary Range"
  },
+ "https://www.axis.bank.in/loans/home-loan/pradhan-mantri-awas-yojana-urban": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1b14c415c1b806ea.json",
+  "final_url": "https://www.axis.bank.in/loans/home-loan/pradhan-mantri-awas-yojana-urban",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Home Loan",
+  "title": "Pradhan Mantri Awas Yojana Urban (PMAY U-2.0) | Axis Bank"
+ },
  "https://www.axis.bank.in/loans/home-loan/super-saver-home-loans": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2529,6 +3215,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Home Loan",
   "title": "Super Saver Home Loans - Apply for Super Saver Home Loans | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/home-loan/top-up-home-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c7476fbb525e9cbe.json",
+  "final_url": "https://www.axis.bank.in/loans/home-loan/top-up-home-loans",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Home Loan",
+  "title": "Home Loan Top-Up- Top-up Your Housing Loan Upto Rs 50 Lakhs | Axis Bank"
  },
  "https://www.axis.bank.in/loans/home-loan/top-up-home-loans/eligibility": {
   "baseline": false,
@@ -2566,6 +3261,15 @@
   "page_type": "Loan Against Property / Securities",
   "title": "Loan Against Property - Fees & Charges | Axis Bank"
  },
+ "https://www.axis.bank.in/loans/loan-against-property/lease-rental-discounting": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b556fbf7ff1b6791.json",
+  "final_url": "https://www.axis.bank.in/loans/loan-against-property/lease-rental-discounting",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "Lease Rental Discounting \u2013 Loan Against Property | Axis Bank"
+ },
  "https://www.axis.bank.in/loans/loan-against-property/lease-rental-discounting/eligibility": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -2574,6 +3278,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Loan Against Property / Securities",
   "title": "Lease Rental Discounting - Eligibility and Documentation | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/loan-against-property/lease-rental-discounting/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2bf8e9646b10bc91.json",
+  "final_url": "https://www.axis.bank.in/loans/loan-against-property/lease-rental-discounting/fees-and-charges",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "Lease Rental Discounting - Check Fees & Charges Online"
  },
  "https://www.axis.bank.in/loans/loan-against-property/overdraft-facility-against-property/eligibility": {
   "baseline": true,
@@ -2638,6 +3351,15 @@
   "page_type": "Personal Loan",
   "title": "\u20b93 Lakh Loan - Avail \u20b93 Lakh Personal Loan in India | Axis Bank"
  },
+ "https://www.axis.bank.in/loans/personal-loan/50000-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d64cdf9873c1e22a.json",
+  "final_url": "https://www.axis.bank.in/loans/personal-loan/50000-personal-loan",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Personal Loan",
+  "title": "Apply for Instant \u20b950,000 Personal Loan | Axis Bank"
+ },
  "https://www.axis.bank.in/loans/personal-loan/60000-personal-loan": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2646,6 +3368,24 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Personal Loan",
   "title": "\u20b960,000 Loan - Apply for Instant 60,000 Personal Loan | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/personal-loan/70000-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "73a8113f1bad000e.json",
+  "final_url": "https://www.axis.bank.in/loans/personal-loan/70000-personal-loan",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Personal Loan",
+  "title": "\u20b970,000 Loan - Apply for Instant personal loan of 70,000 | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/personal-loan/80000-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a0993a4c26ce6018.json",
+  "final_url": "https://www.axis.bank.in/loans/personal-loan/80000-personal-loan",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Personal Loan",
+  "title": "\u20b980,000 Loan - Apply for Instant 80,000 Personal Loan | Axis Bank"
  },
  "https://www.axis.bank.in/loans/personal-loan/eligibility-documentations": {
   "baseline": true,
@@ -2673,6 +3413,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "25,000 Salary Personal Loan Online \u2013 Get Instant Approval | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/personal-loan/personal-loan-for-rs-40000-salary": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3e44ab94f6a7e16b.json",
+  "final_url": "https://www.axis.bank.in/loans/personal-loan/personal-loan-for-rs-40000-salary",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Personal Loan",
+  "title": "40,000 Salary Personal Loan Online \u2013 Get Instant Approval | Axis Bank"
  },
  "https://www.axis.bank.in/loans/personal-loan/personal-loan-for-rs-60000-salary": {
   "baseline": true,
@@ -2710,6 +3459,15 @@
   "page_type": "Personal Loan",
   "title": "Personal Loan In Bangalore upto \u20b950 Lakhs @ Low interest Rate | Axis Bank"
  },
+ "https://www.axis.bank.in/loans/personal-loan/personal-loan-in-chennai": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bdd8dc5bd35b0af5.json",
+  "final_url": "https://www.axis.bank.in/loans/personal-loan/personal-loan-in-chennai",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Personal Loan",
+  "title": "Get Personal Loan In Chennai upto \u20b950 Lakhs @ Low interest Rate | Axis Bank"
+ },
  "https://www.axis.bank.in/loans/personal-loan/personal-loan-in-delhi": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -2737,6 +3495,15 @@
   "page_type": "Personal Loan",
   "title": "Top Up Loan - Avail Top Up Personal Loan in India | Axis Bank"
  },
+ "https://www.axis.bank.in/loans/personal-loan/types-of-personal-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4d72ecf002a18f87.json",
+  "final_url": "https://www.axis.bank.in/loans/personal-loan/types-of-personal-loans",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Personal Loan",
+  "title": "9 Different Types of Personal Loans to Apply for | Axis Bank"
+ },
  "https://www.axis.bank.in/loans/two-wheeler-loans/eligibility": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -2745,6 +3512,60 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Car / Auto Loan",
   "title": "Check Two Wheeler Loans Eligibility Criteria Online | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/two-wheeler-loans/interest-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b83e71c6b0e90841.json",
+  "final_url": "https://www.axis.bank.in/loans/two-wheeler-loans/interest-rates",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Car / Auto Loan",
+  "title": "Two Wheeler Loan Interest Rates Online (Dec 2026) | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/two-wheeler-loans/two-wheeler-loan-in-bangalore": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1e126e08d97e9f2d.json",
+  "final_url": "https://www.axis.bank.in/loans/two-wheeler-loans/two-wheeler-loan-in-bangalore",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Car / Auto Loan",
+  "title": "Bike Loan in Bangalore - Apply Instantly @ Low Interest Rates | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/two-wheeler-loans/two-wheeler-loan-in-mumbai": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f362efa069a1913b.json",
+  "final_url": "https://www.axis.bank.in/loans/two-wheeler-loans/two-wheeler-loan-in-mumbai",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Car / Auto Loan",
+  "title": "Bike Loan in Mumbai - Apply Instantly @ Low Interest Rates | Axis Bank"
+ },
+ "https://www.axis.bank.in/loans/useful-links": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "590a07e010a2e096.json",
+  "final_url": "https://www.axis.bank.in/loans/useful-links",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Loans (other)",
+  "title": "Fair Practice Code for Lenders - Useful Links | Axis Bank"
+ },
+ "https://www.axis.bank.in/nri/nri-accounts": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2dbd0d0dc1915200.json",
+  "final_url": "https://www.axis.bank.in/nri/nri-accounts",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "NRI Accounts",
+  "title": "NRI Account: Open NRI Account Online in India | Axis Bank"
+ },
+ "https://www.axis.bank.in/nri/nri-accounts/easy-savings-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e3c8d246432ed2cd.json",
+  "final_url": "https://www.axis.bank.in/nri/nri-accounts/easy-savings-account",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Savings Account",
+  "title": "Apply for NRI Easy Savings Account Online | Axis Bank"
  },
  "https://www.axis.bank.in/nri/nri-deposits/foreign-currency-non-resident-fcnr-deposit": {
   "baseline": true,
@@ -2962,6 +3783,15 @@
   "page_type": "NRI Accounts",
   "title": "Send Money to India from Europe Online | Axis Bank"
  },
+ "https://www.axis.bank.in/nri/send-money-to-india/others": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8b8ba9333ef4e8c9.json",
+  "final_url": "https://www.axis.bank.in/nri/send-money-to-india/others",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "NRI Accounts",
+  "title": "Send Money to India from Various Countries Online | Axis Bank"
+ },
  "https://www.axis.bank.in/nri/send-money-to-india/singapore": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -2970,6 +3800,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "NRI Accounts",
   "title": "Send Money to India from Singapore Online | Axis Bank"
+ },
+ "https://www.axis.bank.in/nri/send-money-to-india/usa-canada": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bc2eabfaf194eab1.json",
+  "final_url": "https://www.axis.bank.in/nri/send-money-to-india/usa-canada",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "NRI Accounts",
+  "title": "Send Money to India from USA & Canada Online | Axis Bank"
  },
  "https://www.axis.bank.in/offers-rewards/axis-edge-rewards/priority-banking-program": {
   "baseline": true,
@@ -2998,6 +3837,15 @@
   "page_type": "Offers",
   "title": "Up to 25 percent instant discount up to \u20b9500 on AbhiBus - Axis Bank"
  },
+ "https://www.axis.bank.in/offers/acer-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "81ec300fa9416d8c.json",
+  "final_url": "https://www.axis.bank.in/offers/acer-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Acer Laptop & Electronics Offers | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/air-biccamera-duty-free-offers": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -3015,6 +3863,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Offers",
   "title": "Get additional discount of \u20b93,000 on Air India - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/ajio-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "428071c6c0652ec2.json",
+  "final_url": "https://www.axis.bank.in/offers/ajio-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "AJIO Fashion Offers & Shopping Deals | Axis Bank"
  },
  "https://www.axis.bank.in/offers/akasa-air-offers": {
   "baseline": true,
@@ -3115,6 +3972,15 @@
   "page_type": "Offers",
   "title": "Get flat 3 percent off on FMCG Products on Apollo Pharmacy - Axis Bank"
  },
+ "https://www.axis.bank.in/offers/apple-offers/exciting-interest-benefit-on-purchase-of-apple-products": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "441d1a3b1cfd5b0a.json",
+  "final_url": "https://www.axis.bank.in/offers/apple-offers/exciting-interest-benefit-on-purchase-of-apple-products",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Interest benefit on purchase of Apple products | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/apple-reseller-offers": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -3196,6 +4062,15 @@
   "page_type": "Offers",
   "title": "7.5 percent instant discount up to \u20b92,500 on Blue Star- Axis Bank"
  },
+ "https://www.axis.bank.in/offers/boat-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2eb758dc8c58ac1e.json",
+  "final_url": "https://www.axis.bank.in/offers/boat-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "boAt Offers - Axis Bank"
+ },
  "https://www.axis.bank.in/offers/boat-offers/flat-inr-500-discount": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3250,6 +4125,15 @@
   "page_type": "Offers",
   "title": "15 percent off on food & soft beverages on Chicago Pizza - Axis Bank"
  },
+ "https://www.axis.bank.in/offers/cleartax-offers/up-to-71-percent-off-on-all-itr-plans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "460eeb3a11cb4109.json",
+  "final_url": "https://www.axis.bank.in/offers/cleartax-offers/up-to-71-percent-off-on-all-itr-plans",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get up to 71 percent off on all ITR plans on ClearTax | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/colorbar-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3258,6 +4142,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Offers",
   "title": "Colorbar Cosmetics Offers & Discounts | Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/colorplus-offers/5-percent-off-on-minimum-spends-of-inr-5000": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "55ce68f187c175d7.json",
+  "final_url": "https://www.axis.bank.in/offers/colorplus-offers/5-percent-off-on-minimum-spends-of-inr-5000",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "5 percent off on minimum spends of \u20b95,000 on ColorPlus - Axis Bank"
  },
  "https://www.axis.bank.in/offers/credit-card-offers": {
   "baseline": true,
@@ -3304,6 +4197,15 @@
   "page_type": "Offers",
   "title": "Da Milano - Axis Bank"
  },
+ "https://www.axis.bank.in/offers/da-milano-offers/inr-1500-off-on-a-minimum-purchase-of-inr-9999-on-mrp": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "658d4e253379edc2.json",
+  "final_url": "https://www.axis.bank.in/offers/da-milano-offers/inr-1500-off-on-a-minimum-purchase-of-inr-9999-on-mrp",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get \u20b91,500 off on a minimum purchase of \u20b99,999 on MRP on Da Milano - Axis Bank"
+ },
  "https://www.axis.bank.in/offers/daikin-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3340,6 +4242,15 @@
   "page_type": "Debit Cards",
   "title": "Debit Card Offers \u2013 Exclusive Deals & Discounts for Cardholders | Axis Bank"
  },
+ "https://www.axis.bank.in/offers/dell-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cc7b2baa8ca9d527.json",
+  "final_url": "https://www.axis.bank.in/offers/dell-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Dell Laptop & PC Offers for Axis Bank Card holders"
+ },
  "https://www.axis.bank.in/offers/dhl-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3348,6 +4259,33 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Offers",
   "title": "DHL Courier & Shipping Offers | Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/dining-delights/up-to-inr-1000-off-on-the-axis-bank-dining-program": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3f5898205b37095a.json",
+  "final_url": "https://www.axis.bank.in/offers/dining-delights/up-to-inr-1000-off-on-the-axis-bank-dining-program",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get up to \u20b91000 off on the Axis Bank Dining Program with EazyDiner - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/doconline-offers/up-to-32-percent-off-on-select-doconline-smart-health-plans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fdf78672cba7d103.json",
+  "final_url": "https://www.axis.bank.in/offers/doconline-offers/up-to-32-percent-off-on-select-doconline-smart-health-plans",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Up to 32 percent off on select DocOnline smart health plans - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/dry-fruits-home-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d8db7971473de313.json",
+  "final_url": "https://www.axis.bank.in/offers/dry-fruits-home-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Dry Fruits and Home Shopping Offers Online | Axis Bank"
  },
  "https://www.axis.bank.in/offers/dry-fruits-home-offers/get-15-percent-off-on-minimum-purchase-value-of-inr-1000-on-dry-fruits-home": {
   "baseline": true,
@@ -3367,6 +4305,15 @@
   "page_type": "Offers",
   "title": "Duty Free - Adani One - Axis Bank"
  },
+ "https://www.axis.bank.in/offers/duty-free-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6cc297a047db4c2a.json",
+  "final_url": "https://www.axis.bank.in/offers/duty-free-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Duty Free Shopping Offers and Discounts | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/eatsure-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3375,6 +4322,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Offers",
   "title": "EatSure Food Delivery Offers & Cashback | Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/eazydiner-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "854f065aa912da04.json",
+  "final_url": "https://www.axis.bank.in/offers/eazydiner-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "EazyDiner Offers \u2013 Get deals on Dining Bills |Axis Bank"
  },
  "https://www.axis.bank.in/offers/elivaas-offers": {
   "baseline": true,
@@ -3457,6 +4413,15 @@
   "page_type": "Offers",
   "title": "Forex and Remittance Special Offers Online | Axis Bank"
  },
+ "https://www.axis.bank.in/offers/gehna-offers/get-flat-inr-2000-off-on-a-minimum-purchase-of-inr-25000": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "add5bf5288cc0d2c.json",
+  "final_url": "https://www.axis.bank.in/offers/gehna-offers/get-flat-inr-2000-off-on-a-minimum-purchase-of-inr-25000",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get flat \u20b92,000 off on a minimum purchase of \u20b925,000 at Gehna - Axis Bank"
+ },
  "https://www.axis.bank.in/offers/giva-offers/flat-inr-500-off-on-a-minimum-purchase-of-inr-1499": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -3484,6 +4449,15 @@
   "page_type": "Offers",
   "title": "Google Workspace Business Offers & Deals | Axis Bank"
  },
+ "https://www.axis.bank.in/offers/grt-jewellers-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e12832ff4e0c2f4a.json",
+  "final_url": "https://www.axis.bank.in/offers/grt-jewellers-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "GRT Jewellers Offers - Axis Bank"
+ },
  "https://www.axis.bank.in/offers/grt-jewellers-offers/flat-1-5-percent-off-on-gold-jewellery": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -3492,6 +4466,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Offers",
   "title": "Get flat 1.5 percent off on gold jewellery on GRT Jewellers - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/haier-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "50a2660938c225ca.json",
+  "final_url": "https://www.axis.bank.in/offers/haier-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Haier Appliance Offers for Axis Bank Card holders"
  },
  "https://www.axis.bank.in/offers/haier-offers/up-to-25-percent-instant-discount": {
   "baseline": true,
@@ -3510,6 +4493,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Offers",
   "title": "Hamleys Toy Store Offers and Deals | Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/hamleys-offers/7-5-percent-instant-discount-up-to-inr-2000": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "15263002a2f3b577.json",
+  "final_url": "https://www.axis.bank.in/offers/hamleys-offers/7-5-percent-instant-discount-up-to-inr-2000",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "7.5 percent instant discount up to \u20b92,000 on Hamleys - Axis Bank"
  },
  "https://www.axis.bank.in/offers/hamleys-offers/additional-20-percent-off-up-to-inr-150": {
   "baseline": true,
@@ -3574,6 +4566,15 @@
   "page_type": "Offers",
   "title": "Get \u20b95,000 discount on shopping of furniture worth \u20b924,999 & above on HomeCentre | Axis Bank"
  },
+ "https://www.axis.bank.in/offers/hp-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3b3a32517cbc629d.json",
+  "final_url": "https://www.axis.bank.in/offers/hp-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "HP Laptop & Printer Offers with Axis Bank Card"
+ },
  "https://www.axis.bank.in/offers/hp-offers/instant-cashback-up-to-inr-15000": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3609,6 +4610,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Offers",
   "title": "Up to 20 percent instant discount up to \u20b99,000 on IFB - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/igp-offers/20-percent-off-on-a-minimum-purchase-of-inr-1200": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "494290d3706e652f.json",
+  "final_url": "https://www.axis.bank.in/offers/igp-offers/20-percent-off-on-a-minimum-purchase-of-inr-1200",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get 20 percent off on a minimum purchase of \u20b91,200 and above on IGP - Axis Bank"
  },
  "https://www.axis.bank.in/offers/indriya-offers": {
   "baseline": false,
@@ -3664,6 +4674,24 @@
   "page_type": "Offers",
   "title": "Joyalukkas Jewellery Offers and Discounts | Axis Bank"
  },
+ "https://www.axis.bank.in/offers/joyalukkas-offers/20-percent-discount-on-making-charges-for-gold-diamond-and-silver-jewellery": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "202846973dd88f60.json",
+  "final_url": "https://www.axis.bank.in/offers/joyalukkas-offers/20-percent-discount-on-making-charges-for-gold-diamond-and-silver-jewellery",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "20 percent discount on making charges for gold, diamond and silver jewellery from the barcode rate on Joyalukkas - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/kapiva-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "67b9b2ff45463238.json",
+  "final_url": "https://www.axis.bank.in/offers/kapiva-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Kapiva Health and Wellness Offers | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/kfc-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3690,6 +4718,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Offers",
   "title": "Get free large fries on orders above \u20b9499 on KFC - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/king-power-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "394b5bdaf1546ed6.json",
+  "final_url": "https://www.axis.bank.in/offers/king-power-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "King Powers Offers - Axis Bank"
  },
  "https://www.axis.bank.in/offers/lakme-salon-offers": {
   "baseline": true,
@@ -3745,6 +4782,15 @@
   "page_type": "Offers",
   "title": "Licious Fresh Meat & Seafood Offers | Axis Bank"
  },
+ "https://www.axis.bank.in/offers/lifestyle-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6757895d5e32c8e9.json",
+  "final_url": "https://www.axis.bank.in/offers/lifestyle-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Lifestyle Fashion Offers & Gift Deals | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/lifestyle-offers/additional-15-percent-off-on-a-minimum-spend-of-inr-1999": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3799,6 +4845,15 @@
   "page_type": "Offers",
   "title": "10 percent discount on all individual services on L'Occitane - Axis Bank"
  },
+ "https://www.axis.bank.in/offers/lotte-duty-free-australia": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "56ebe1efbeb43494.json",
+  "final_url": "https://www.axis.bank.in/offers/lotte-duty-free-australia",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Lotte Duty Free Australia - Axis Bank"
+ },
  "https://www.axis.bank.in/offers/lotte-duty-free-australia/15-percent-instant-discount-at-lotte-duty-free-australia": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3844,6 +4899,15 @@
   "page_type": "Offers",
   "title": "MakeMyTrip Travel Offers for Axis Bank Card holders"
  },
+ "https://www.axis.bank.in/offers/makemytrip-offers/10-percent-discount-on-axis-bank-rupay-credit-cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b645e969db92ccfd.json",
+  "final_url": "https://www.axis.bank.in/offers/makemytrip-offers/10-percent-discount-on-axis-bank-rupay-credit-cards",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Credit Cards",
+  "title": "Get up to 10 percent discount on Axis Bank RuPay credit cards on MakeMyTrip - Axis Bank"
+ },
  "https://www.axis.bank.in/offers/makemytrip-offers/instant-discount-on-international-flights-and-hotels": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3852,6 +4916,24 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Offers",
   "title": "Flat 20 percent off up to \u20b920,000 on international flights and hotels - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/malaysia-airlines-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "aa131fcb0e98beb2.json",
+  "final_url": "https://www.axis.bank.in/offers/malaysia-airlines-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Malaysia Airlines Travel Offers & Discounts | Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/mastercard-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "dfcbee0c9a38e963.json",
+  "final_url": "https://www.axis.bank.in/offers/mastercard-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Mastercard Exclusive Offers and Benefits | Axis Bank"
  },
  "https://www.axis.bank.in/offers/max-offers": {
   "baseline": false,
@@ -3862,6 +4944,15 @@
   "page_type": "Offers",
   "title": "Max Offers & Deals Grab Huge Savings | Axis Bank"
  },
+ "https://www.axis.bank.in/offers/max-offers/flat-inr-500-off-on-orders-worth-inr-1999-and-above": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a35dea89e4cc046e.json",
+  "final_url": "https://www.axis.bank.in/offers/max-offers/flat-inr-500-off-on-orders-worth-inr-1999-and-above",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get flat \u20b9500 off on orders worth \u20b91,999 & above on Max | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/mokobara-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3870,6 +4961,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Offers",
   "title": "Mokobara Travel Accessories Offers | Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/molecule-offers/15-percent-off-on-total-bill-on-molecule": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b1926d5e31787ef8.json",
+  "final_url": "https://www.axis.bank.in/offers/molecule-offers/15-percent-off-on-total-bill-on-molecule",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "15 percent off on total bill on Molecule - Axis Bank"
  },
  "https://www.axis.bank.in/offers/months-special-offers": {
   "baseline": true,
@@ -3970,6 +5070,15 @@
   "page_type": "Offers",
   "title": "Noise Smartwatch & Earbuds Offers with Axis Bank Card"
  },
+ "https://www.axis.bank.in/offers/novotel-bangkok-sukhumvit-20-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f8f45b2c541feaab.json",
+  "final_url": "https://www.axis.bank.in/offers/novotel-bangkok-sukhumvit-20-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Novotel Bangkok Sukhumvit 20 Hotel Offers | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/oven-story-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3996,6 +5105,33 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Offers",
   "title": "Panasonic Electronics Offers for Axis Bank Card holders"
+ },
+ "https://www.axis.bank.in/offers/panasonic-offers/up-to-22-5-percent-instant-cashback": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "27b736bbe9dc5893.json",
+  "final_url": "https://www.axis.bank.in/offers/panasonic-offers/up-to-22-5-percent-instant-cashback",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Up to 22.5 percent instant cashback up to \u20b910,000 on Panasonic - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/park-avenue-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "08e43dda2ae528ce.json",
+  "final_url": "https://www.axis.bank.in/offers/park-avenue-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Park Avenue Offers - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/park-avenue-offers/5-percent-off-on-minimum-spends-of-inr-5000": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d78bbd2cd1ea4359.json",
+  "final_url": "https://www.axis.bank.in/offers/park-avenue-offers/5-percent-off-on-minimum-spends-of-inr-5000",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "5 percent off on minimum spends of \u20b95,000 on Park Avenue - Axis Bank"
  },
  "https://www.axis.bank.in/offers/paytm-flights-offers": {
   "baseline": true,
@@ -4024,6 +5160,24 @@
   "page_type": "Offers",
   "title": "Plum Goodness Brand Offers and Discounts | Axis Bank"
  },
+ "https://www.axis.bank.in/offers/r-for-rabbit-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "afc3fe9719c22825.json",
+  "final_url": "https://www.axis.bank.in/offers/r-for-rabbit-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "R for Rabbit Baby Product Offers | Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/raymond-offers/5-percent-off-on-minimum-spends-of-inr-5000": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "eec3b4172fd31e32.json",
+  "final_url": "https://www.axis.bank.in/offers/raymond-offers/5-percent-off-on-minimum-spends-of-inr-5000",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "5 percent off on minimum spends of \u20b95000 on Raymond - Axis Bank"
+ },
  "https://www.axis.bank.in/offers/redbus-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -4032,6 +5186,24 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Offers",
   "title": "RedBus Offers - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/redbus-offers/10-percent-instant-discount-up-to-inr-500": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6932779d1dc4343b.json",
+  "final_url": "https://www.axis.bank.in/offers/redbus-offers/10-percent-instant-discount-up-to-inr-500",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "10 percent instant discount up to \u20b9500 on RedBus"
+ },
+ "https://www.axis.bank.in/offers/reliance-digital-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7480fe7360ab1d8f.json",
+  "final_url": "https://www.axis.bank.in/offers/reliance-digital-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Reliance Digital Offers - Axis Bank"
  },
  "https://www.axis.bank.in/offers/reliance-digital-offers/7-5-percent-instant-discount-up-to-inr-3500": {
   "baseline": false,
@@ -4060,6 +5232,15 @@
   "page_type": "Offers",
   "title": "RuPay Card Exclusive Offers and Benefits | Axis Bank"
  },
+ "https://www.axis.bank.in/offers/samsung-offers/flat-inr-7000-off-on-samsung-galaxy-fold8-series": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5e588350075a80be.json",
+  "final_url": "https://www.axis.bank.in/offers/samsung-offers/flat-inr-7000-off-on-samsung-galaxy-fold8-series",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Flat \u20b97,000 off on Samsung Galaxy Fold8 series | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/samsung-offers/up-to-27-5-percent-instant-cashback": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -4068,6 +5249,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Offers",
   "title": "Up to 27.5 percent instant cashback on Samsung - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/satvik-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d3a456bfa4e05ef0.json",
+  "final_url": "https://www.axis.bank.in/offers/satvik-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Satvik Restaurant Dining Offers & Discounts | Axis Bank"
  },
  "https://www.axis.bank.in/offers/satvik-offers/get-10-percent-off-on-satvik": {
   "baseline": true,
@@ -4276,6 +5466,15 @@
   "page_type": "Offers",
   "title": "Get 5 percent instant discount up to \u20b915,000 on Tata Steel Aashiyaana | Axis Bank"
  },
+ "https://www.axis.bank.in/offers/tattva-wellness-spa-offers/flat-20-percent-off-on-full-body-massage": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6431318245d25fe1.json",
+  "final_url": "https://www.axis.bank.in/offers/tattva-wellness-spa-offers/flat-20-percent-off-on-full-body-massage",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Flat 20 percent off on full body massage at Tattva Wellness Spa | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/the-body-shop-offers": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -4293,6 +5492,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Offers",
   "title": "\u20b9500 off on minimum spends of \u20b92,500 on The Body Shop - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/the-leela-offers/20-percent-savings-on-bed-and-breakfast-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c61d932f0a9a0d14.json",
+  "final_url": "https://www.axis.bank.in/offers/the-leela-offers/20-percent-savings-on-bed-and-breakfast-rates",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Up to 20 percent savings on bed & breakfast rates on The Leela Palace Hotels & Resorts"
  },
  "https://www.axis.bank.in/offers/the-man-company-offers": {
   "baseline": true,
@@ -4348,6 +5556,24 @@
   "page_type": "Offers",
   "title": "TravelXP Subscription Offers with Axis Bank Card"
  },
+ "https://www.axis.bank.in/offers/travelxp-offers/offers-on-domestic-and-international-flights-booking": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c2e9484108be7d6e.json",
+  "final_url": "https://www.axis.bank.in/offers/travelxp-offers/offers-on-domestic-and-international-flights-booking",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get 12 percent instant discount on domestic flights and 10 percent instant discount on international flights on Travelxp - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/tupperware-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f40f8c08993479cd.json",
+  "final_url": "https://www.axis.bank.in/offers/tupperware-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Tupperware Offers & Deals Grab Huge Savings | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/united-colors-of-benetton-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -4374,6 +5600,24 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Offers",
   "title": "Get additional 10 percent off on orders above \u20b95,000 on Urban Ladder | Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/veromoda-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3c98859941a5e9ac.json",
+  "final_url": "https://www.axis.bank.in/offers/veromoda-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Vero Moda Fashion Offers and Discounts | Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/versace-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f1fefab95565e371.json",
+  "final_url": "https://www.axis.bank.in/offers/versace-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Versace Fashion and Accessory Offers | Axis Bank"
  },
  "https://www.axis.bank.in/offers/visa-power-travel-offers": {
   "baseline": true,
@@ -4410,6 +5654,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Offers",
   "title": "Up to 15 percent instant cashback up to \u20b95,000 on Voltas - Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/warren-tricomi-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e6952a441c046b67.json",
+  "final_url": "https://www.axis.bank.in/offers/warren-tricomi-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Warren Tricomi Offers - Axis Bank"
  },
  "https://www.axis.bank.in/offers/wednesday-delights/10-percent-discount-up-to-inr-150-on-swiggy-instamart": {
   "baseline": false,
@@ -4474,6 +5727,15 @@
   "page_type": "Offers",
   "title": "Flat 25 percent discount up to \u20b97,500 on Yatra - Axis Bank"
  },
+ "https://www.axis.bank.in/offers/yatra-offers/get-15-percent-off-up-to-rs-2500-on-domestic-flight": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0551d6a90d6e5e66.json",
+  "final_url": "https://www.axis.bank.in/offers/yatra-offers/get-15-percent-off-up-to-rs-2500-on-domestic-flight",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get 15 percent OFF on Yatra Domestic Flights | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/yes-madam-offers": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -4492,6 +5754,15 @@
   "page_type": "Offers",
   "title": "Get \u20b9500 off on Yes Madam | Axis Bank"
  },
+ "https://www.axis.bank.in/offers/zingbus-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "41973dd068888030.json",
+  "final_url": "https://www.axis.bank.in/offers/zingbus-offers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Zingbus Travel and Ticket Offers | Axis Bank"
+ },
  "https://www.axis.bank.in/offers/zomato-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -4500,6 +5771,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Offers",
   "title": "Zomato Offers & Discounts for Food Orders | Axis Bank"
+ },
+ "https://www.axis.bank.in/offers/zomato-offers/up-to-inr-150-off": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f1236fe7fc34c74f.json",
+  "final_url": "https://www.axis.bank.in/offers/zomato-offers/up-to-inr-150-off",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Up to \u20b9150 off on Zomato - Axis Bank"
  },
  "https://www.axis.bank.in/offers/zouk-offers": {
   "baseline": false,
@@ -4527,6 +5807,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "FASTag",
   "title": "FASTag: Buy & Recharge FASTag Online and Pay Highway Toll | Axis Bank"
+ },
+ "https://www.axis.bank.in/payments/pay/credit-card-bill-payments": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "335e2303e9da6e31.json",
+  "final_url": "https://www.axis.bank.in/payments/pay/credit-card-bill-payments",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Credit Cards",
+  "title": "Credit Card Bill Payment - Pay Credit Card Bills Instantly | Axis Bank"
  },
  "https://www.axis.bank.in/payments/pay/overdue-loans": {
   "baseline": true,
@@ -4560,7 +5849,7 @@
   "consecutive_failures": 0,
   "file": "78f38fd510018931.json",
   "final_url": "https://www.axis.bank.in/quiz/credit-card",
-  "last_checked_at": "2026-12-20T06:08:43.897229Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Credit Cards",
   "title": "Credit Card Quiz - Tips and Advice on Credit Card | Axis Bank"
  },
@@ -4581,6 +5870,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Education Loan",
   "title": "Quiz on Education Loans - Plan Your Studies with Smart Financing | Axis Bank"
+ },
+ "https://www.axis.bank.in/quiz/home-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "350d2b028ba49305.json",
+  "final_url": "https://www.axis.bank.in/quiz/home-loan",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Home Loan",
+  "title": "Home Loan Quiz - Tips and Advice on Home Loan | Axis Bank"
  },
  "https://www.axis.bank.in/quiz/home-loan/unlock-the-secrets-of-home-loan-financing": {
   "baseline": true,

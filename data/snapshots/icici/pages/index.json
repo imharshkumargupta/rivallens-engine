@@ -4,7 +4,7 @@
   "consecutive_failures": 0,
   "file": "00cb4bd94788ce2f.json",
   "final_url": "https://www.icici.bank.in/",
-  "last_checked_at": "2026-12-20T06:08:43.897229Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Homepage",
   "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
  },
@@ -1596,6 +1596,24 @@
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Savings Account"
  },
+ "https://www.icici.bank.in/offers/50-rs-bill-payment-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e5c5c445d838f07a.json",
+  "final_url": "https://www.icici.bank.in/offers/50-rs-bill-payment-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "\u20b950 cashback"
+ },
+ "https://www.icici.bank.in/offers/aanya-wellness-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "93edb22d4668647c.json",
+  "final_url": "https://www.icici.bank.in/offers/aanya-wellness-discount-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get 15% Instant Discount At Aanya Wellness"
+ },
  "https://www.icici.bank.in/offers/airvistara-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1603,6 +1621,15 @@
   "final_url": "https://www.icici.bank.in/offers/airvistara-offer",
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/alignbooks-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1054f414c3ea14a9.json",
+  "final_url": "https://www.icici.bank.in/offers/alignbooks-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Align book Offer"
  },
  "https://www.icici.bank.in/offers/amazon-gift-card-offer": {
   "baseline": true,
@@ -1635,6 +1662,15 @@
   "final_url": "https://www.icici.bank.in/offers/avail-great-discounts-on-fireboltt",
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/avail-up-to-20percent-instant-discount-at-flower-aura": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c3599d5affafa2c7.json",
+  "final_url": "https://www.icici.bank.in/offers/avail-up-to-20percent-instant-discount-at-flower-aura",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Avail up to 20% instant discount at Flower Aura"
  },
  "https://www.icici.bank.in/offers/avail-up-to-5-percent-discount-at-select-bajaj-auto-ltd": {
   "baseline": true,
@@ -1709,6 +1745,33 @@
   "page_type": "FD / Deposits",
   "title": "Get Free Couple Watches for Senior Citizens"
  },
+ "https://www.icici.bank.in/offers/business-compliments/india-filings-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8f3691bed2204304.json",
+  "final_url": "https://www.icici.bank.in/offers/business-compliments/india-filings-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "India Filings - Get Access free GST Software"
+ },
+ "https://www.icici.bank.in/offers/business-compliments/miracle-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "68f6557e77472ed4.json",
+  "final_url": "https://www.icici.bank.in/offers/business-compliments/miracle-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get 10% discount on Miracle Accounting Software"
+ },
+ "https://www.icici.bank.in/offers/business-compliments/mmi-software-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "68017c55b18eb85d.json",
+  "final_url": "https://www.icici.bank.in/offers/business-compliments/mmi-software-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "MMI Software Offer - Get up to 10% discount* on accounting software"
+ },
  "https://www.icici.bank.in/offers/business-compliments/myerp-software-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1716,6 +1779,15 @@
   "final_url": "https://www.icici.bank.in/offers/business-compliments/myerp-software-offer",
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/business-compliments/onsitego-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "225bd47e4d192263.json",
+  "final_url": "https://www.icici.bank.in/offers/business-compliments/onsitego-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Flat 15% off on purchase of Onsitego Extended Warranty"
  },
  "https://www.icici.bank.in/offers/business-compliments/phenom-offer": {
   "baseline": true,
@@ -1829,6 +1901,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Savings Account",
   "title": "Savings Account Offers & Deals | ICICI Bank"
+ },
+ "https://www.icici.bank.in/offers/club-mahindra-trade-transaction-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ca9718be176f8a4f.json",
+  "final_url": "https://www.icici.bank.in/offers/club-mahindra-trade-transaction-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Club Mahindra Trade transaction Offer"
  },
  "https://www.icici.bank.in/offers/credit-card/airbnb-amex-offer": {
   "baseline": true,
@@ -2092,13 +2173,22 @@
   "title": "AirAsia Discount Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/airbnb-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "3ff49f3450b5d77a.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/airbnb-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Airbnb Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/amazon-akshay-titiya-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5d63279c78ae04a2.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/amazon-akshay-titiya-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Amazon Akshay Tritiya Offer - Get 5% Cashback"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/amazon-sitewide-offer": {
   "baseline": true,
@@ -2118,6 +2208,15 @@
   "page_type": "Debit Cards",
   "title": "American Swan"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/aquasail-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1700da09808481ad.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/aquasail-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Get Up to 40% discount on Sailing experiences"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/arcee-electonics-offer": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -2136,6 +2235,15 @@
   "page_type": "Debit Cards",
   "title": "@Home offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/baggit-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d2d832fa799a2e09.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/baggit-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Baggit offer - Additional 5% cashback*"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/basiclife": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2145,6 +2253,15 @@
   "page_type": "Debit Cards",
   "title": "Basicslife Offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bata-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "87a778e61a5d4853.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bata-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Get 5% cashback at Bata!"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/beardo-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2153,6 +2270,15 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Debit Cards",
   "title": "Get 25% additional discount on Beardo products"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bigbazaar-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "10fd681abb416f8f.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bigbazaar-discount-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "ICICI Bank Big Bazaar Visa Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bigc-lot-mobile-phone": {
   "baseline": true,
@@ -2189,6 +2315,24 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Debit Cards",
   "title": "Book Festive Event tickets at BookMyShow"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bookaflower-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0a90cb4a87db2cae.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bookaflower-discount-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "25% Off - Bookaflower Promo Code"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ccd-combo-meal-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7afd6ac3937c3b52.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ccd-combo-meal-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "CCD (Caf\u00e9 Coffee Day) Offers"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ccd-discount-offer": {
   "baseline": true,
@@ -2236,11 +2380,11 @@
   "title": "Country Club Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/credit-card-sony-cashback-offers": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "e81ba65eba8f6413.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/credit-card-sony-cashback-offers",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Credit Cards",
   "title": "Festive offer- SONY"
  },
@@ -2272,11 +2416,11 @@
   "title": "Digi1 Offers - Get Upto 7.5% Cashback"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/dineout-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "7d0e016aae17e1de.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/dineout-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Dineout Offer - Get 10% cashback"
  },
@@ -2285,7 +2429,7 @@
   "consecutive_failures": 0,
   "file": "45033714c89a00a3.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/dr-batra-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Dr Batra\u2019s offer \u2014 Get 25% off"
  },
@@ -2343,6 +2487,15 @@
   "page_type": "Debit Cards",
   "title": "EOSS"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ethiko-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ff1f1d8c39f8348a.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ethiko-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Get 15% discount on Ethiko products"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ethnicity-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2353,11 +2506,11 @@
   "title": "Get 10% Cashback at Ethnicity"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/everyday-delight-offers": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "6db7ed564e50bdd7.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/everyday-delight-offers",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Everyday Delight Offers"
  },
@@ -2379,6 +2532,15 @@
   "page_type": "Debit Cards",
   "title": "Fabindia offers - Get up to Rs 1000 off"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/flipkart-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "869274d78eef85cc.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/flipkart-discount-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Get 5% discount at Flipkart.com"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/foodie-friday-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2387,6 +2549,15 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Debit Cards",
   "title": "Everyday Delights Foodie Fridays Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/google-pixel-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8e8ac6ba5f017718.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/google-pixel-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Google Pixel Cashback Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/great-eastern-offer": {
   "baseline": true,
@@ -2423,6 +2594,33 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Debit Cards",
   "title": "Get 15% instant discount, up to Rs 1000 on minimum spends of Rs 499"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/hero-two-wheelers-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e4063433abc386a2.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/hero-two-wheelers-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Get 5% cashback on Hero two wheelers offer valid on Credit and Debit Card EMI transactions only"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/honda-2-wheeler-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e62bf5791c64164d.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/honda-2-wheeler-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Honda 2 Wheeler Offer - Get 5% Cashback"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/hotelfest-cc-dc-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "920b003e06b3593d.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/hotelfest-cc-dc-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "HotelFest Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/hrapp-offer": {
   "baseline": true,
@@ -2469,6 +2667,15 @@
   "page_type": "Debit Cards",
   "title": "iPhone 6s Offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jabong-cashback-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f3ccf1506f0925c3.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jabong-cashback-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Jabong Offer \u2013 Get 10% Cashback"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jaypore-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2496,6 +2703,15 @@
   "page_type": "Debit Cards",
   "title": "JioGST Offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jiomart-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0ee96ffa0d1953bb.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jiomart-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Get flat 10% cashback at Jio Mart"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/justa-hotels-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2506,13 +2722,31 @@
   "title": "Justa Hotels Offers - Up to 15% Discount"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/kalyan-jewellers-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "159040fdc498491b.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/kalyan-jewellers-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Kalyan Jewellers Store - 5% Cashback Offers"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/khaugalideals": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b574ba2236514cca.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/khaugalideals",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Khaugalideals"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/lakme": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "92efe4339610dda2.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/lakme",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Lakme"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/lenovo": {
   "baseline": false,
@@ -2541,6 +2775,15 @@
   "page_type": "Debit Cards",
   "title": "McDonald\u2019s offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/mmt-mobile-app-cashback-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7580cbebee5fa68d.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/mmt-mobile-app-cashback-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "MakeMyTrip App Offer - 5% Cashback"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/myles-car-discount-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2559,6 +2802,15 @@
   "page_type": "Debit Cards",
   "title": "Myles Cars discount offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/myntra-fashion-sale-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9d4e4e3ec98c7149.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/myntra-fashion-sale-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Myntra Offer - Get 10% instant discount"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/nearbuy-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2569,11 +2821,11 @@
   "title": "Nearbuy Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/oh-calcutta-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "81db18e552efbbdd.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/oh-calcutta-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Oh! Calcutta - ICICI Bank Offer"
  },
@@ -2614,22 +2866,31 @@
   "title": "OYO Rooms Offer - Flat 30% Off"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/paytm-flights-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "55ffe7e5fe85f0ac.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/paytm-flights-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Get up to 10% cashback at Paytm mall"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/pharmeasy-discount-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "2a029cf912d9a040.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/pharmeasy-discount-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Get a flat Rs.150 instant discount at Pharmeasy"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/pharmeasy-offer-icici": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d83d6288217520f1.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/pharmeasy-offer-icici",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Flat Rs.150 instant discount on Pharmeasy"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/pizza-hut-offer": {
   "baseline": true,
@@ -2640,6 +2901,33 @@
   "page_type": "Debit Cards",
   "title": "Pizza Hut - Flat 20% Discount Offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/proline-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "26638f08fa26fca1.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/proline-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Get 15% discount at Proline!"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/provogue-bag-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "477d0ceac3fcfdc2.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/provogue-bag-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Open a Fixed Deposit and get trendy Provogue Accessories"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/quickheal-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "53c338cefad03023.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/quickheal-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Quick Heal Internet Security Offer"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/raavan-book-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2648,6 +2936,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Debit Cards",
   "title": "Amish\u2019s upcoming book \u2013 Raavan: Enemy of Aryavarta"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/redmi-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "160eda9faa1a40ba.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/redmi-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Redmi Y3 offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/redmorph-offer": {
   "baseline": true,
@@ -2676,6 +2973,24 @@
   "page_type": "Debit Cards",
   "title": "Remanika Fashion"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ruff-kids-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3e050b3dd77e4a8f.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ruff-kids-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Ruff Stores Discount Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/seniority-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "03019c5870637c8e.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/seniority-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Get 10% instant discount at Seniority"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/shaze-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2694,6 +3009,15 @@
   "page_type": "Debit Cards",
   "title": "Sigree Global Grill Offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/spend-win-campaign": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "333310d2dca6f487.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/spend-win-campaign",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "AceYourSpends Offer"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/sterling-holiday-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2703,23 +3027,77 @@
   "page_type": "Debit Cards",
   "title": "Sterling Holidays Membership Offer"
  },
- "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/suprdaily-offer": {
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/sunday-brunch-offer": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c7f2f6119b1e97a2.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/sunday-brunch-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Discounts on Sunday Brunches"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/suprdaily-offer": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "cbce8409ca746d20.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/suprdaily-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Get flat 40% cashback at Suprdaily"
  },
- "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/taj-experiences-offer": {
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/swiggy-discount-offer": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e9a4d136ba86d6db.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/swiggy-discount-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Swiggy Offer - Get up to 50% Discount on Food Order"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/swipe-telecom": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c13c6956efe86565.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/swipe-telecom",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Swipe Telecom"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/taj-experiences-offer": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "e3dc7d2d4116e1bb.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/taj-experiences-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Taj Experiences Gift Card Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/tara-jewellers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b607402482b3eabc.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/tara-jewellers",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Tara Jewellers"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/tatasky-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "73b48fdfdac9a297.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/tatasky-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "TataSky Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/tbz": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9b116473b704b3a1.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/tbz",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "TBZ Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/tbz-cashback-offer": {
   "baseline": true,
@@ -2766,6 +3144,24 @@
   "page_type": "Debit Cards",
   "title": "Travelfest Offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/vlcc-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c5474b8da8f69636.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/vlcc-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Get flat 25% off at VLCC services"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/voltas-instantemi-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fa728d7304ff9f63.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/voltas-instantemi-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Voltas Offer - Flat 15% Cashback"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/wforwoman-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2784,6 +3180,15 @@
   "page_type": "Debit Cards",
   "title": "Get No Cost EMI offer on WhiteHat Jr courses"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/win-iphone5": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "51ba6fbc3877d940.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/win-iphone5",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Winners iPhone5"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/xiaomi-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2792,6 +3197,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Debit Cards",
   "title": "POCO M2 Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/yatra-anniversary-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "03f372d8e3e650f0.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/yatra-anniversary-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Yatra Anniversary Sale Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/yatra-discount-offer": {
   "baseline": true,
@@ -2848,20 +3262,20 @@
   "title": "Apparel Shopping Offer"
  },
  "https://www.icici.bank.in/offers/debit-card/bill-pay-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "28b15c8858e4c166.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/bill-pay-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Bill Pay Offer"
  },
  "https://www.icici.bank.in/offers/debit-card/bms-blockbustermovies-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "068b8b5aa7c3f6ea.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/bms-blockbustermovies-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "BookMyShow Movie Offer"
  },
@@ -2920,11 +3334,11 @@
   "title": "AirAsia Offers - 20% Off"
  },
  "https://www.icici.bank.in/offers/debit-card/dc-ipad-mini-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "feee8e97761060c6.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/dc-ipad-mini-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "iPad Mini Offer"
  },
@@ -2956,11 +3370,11 @@
   "title": "Generate Debit Card PIN of Your Choice Shop and get a BookMyShow Voucher"
  },
  "https://www.icici.bank.in/offers/debit-card/ebay-5x-payback-point-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "e9c82bdd52b11dc1.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/ebay-5x-payback-point-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "eBay 5x Payback Points Offer"
  },
@@ -2987,16 +3401,16 @@
   "consecutive_failures": 0,
   "file": "8dfe593494554d90.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/expressions-dc-uber-discount-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Uber Ride Coupon - 50% Off on first 6 Uber Rides"
  },
  "https://www.icici.bank.in/offers/debit-card/faballey-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "8c4258925fb096ef.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/faballey-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Faballey Offer"
  },
@@ -3008,6 +3422,15 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Debit Cards",
   "title": "Debit Card Offer - Rs 250 Dominos Coupon"
+ },
+ "https://www.icici.bank.in/offers/debit-card/fourfountainsspa": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8b6ba38ec83ce2a5.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/fourfountainsspa",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Four Fountains Spa Offer"
  },
  "https://www.icici.bank.in/offers/debit-card/homepod-offer": {
   "baseline": true,
@@ -3081,6 +3504,15 @@
   "page_type": "Debit Cards",
   "title": "Mom and Me Offer"
  },
+ "https://www.icici.bank.in/offers/debit-card/movida-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "14c452dd51354469.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/movida-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Movida Offer"
+ },
  "https://www.icici.bank.in/offers/debit-card/mvisa-pizza-hut-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3109,11 +3541,11 @@
   "title": "Myntra Appreciate Yourself Offer"
  },
  "https://www.icici.bank.in/offers/debit-card/obi-mobile-tax-campaign-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "1eb4a13c8e34808d.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/obi-mobile-tax-campaign-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Debit Card Offer - Free Obi Mobile"
  },
@@ -3153,6 +3585,15 @@
   "page_type": "Debit Cards",
   "title": "Samsung Carnival Offer"
  },
+ "https://www.icici.bank.in/offers/debit-card/samsung-led-tv-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "adac80805a9cbb16.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/samsung-led-tv-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Win Samsung LED TV offer"
+ },
  "https://www.icici.bank.in/offers/debit-card/shopclues-cashback-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3161,6 +3602,24 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Debit Cards",
   "title": "Shopclues Cashback Offer"
+ },
+ "https://www.icici.bank.in/offers/debit-card/sony-debit-card-emi-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b6909f1ec9b48256.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/sony-debit-card-emi-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Sony EMI offer \u2013 Get up to 10% cashback"
+ },
+ "https://www.icici.bank.in/offers/debit-card/student-specific-campaign-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "60ca6d05c7634968.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/student-specific-campaign-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Student Specific Campaign Offer"
  },
  "https://www.icici.bank.in/offers/debit-card/sulekha-website-offer": {
   "baseline": true,
@@ -3189,6 +3648,15 @@
   "page_type": "Debit Cards",
   "title": "Thomascook Vacation Offer"
  },
+ "https://www.icici.bank.in/offers/debit-card/twitter-ads-campaign-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b060ed7e83ad4340.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/twitter-ads-campaign-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Twitter ads campaign Offer"
+ },
  "https://www.icici.bank.in/offers/debit-card/uber-discount-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3208,11 +3676,11 @@
   "title": "Valentine Offer"
  },
  "https://www.icici.bank.in/offers/debit-card/yatra-flight-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "4d8fe80753b85c2d.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/yatra-flight-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Yatra offer"
  },
@@ -3225,14 +3693,347 @@
   "page_type": "Debit Cards",
   "title": "Get 25% off on Zoho Books Subscription Plans"
  },
- "https://www.icici.bank.in/offers/exciting-offers-for-all-current-account": {
+ "https://www.icici.bank.in/offers/debit-card/zomato-discount-offer": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4e8adb8b6bd7d646.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/zomato-discount-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Debit Cards",
+  "title": "Zomato Offer & Deal - 20% Off"
+ },
+ "https://www.icici.bank.in/offers/dining-culinary-treats/faasos-special-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "436335c281428831.json",
+  "final_url": "https://www.icici.bank.in/offers/dining-culinary-treats/faasos-special-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Faasos - Rs. 75 off Offer"
+ },
+ "https://www.icici.bank.in/offers/dining-culinary-treats/speciality-group-restaurants": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4b513dd9853de3e1.json",
+  "final_url": "https://www.icici.bank.in/offers/dining-culinary-treats/speciality-group-restaurants",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Speciality Group of Restaurant Offer"
+ },
+ "https://www.icici.bank.in/offers/dominos-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0a2012023b9eb4d5.json",
+  "final_url": "https://www.icici.bank.in/offers/dominos-discount-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get 30%* Off At Dominos"
+ },
+ "https://www.icici.bank.in/offers/e-specials/gifts/flaberry": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8f89fa9865a99400.json",
+  "final_url": "https://www.icici.bank.in/offers/e-specials/gifts/flaberry",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Flaberry"
+ },
+ "https://www.icici.bank.in/offers/e-specials/gifts/myflowertree": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f3320f5184808d1f.json",
+  "final_url": "https://www.icici.bank.in/offers/e-specials/gifts/myflowertree",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "My Flower Tree"
+ },
+ "https://www.icici.bank.in/offers/e-specials/hotels/domestic/mmt": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "01d7126effbeb6ec.json",
+  "final_url": "https://www.icici.bank.in/offers/e-specials/hotels/domestic/mmt",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Makemytrip Domestic Hotels"
+ },
+ "https://www.icici.bank.in/offers/e-specials/lifestyle/askmebazaar": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "724dd71ac098cfd8.json",
+  "final_url": "https://www.icici.bank.in/offers/e-specials/lifestyle/askmebazaar",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "AskmeBazaar Offer"
+ },
+ "https://www.icici.bank.in/offers/e-specials/lifestyle/bookmyshow": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fa553d464e6846f7.json",
+  "final_url": "https://www.icici.bank.in/offers/e-specials/lifestyle/bookmyshow",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Bookmyshow Offer"
+ },
+ "https://www.icici.bank.in/offers/e-specials/lifestyle/etihad-airways": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "083b6f299bcaf932.json",
+  "final_url": "https://www.icici.bank.in/offers/e-specials/lifestyle/etihad-airways",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Etihad Airways"
+ },
+ "https://www.icici.bank.in/offers/e-specials/lifestyle/oh-nine-one-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bd538014725b9f42.json",
+  "final_url": "https://www.icici.bank.in/offers/e-specials/lifestyle/oh-nine-one-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Oh Nine One Offer"
+ },
+ "https://www.icici.bank.in/offers/elecronics/ezone-online": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fc020c86b8d7c6d1.json",
+  "final_url": "https://www.icici.bank.in/offers/elecronics/ezone-online",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Ezone Offer"
+ },
+ "https://www.icici.bank.in/offers/elecronics/oksir": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c99fff7b2b594d7e.json",
+  "final_url": "https://www.icici.bank.in/offers/elecronics/oksir",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "OKSIR offer"
+ },
+ "https://www.icici.bank.in/offers/exciting-offers-for-all-current-account": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "5fd11c4d3ad63952.json",
   "final_url": "https://www.icici.bank.in/offers/exciting-offers-for-all-current-account",
-  "last_checked_at": "2026-12-20T06:08:43.897229Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Current Account",
   "title": "Exciting Offers for all current account"
+ },
+ "https://www.icici.bank.in/offers/festiveoffers/pl-festive-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "08f39830a00f0f7f.json",
+  "final_url": "https://www.icici.bank.in/offers/festiveoffers/pl-festive-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Festive Delights by ICICI Bank Personal Loan"
+ },
+ "https://www.icici.bank.in/offers/flat-inr-100-off-on-a-minimum-value-of-inr500-on-biryani": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "018ce0b0b51702cd.json",
+  "final_url": "https://www.icici.bank.in/offers/flat-inr-100-off-on-a-minimum-value-of-inr500-on-biryani",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get flat INR 100/- off on a minimum bill value of INR 500 on Biryani by kilo"
+ },
+ "https://www.icici.bank.in/offers/forex/apprel/future-bazar": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "756a2e58f53e97c5.json",
+  "final_url": "https://www.icici.bank.in/offers/forex/apprel/future-bazar",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Future Bazar"
+ },
+ "https://www.icici.bank.in/offers/forex/indiamags": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c1e71e4769b5c086.json",
+  "final_url": "https://www.icici.bank.in/offers/forex/indiamags",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "IndiaMags"
+ },
+ "https://www.icici.bank.in/offers/forex/mobile-and-electronics/croma-retail": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b384a84771f8248b.json",
+  "final_url": "https://www.icici.bank.in/offers/forex/mobile-and-electronics/croma-retail",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Croma Retail"
+ },
+ "https://www.icici.bank.in/offers/get-25-instant-discount-on-annual-health": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b6d8cf7f59689d85.json",
+  "final_url": "https://www.icici.bank.in/offers/get-25-instant-discount-on-annual-health",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get 25% instant discount on annual health"
+ },
+ "https://www.icici.bank.in/offers/get-started/pockets/faasos": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5855028e293c941f.json",
+  "final_url": "https://www.icici.bank.in/offers/get-started/pockets/faasos",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Faaso's Offer"
+ },
+ "https://www.icici.bank.in/offers/get-started/pockets/pockets-abof-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ae90e71f0a986f9f.json",
+  "final_url": "https://www.icici.bank.in/offers/get-started/pockets/pockets-abof-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Pockets Offer - Get 15% Off at ABOF"
+ },
+ "https://www.icici.bank.in/offers/get-started/pockets/pockets-cafe-coffee-day-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a93efe2dfc9ce7f9.json",
+  "final_url": "https://www.icici.bank.in/offers/get-started/pockets/pockets-cafe-coffee-day-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Caf\u00e9 Coffee Day Offer - Get 10% cashback"
+ },
+ "https://www.icici.bank.in/offers/get-started/pockets/pockets-kyc-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "43e99e1d9fbf0f54.json",
+  "final_url": "https://www.icici.bank.in/offers/get-started/pockets/pockets-kyc-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Pockets KYC Offer - Get Rs. 50 cashback"
+ },
+ "https://www.icici.bank.in/offers/get-started/pockets/pockets-ola-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a3ce3f7dffcd120a.json",
+  "final_url": "https://www.icici.bank.in/offers/get-started/pockets/pockets-ola-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get 10% Cashback on your spends with Ola!"
+ },
+ "https://www.icici.bank.in/offers/get-started/pockets/pockets-twitter-banking-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "045810d402614bac.json",
+  "final_url": "https://www.icici.bank.in/offers/get-started/pockets/pockets-twitter-banking-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Twitter Banking Offer - Get Free Coffee at Popular Coffee chains"
+ },
+ "https://www.icici.bank.in/offers/get-started/pockets/pockets-upi-dish-tv-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "58e38e26b1c33344.json",
+  "final_url": "https://www.icici.bank.in/offers/get-started/pockets/pockets-upi-dish-tv-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Recharge DishTV using UPI and get 50% Cashback"
+ },
+ "https://www.icici.bank.in/offers/gifts/amarchitrakhatha": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5565b6699529834b.json",
+  "final_url": "https://www.icici.bank.in/offers/gifts/amarchitrakhatha",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Amar Khatha Tinkle"
+ },
+ "https://www.icici.bank.in/offers/gifts/archies": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f8f1e424cf7821f5.json",
+  "final_url": "https://www.icici.bank.in/offers/gifts/archies",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Archies Online Offer"
+ },
+ "https://www.icici.bank.in/offers/gifts/edukart": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7a21d5b9c2c1c04b.json",
+  "final_url": "https://www.icici.bank.in/offers/gifts/edukart",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Edukart Offer"
+ },
+ "https://www.icici.bank.in/offers/gifts/engrave": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7ee0c848de343add.json",
+  "final_url": "https://www.icici.bank.in/offers/gifts/engrave",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Engrave Offer"
+ },
+ "https://www.icici.bank.in/offers/gifts/ferns-n-petals": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c8f995e9a5d32ea7.json",
+  "final_url": "https://www.icici.bank.in/offers/gifts/ferns-n-petals",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Ferns n Petals Offer"
+ },
+ "https://www.icici.bank.in/offers/gifts/igp-cakes-flowers-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "718162727f0d169f.json",
+  "final_url": "https://www.icici.bank.in/offers/gifts/igp-cakes-flowers-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "IGP.com offer - 25% off on cakes and flowers"
+ },
+ "https://www.icici.bank.in/offers/gifts/jabong-hcl-tab": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f3e27c00809716ce.json",
+  "final_url": "https://www.icici.bank.in/offers/gifts/jabong-hcl-tab",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Jabong HCL TAB Offer"
+ },
+ "https://www.icici.bank.in/offers/gifts/learners-planet": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ce201e1e58346a56.json",
+  "final_url": "https://www.icici.bank.in/offers/gifts/learners-planet",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Learners Planet"
+ },
+ "https://www.icici.bank.in/offers/gifts/naaptoloffer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "052322ccacba6bbc.json",
+  "final_url": "https://www.icici.bank.in/offers/gifts/naaptoloffer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Naaptol offer"
+ },
+ "https://www.icici.bank.in/offers/gifts/shopclues": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "09413b76db63920d.json",
+  "final_url": "https://www.icici.bank.in/offers/gifts/shopclues",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Shopclues Offer"
+ },
+ "https://www.icici.bank.in/offers/grabthebrand": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "40abf765f34528f9.json",
+  "final_url": "https://www.icici.bank.in/offers/grabthebrand",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Grab the brand"
  },
  "https://www.icici.bank.in/offers/home-loan/pepperfry-home-loan-offer": {
   "baseline": true,
@@ -3243,6 +4044,69 @@
   "page_type": "Home Loan",
   "title": "Pepperfry Offer - 30% OFF With Online Home Loan Application"
  },
+ "https://www.icici.bank.in/offers/igp-instant-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c9089f9c37cb9ca7.json",
+  "final_url": "https://www.icici.bank.in/offers/igp-instant-discount-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "IGP Offer"
+ },
+ "https://www.icici.bank.in/offers/imobile/bharat-qr-transaction-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "21947e8c8e81a718.json",
+  "final_url": "https://www.icici.bank.in/offers/imobile/bharat-qr-transaction-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Bharat QR Transaction Offer"
+ },
+ "https://www.icici.bank.in/offers/imobile/bus-cashback-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "49f75a1dc64a1f2c.json",
+  "final_url": "https://www.icici.bank.in/offers/imobile/bus-cashback-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get Rs 50 cashback on booking bus tickets through iMobile"
+ },
+ "https://www.icici.bank.in/offers/imobile/imobile-amazon-voucher-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6491f1b3247f9f16.json",
+  "final_url": "https://www.icici.bank.in/offers/imobile/imobile-amazon-voucher-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Free Amazon Gift Card - iMobile Voucher"
+ },
+ "https://www.icici.bank.in/offers/imobile/imobile-cashbackdeals-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "15754eaa988d3e4f.json",
+  "final_url": "https://www.icici.bank.in/offers/imobile/imobile-cashbackdeals-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get cashback on Flight and Bus ticket booking through iMobile Pay app"
+ },
+ "https://www.icici.bank.in/offers/imobile/provouge-accessories": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5e7d50a7a7e61d3d.json",
+  "final_url": "https://www.icici.bank.in/offers/imobile/provouge-accessories",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Provogue fashion accessories offer"
+ },
+ "https://www.icici.bank.in/offers/imobile/renew-gold-loan-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "066426eb24dfcac9.json",
+  "final_url": "https://www.icici.bank.in/offers/imobile/renew-gold-loan-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Gold Loan",
+  "title": "Renew Gold Loan and Get bag"
+ },
  "https://www.icici.bank.in/offers/iphone-credit-card-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3251,6 +4115,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "iPhone Credit Card Offer \u2013 ICICI Bank No-Cost EMI Deal"
+ },
+ "https://www.icici.bank.in/offers/iphone-for-life-offer-at-unicorn-stores": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6c2d8fec174be17d.json",
+  "final_url": "https://www.icici.bank.in/offers/iphone-for-life-offer-at-unicorn-stores",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "iPhone for Life Offer at Unicorn Stores"
  },
  "https://www.icici.bank.in/offers/iwish/fd-provogue-accessories-offer": {
   "baseline": true,
@@ -3261,6 +4134,51 @@
   "page_type": "FD / Deposits",
   "title": "Open a Fixed Deposit and get Provogue accessories*"
  },
+ "https://www.icici.bank.in/offers/iwish/iwish-bluestone-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f45ea96f798fba0a.json",
+  "final_url": "https://www.icici.bank.in/offers/iwish/iwish-bluestone-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "iWish BlueStone offer"
+ },
+ "https://www.icici.bank.in/offers/iwish/iwish-flipkart-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8f861481cce008d1.json",
+  "final_url": "https://www.icici.bank.in/offers/iwish/iwish-flipkart-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "iWish Flipkart Offer"
+ },
+ "https://www.icici.bank.in/offers/iwish/iwish-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b724df8d3915d321.json",
+  "final_url": "https://www.icici.bank.in/offers/iwish/iwish-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "iWish Offer"
+ },
+ "https://www.icici.bank.in/offers/iwish/shoppersstop-iwish-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2b401eb0f041049b.json",
+  "final_url": "https://www.icici.bank.in/offers/iwish/shoppersstop-iwish-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Shoppersstop iWish Offer - Rs 250 Off"
+ },
+ "https://www.icici.bank.in/offers/licious-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "50fde6794c33016e.json",
+  "final_url": "https://www.icici.bank.in/offers/licious-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get 10% discount at Licious"
+ },
  "https://www.icici.bank.in/offers/nearby-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3269,6 +4187,24 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Offers",
   "title": "Deals & Offers, Discount Coupons & Vouchers - ICICI Internet Banking"
+ },
+ "https://www.icici.bank.in/offers/oppo-phones-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "482517b6fa78c9e1.json",
+  "final_url": "https://www.icici.bank.in/offers/oppo-phones-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "OPPO phone offer"
+ },
+ "https://www.icici.bank.in/offers/other-offers/aadhaar-pay-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6b12b6bfc6870088.json",
+  "final_url": "https://www.icici.bank.in/offers/other-offers/aadhaar-pay-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get 10% cashback on first transaction made using Aadhaar Pay"
  },
  "https://www.icici.bank.in/offers/other-offers/adv-women-saving-account-offer": {
   "baseline": true,
@@ -3279,14 +4215,86 @@
   "page_type": "Savings Account",
   "title": "Women Savings Account Offer - Rs 250 Off"
  },
- "https://www.icici.bank.in/offers/other-offers/killer-merchandise-saving-account-offer": {
+ "https://www.icici.bank.in/offers/other-offers/apollo-group-discount-offer": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "be8e4061018493de.json",
+  "final_url": "https://www.icici.bank.in/offers/other-offers/apollo-group-discount-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Apollo Group Hospitals Discount Offers"
+ },
+ "https://www.icici.bank.in/offers/other-offers/killer-merchandise-saving-account-offer": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "750fb811c2c3105b.json",
   "final_url": "https://www.icici.bank.in/offers/other-offers/killer-merchandise-saving-account-offer",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Savings Account",
   "title": "Open Savings Account & Get Free KILLER Merchandise"
+ },
+ "https://www.icici.bank.in/offers/other-offers/mobile-op": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2e4a541bd723e3f4.json",
+  "final_url": "https://www.icici.bank.in/offers/other-offers/mobile-op",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Mobile Operator"
+ },
+ "https://www.icici.bank.in/offers/pai-international-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7628b29fd4d0fc04.json",
+  "final_url": "https://www.icici.bank.in/offers/pai-international-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Pai International Offer"
+ },
+ "https://www.icici.bank.in/offers/paylater-emi-voucher-offer21": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "12854b7e473e9faa.json",
+  "final_url": "https://www.icici.bank.in/offers/paylater-emi-voucher-offer21",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "PayLater EMI Voucher Offer"
+ },
+ "https://www.icici.bank.in/offers/paylater/bms-voucher-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "96ac0643a8adb24d.json",
+  "final_url": "https://www.icici.bank.in/offers/paylater/bms-voucher-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get Rs 250 BookMyShow Voucher"
+ },
+ "https://www.icici.bank.in/offers/paytm-wallet-cashback-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8196a1248c5cad34.json",
+  "final_url": "https://www.icici.bank.in/offers/paytm-wallet-cashback-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Earn up to Rs 500 cashback at Paytm"
+ },
+ "https://www.icici.bank.in/offers/product/billpay/fabfurnish": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "88228b7185494114.json",
+  "final_url": "https://www.icici.bank.in/offers/product/billpay/fabfurnish",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "FabFurnish Offer"
+ },
+ "https://www.icici.bank.in/offers/product/business-compliments/consultlane-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8b84f28996276684.json",
+  "final_url": "https://www.icici.bank.in/offers/product/business-compliments/consultlane-discount-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Consultlane Coupon Code - 20% Discount"
  },
  "https://www.icici.bank.in/offers/product/business-compliments/current-account-reward": {
   "baseline": true,
@@ -3296,6 +4304,132 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Current Account",
   "title": "VistaPrint iBizz Offer"
+ },
+ "https://www.icici.bank.in/offers/product/business-compliments/thomas-cook-international-flights-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e42b681c8ebb01fd.json",
+  "final_url": "https://www.icici.bank.in/offers/product/business-compliments/thomas-cook-international-flights-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Thomas Cook International Holiday Offers"
+ },
+ "https://www.icici.bank.in/offers/product/business-compliments/tolexo-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "be6a6cd0582cbb77.json",
+  "final_url": "https://www.icici.bank.in/offers/product/business-compliments/tolexo-discount-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Tolexo Offer"
+ },
+ "https://www.icici.bank.in/offers/product/travel-card/kindle-student-travel-card-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4c25183b1649711d.json",
+  "final_url": "https://www.icici.bank.in/offers/product/travel-card/kindle-student-travel-card-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Student Travel Card Offer"
+ },
+ "https://www.icici.bank.in/offers/save-up-to-rs-1000-on-myntra": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0cddb7c4975286de.json",
+  "final_url": "https://www.icici.bank.in/offers/save-up-to-rs-1000-on-myntra",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Save up to Rs 1,000 on Myntra"
+ },
+ "https://www.icici.bank.in/offers/senior-club-saving-acc/top-doctors-online-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "de254bb65b82e469.json",
+  "final_url": "https://www.icici.bank.in/offers/senior-club-saving-acc/top-doctors-online-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "TDO Offers - Get 50% Discount on Healthcare Services"
+ },
+ "https://www.icici.bank.in/offers/shopping/american-swan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f1fe61d91a49ef84.json",
+  "final_url": "https://www.icici.bank.in/offers/shopping/american-swan",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "American Swan Offer"
+ },
+ "https://www.icici.bank.in/offers/shopping/docinsta-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "720ef6068e665e14.json",
+  "final_url": "https://www.icici.bank.in/offers/shopping/docinsta-discount-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "25% Off on Consultation - Doctor Insta"
+ },
+ "https://www.icici.bank.in/offers/shopping/elitify-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "25e8433cb127bec6.json",
+  "final_url": "https://www.icici.bank.in/offers/shopping/elitify-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Get 10% instant discount at Elitify"
+ },
+ "https://www.icici.bank.in/offers/shopping/furlenco-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2bb6a014e5e4561c.json",
+  "final_url": "https://www.icici.bank.in/offers/shopping/furlenco-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Furlenco Offers - Up to 15% Off"
+ },
+ "https://www.icici.bank.in/offers/shopping/fynd-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "969c96f8830e06ad.json",
+  "final_url": "https://www.icici.bank.in/offers/shopping/fynd-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "FYND Offer - 5% Off"
+ },
+ "https://www.icici.bank.in/offers/shopping/hyundai-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "74e6e019d3da592b.json",
+  "final_url": "https://www.icici.bank.in/offers/shopping/hyundai-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Hyundai Aura Booking Offer"
+ },
+ "https://www.icici.bank.in/offers/shopping/nearbuy-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8a24bdf81312b2c2.json",
+  "final_url": "https://www.icici.bank.in/offers/shopping/nearbuy-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Nearbuy Offer"
+ },
+ "https://www.icici.bank.in/offers/shopping/pantaloons-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ea809c924b50535c.json",
+  "final_url": "https://www.icici.bank.in/offers/shopping/pantaloons-offer",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Pantaloons Offer"
+ },
+ "https://www.icici.bank.in/offers/shopping/pearson": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "26eb5648cd268c19.json",
+  "final_url": "https://www.icici.bank.in/offers/shopping/pearson",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "page_type": "Offers",
+  "title": "Pearson Offer"
  },
  "https://www.icici.bank.in/online-services/atmfixeddeposit": {
   "baseline": true,
@@ -4121,7 +5255,7 @@
   "consecutive_failures": 0,
   "file": "cb52cd0f4cf32c48.json",
   "final_url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
-  "last_checked_at": "2026-12-20T06:08:43.897229Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "FD Rates",
   "title": "FD Interest Rates - Check Latest Fixed Deposit Rates | ICICI Bank"
  },
@@ -4796,7 +5930,7 @@
   "consecutive_failures": 0,
   "file": "de102b6116fa66f4.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-interest-rates",
-  "last_checked_at": "2026-12-20T06:08:43.897229Z",
+  "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Personal Loan",
   "title": "Personal Loan Interest Rate (Dec'26) - Starts @ 10.25% | ICICI Bank"
  },
