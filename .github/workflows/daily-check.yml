@@ -1,10 +1,15 @@
 name: RivalLens daily check
 
-# 01:30 UTC = 07:00 IST — changes are ready before the workday starts.
-# GitHub cron can drift by minutes at busy times; fine for a morning brief.
+# Scheduled 17:37 UTC = 23:07 IST. Evidence from the first runs:
+# GitHub delayed the old 01:30 UTC (07:00 IST) schedule by ~5.5 hours
+# (18 Dec run started 07:01 UTC, 19 Dec 06:48 UTC; data landed after
+# 12:30 IST), so "ready before the workday" never happened. Starting
+# the night before absorbs that delay; even with no delay, a 23:07 IST
+# run is fine for a morning brief. Odd minute avoids the top-of-hour
+# cron rush.
 on:
   schedule:
-    - cron: "30 1 * * *"
+    - cron: "37 17 * * *"
   workflow_dispatch: {}   # manual run button (use for the first run)
 
 permissions:
@@ -17,7 +22,8 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Runs take ~24 min (polite 2s/host gaps); 30 was too close.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
