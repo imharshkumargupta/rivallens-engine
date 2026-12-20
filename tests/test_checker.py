@@ -653,3 +653,39 @@ class TestFeedNoiseGuards(unittest.TestCase):
                               / "sitemap.json").read_text(), stored)
             self.assertFalse(
                 meta["companies"]["fakebank"]["sitemap_complete"])
+
+
+class TestVolatileNoise(unittest.TestCase):
+    def test_counter_and_date_only_diff_is_no_record(self):
+        old = checker.extract(
+            "<html><head><title>FD</title></head><body>"
+            "<p>19th DECEMBER, 2026</p><p>66,679 PEOPLE ARE INTERESTED</p>"
+            "<p>294 Views</p><p>Fixed deposit at 7.10%</p></body></html>")
+        new = checker.extract(
+            "<html><head><title>FD</title></head><body>"
+            "<p>20th DECEMBER, 2026</p><p>64,945 PEOPLE ARE INTERESTED</p>"
+            "<p>304 Views</p><p>Fixed deposit at 7.10%</p></body></html>")
+        self.assertIsNone(checker.diff_page(
+            COMPANY, "FD Rates", "https://x.invalid/fd",
+            old, new, "priority", checker.now_utc()))
+
+    def test_clean_history_drops_volatile_and_bot_stub_keeps_rate(self):
+        def rec(before, after, title_after="FD Rates", category="Content change"):
+            return {"company_id": "b", "source_layer": "priority",
+                    "category": category, "summary": "x",
+                    "before": before, "after": after,
+                    "title_after": title_after,
+                    "detected_at": "2026-12-20T00:00:00Z"}
+        records = [
+            rec(["66,679 PEOPLE ARE INTERESTED"],
+                ["64,945 PEOPLE ARE INTERESTED"]),
+            rec(["*Applicable for 18th", "279 Views"],
+                ["*Applicable for 19th", "294 Views"]),
+            rec(["APPLY NOW"], [], title_after="Request Rejected"),
+            rec(["19th DECEMBER, 2026", "7.35%"],
+                ["20th DECEMBER, 2026", "7.95%"],
+                category="Rate change"),
+        ]
+        kept, removed = checker.clean_history_records(records)
+        self.assertEqual(removed, 3)
+        self.assertEqual([r["category"] for r in kept], ["Rate change"])
