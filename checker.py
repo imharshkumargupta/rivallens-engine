@@ -87,6 +87,11 @@ BULK_SITEMAP_CHANGE_LIMIT = 25
 # otherwise looks like a redirect change on every page, every day.)
 BOT_WALL_HOSTS = ("perfdrive.com", "validate.perfdrive.com")
 BOT_WALL_PATH_WORDS = ("captcha", "challenge", "botmanager", "validate")
+# Some banks answer a bot check at the page's own URL with a stub page
+# (SBI: title "Request Rejected"). That is a fetch failure, not content.
+BOT_WALL_TITLES = ("request rejected", "access denied",
+                   "attention required", "are you a robot",
+                   "verify you are human", "bot detection")
 IST = timezone(timedelta(hours=5, minutes=30))
 
 SKIP_TAGS = {"script", "style", "noscript", "svg", "header", "footer",
@@ -99,6 +104,29 @@ NOISE_PATTERNS = [
     re.compile(r"limited period offer ends|hurry|offer valid till", re.I),
     re.compile(r"^\s*(?:home|login|net ?banking|locate us|contact us|skip to)\s*$", re.I),
 ]
+# Lines that change every day without the product changing: the date
+# stamp on a rates page, view/interest counters. Seen live 18-20 Dec
+# 2026 as 6 of the 7 "changes" on 20 Dec (ICICI "N PEOPLE ARE
+# INTERESTED" x4, Axis "N Views", HDFC date stamp).
+VOLATILE_LINE_PATTERNS = [
+    re.compile(r"^\d{1,2}(?:st|nd|rd|th)\s+(?:jan|feb|mar|apr|may|jun|"
+               r"jul|aug|sep|oct|nov|dec)[a-z]*,?\s+\d{4}$", re.I),
+    re.compile(r"^\*?\s*applicable\s+(?:for|from)\s+"
+               r"\d{1,2}(?:st|nd|rd|th)?$", re.I),
+    re.compile(r"^[\d,]+\s+people\s+are\s+interested$", re.I),
+    re.compile(r"^[\d,]+\s+views$", re.I),
+]
+NOISE_PATTERNS += VOLATILE_LINE_PATTERNS
+
+
+def is_volatile_line(line) -> bool:
+    return any(p.search(str(line).strip())
+               for p in VOLATILE_LINE_PATTERNS)
+
+
+def is_bot_wall_title(title) -> bool:
+    t = " ".join(str(title or "").lower().split())
+    return any(t == w or t.startswith(w) for w in BOT_WALL_TITLES)
 RATE_RE = re.compile(r"\d+(?:\.\d+)?\s*%")
 OFFER_WORDS = ("cashback", "offer", "discount", "reward points",
                "lifetime free", "zero joining", "no annual fee",
@@ -871,7 +899,11 @@ def clean_history_records(records):
       a challenge host; the page was never read),
     - part of a bulk sitemap-new batch for one bank on one day
       (> BULK_SITEMAP_CHANGE_LIMIT: a sitemap expansion listing
-      pre-existing pages, not launches).
+      pre-existing pages, not launches),
+    - a bot-wall stub page read as content (title_after is a
+      challenge title, e.g. SBI "Request Rejected"),
+    - a diff whose every before/after line is volatile (date stamp,
+      view/interest counter) — the product did not change.
     Everything else — real content/rate/offer diffs, single fresh
     new pages, removals — is kept untouched.
     Returns (kept, removed_count).
@@ -897,6 +929,13 @@ def clean_history_records(records):
                 (rec.get("company_id"),
                  str(rec.get("detected_at", ""))[:10]), 0) \
                 > BULK_SITEMAP_CHANGE_LIMIT:
+            removed += 1
+        elif is_bot_wall_title(rec.get("title_after")):
+            removed += 1
+        elif (rec.get("before") or rec.get("after")) and all(
+                is_volatile_line(x)
+                for x in list(rec.get("before") or [])
+                + list(rec.get("after") or [])):
             removed += 1
         else:
             kept.append(rec)
@@ -958,6 +997,23 @@ def deep_diff_url(company, page_type, url, layer, fetcher, store,
                 "ctas": [], "lines": [], "hash": digest, "pdf": True}
     else:
         snap = extract(body_text(result))
+    if is_bot_wall_title(snap.get("title")):
+        # Bot-check stub at the page's own URL: a fetch failure,
+        # never a feed change, and never the snapshot baseline.
+        failures = (old_meta or {}).get("consecutive_failures", 0) + 1
+        alerts.append({
+            "company_id": company["id"], "company": company["name"],
+            "type": "fetch_failure", "url": url,
+            "reason": "Bot wall / challenge page instead of content",
+            "http_status": result.get("status"),
+            "consecutive_failures": failures,
+            "detected_at": iso(detected_at),
+        })
+        if old_meta:
+            store.save_page(company["id"], url, old_snap,
+                            {**old_meta, "consecutive_failures": failures,
+                             "last_checked_at": iso(detected_at)})
+        return None, False
 
     record = None
     if old_snap is not None:
