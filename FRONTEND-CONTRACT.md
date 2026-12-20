@@ -56,12 +56,12 @@ Each change record:
 | `page_type` | string | PDP category: `Credit Cards`, `Personal Loan`, `Savings Account`, `Current Account`, `FD / Deposits`, `Home Loan`, `Debit Cards`, `Rates & Charges`, `Offers`, `FASTag`, `Insurance`, `Investments / Mutual Funds`, `NRI Accounts`, … plus `Homepage` / `FD Rates` for configured priority pages |
 | `url` | string | The page that changed. Link out to it. |
 | `detected_at` | string | ISO 8601 UTC. **All time filtering uses this.** |
-| `source_layer` | string | `priority` (configured page, daily deep diff), `sitemap-new` / `sitemap-removed` / `sitemap-lastmod` (PDP sitemap watch), `sitemap-deep` (PDP deep diff within daily cap, incl. new/lastmod PDPs same run), `rotation` (overflow PDP deep diff on its weekday bucket). |
-| `category` | string | `Rate change`, `Offer change`, `Fee / eligibility change`, `CTA / journey change`, `Headline / positioning change`, `Content change`, `New page`, `Page removed`, `Page updated (lastmod)`, `Redirect changed`, `Rates document updated`. |
+| `source_layer` | string | `priority` (configured page, daily deep diff), `sitemap-new` / `sitemap-removed` (PDP sitemap watch; `sitemap-lastmod` records are no longer emitted — a moved lastmod only queues a deep diff), `sitemap-deep` (PDP deep diff within daily cap, incl. new/lastmod PDPs same run), `rotation` (overflow PDP deep diff on its weekday bucket). |
+| `category` | string | `Rate change`, `Offer change`, `Fee / eligibility change`, `CTA / journey change`, `Headline / positioning change`, `Content change`, `New page`, `Page removed`, `Redirect changed`, `Rates document updated`. |
 | `importance` | string | `High` / `Medium` / `Low`. Default feed: hide Low. |
 | `summary` | string | One-line rule-based summary. Show as-is. |
-| `before` | string[] | Removed text lines (max 6), or `[old_url]`/`[old_lastmod]`. May be empty. |
-| `after` | string[] | Added text lines (max 6), or `[new_url]`/`[new_lastmod]`. May be empty. |
+| `before` | string[] | Removed text lines (max 6), or `[old_url]`. May be empty. |
+| `after` | string[] | Added text lines (max 6), or `[new_url]`. May be empty. |
 | `title_before` / `title_after` | string | Only on deep-diff records. |
 | `da_relevant` | bool | Only on sitemap records; always `true` now (only PDPs surface). Kept for compatibility. |
 | `status` | string | Always `new` from the engine. Reviewed/owner state is frontend-local (localStorage) — the engine does not persist it. |

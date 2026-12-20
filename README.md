@@ -13,7 +13,9 @@ careers, about/legal, FAQ/help, apply and login pages are out of scope
 and never create change records.
 
 ```
-GitHub Actions (free, daily 07:00 IST + manual button)
+GitHub Actions (free, nightly 23:07 IST + manual button; GitHub
+        delayed the old 07:00 IST schedule by ~5.5h on 18-19 Dec,
+        so the run starts the night before)
         │
         ▼
 checker.py ── Layer 1: PDP discovery + sitemap watch (PDPs only)
@@ -21,9 +23,11 @@ checker.py ── Layer 1: PDP discovery + sitemap watch (PDPs only)
         │       pattern (config.json "pdp": cards, loans, savings /
         │       current accounts, FD/RD, rates & charges, offers,
         │       FASTag, insurance, investments, NRI, forex …).
-        │       New / removed / lastmod-moved PDPs surface; a new
-        │       product page is High importance. Non-PDP sitemap
-        │       churn is ignored.
+        │       Only a genuinely new product page surfaces (High).
+        │       First-discovery pages (old lastmod, or a bulk batch
+        │       from a sitemap expansion) baseline silently; a moved
+        │       lastmod only queues a deep diff, never a feed record.
+        │       Non-PDP sitemap churn is ignored.
         ├── Layer 2: daily deep diff, capped
         │       configured priority pages first (always, daily),
         │       then PDPs by category importance, up to
@@ -122,7 +126,16 @@ run onward. That is correct behaviour.
    same date, some never update it. PDP deep diffs do not rely on it:
    PDPs within the daily cap are diffed every day, overflow PDPs at
    least weekly; priority and new-product-page changes surface the
-   same day.
+   same day. A moved lastmod alone never becomes a feed record.
+   Feed-noise guards (20 Dec 2026, after ICICI's sitemap expansion
+   listed 148 pre-existing pages as "new" and Federal's bot wall
+   faked 90 "redirect changed" records in one run): first-discovery
+   pages with an old lastmod or in a bulk batch baseline silently,
+   bot-wall/challenge redirects count as fetch failures (never
+   changes, never snapshots), redirect comparison ignores query
+   tokens, and a partial sitemap fetch skips the inventory diff.
+   History self-cleans the same noise classes every run;
+   `clean_history.py` applies the identical rules immediately.
 3. **JS-rendered content is invisible.** The extractor reads server
    HTML. If a bank renders rates via JavaScript/API calls, the diff
    sees the shell only. Tracked PDFs are hash-checked instead

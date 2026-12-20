@@ -11,9 +11,13 @@ Actions run executes this script, which:
 
   Layer 1  Sitemap watch (PDPs only): PDPs are auto-discovered from
            each bank's sitemap by URL pattern (config.json "pdp").
-           New / removed / lastmod-moved PDP URLs surface; a new
-           product page is High importance. Non-PDP sitemap churn is
-           ignored completely.
+           Only a genuinely new product page surfaces (High): a page
+           whose sitemap lastmod is old, or one of a bulk batch, is a
+           pre-existing page the sitemap only just started listing —
+           it baselines silently, never as a feed change. A moved
+           lastmod alone is not a feed change either; it only queues
+           a deep diff, and the feed record comes from real content
+           diff. Non-PDP sitemap churn is ignored completely.
   Layer 2  Deep diff, daily: configured priority pages first (always,
            every day), then discovered PDPs up to a per-company daily
            cap (default 150 deep diffs/company/day including priority
@@ -66,6 +70,23 @@ FETCH_TIMEOUT_SEC = 30
 MAX_SITEMAP_CHILDREN = 50        # per sitemap index
 MAX_SITEMAP_ENTRIES = 60000      # per bank, safety cap
 HISTORY_DAYS = 90                # rolling change history kept in changes.json
+# A PDP first seen in a sitemap is only a feed-worthy "new page" if its
+# lastmod is this fresh. Older = pre-existing page the sitemap only just
+# started listing (first discovery) -> baseline silently. ICICI's
+# sitemap expansion on 2026-12-19 listed 148 such pages at once, most
+# with lastmods from 2021-2025; none were new products.
+NEW_PAGE_MAX_AGE_DAYS = 14
+# More new (or removed) PDPs than this in one run for one bank is a
+# sitemap re-publish/expansion, not a product launch -> re-baseline
+# silently. Genuine launches are a handful of pages.
+BULK_SITEMAP_CHANGE_LIMIT = 25
+# Bot-wall / challenge redirect hosts. A fetch landing here did not
+# read the page: it is a fetch failure, never a "redirect changed"
+# record, and its content must never become the page snapshot.
+# (Federal Bank's Radware wall tokenises the URL per request, which
+# otherwise looks like a redirect change on every page, every day.)
+BOT_WALL_HOSTS = ("perfdrive.com", "validate.perfdrive.com")
+BOT_WALL_PATH_WORDS = ("captcha", "challenge", "botmanager", "validate")
 IST = timezone(timedelta(hours=5, minutes=30))
 
 SKIP_TAGS = {"script", "style", "noscript", "svg", "header", "footer",
@@ -402,45 +423,93 @@ def parse_sitemap(xml_text: str):
     return entries, children
 
 
+def _lastmod_date(value):
+    """Sitemap lastmod -> date, or None if absent/unparseable."""
+    if not value:
+        return None
+    try:
+        return datetime.fromisoformat(
+            str(value).replace("Z", "+00:00")).date()
+    except Exception:
+        return None
+
+
 def diff_sitemap(company, old: dict, new: dict, detected_at,
-                 settings=None):
+                 settings=None, stats=None):
     """PDP-only sitemap diff. Returns (records, deep_diff_queue
     [(url, page_type)]). Non-PDP new/removed/lastmod URLs produce no
-    records and no queue entries — out of scope by design."""
+    records and no queue entries — out of scope by design.
+
+    Feed-noise guards (the team must only see real changes):
+    - A first-seen PDP whose lastmod is older than
+      NEW_PAGE_MAX_AGE_DAYS is a pre-existing page the sitemap only
+      just started listing -> baseline silently (no record, no queue
+      jump; it enters normal rotation like every other PDP).
+    - A bulk batch (> BULK_SITEMAP_CHANGE_LIMIT new or removed PDPs
+      in one run) is a sitemap re-publish/expansion, not a launch or
+      a mass retirement -> re-baseline silently.
+    - A moved lastmod is never a feed record by itself; it only
+      queues a deep diff. If the content really changed, the deep
+      diff emits the record with before/after lines.
+    `stats`, if given, is filled with silenced counts for meta.json.
+    """
     settings = settings or pdp_settings({})
     records, queue = [], []
+    if stats is not None:
+        stats.update({"new_pages_silenced": 0,
+                      "removed_pages_silenced": 0,
+                      "bulk_sitemap_rebaseline": False})
+    detected_date = detected_at.astimezone(IST).date()
+
+    new_pdps = []
     for url in sorted(set(new) - set(old)):
         match = pdp_match(url, settings)
-        if not match:
+        if match:
+            new_pdps.append((url, match[0]))
+    bulk_new = len(new_pdps) > BULK_SITEMAP_CHANGE_LIMIT
+    for url, page_type in new_pdps:
+        lastmod = _lastmod_date(new.get(url))
+        # No lastmod at all: cannot prove the page is old, so a
+        # non-bulk first sighting still surfaces (the bulk guard
+        # above caps any flood from a sitemap expansion).
+        fresh = (lastmod is None or
+                 (detected_date - lastmod).days <= NEW_PAGE_MAX_AGE_DAYS)
+        if bulk_new or not fresh:
+            if stats is not None:
+                stats["new_pages_silenced"] += 1
+                stats["bulk_sitemap_rebaseline"] = (
+                    stats["bulk_sitemap_rebaseline"] or bulk_new)
             continue
         records.append(make_record(
-            company, match[0], url, "sitemap-new", "New page", "High",
-            f"New {match[0]} product page appeared in sitemap",
+            company, page_type, url, "sitemap-new", "New page", "High",
+            f"New {page_type} page on {company['name']}'s site",
             [], [url], detected_at, extra={"da_relevant": True}))
-        queue.append((url, match[0]))
+        queue.append((url, page_type))
+
+    removed_pdps = []
     for url in sorted(set(old) - set(new)):
         match = pdp_match(url, settings)
-        if not match:
+        if match:
+            removed_pdps.append((url, match[0]))
+    bulk_removed = len(removed_pdps) > BULK_SITEMAP_CHANGE_LIMIT
+    for url, page_type in removed_pdps:
+        if bulk_removed:
+            if stats is not None:
+                stats["removed_pages_silenced"] += 1
+                stats["bulk_sitemap_rebaseline"] = True
             continue
         records.append(make_record(
-            company, match[0], url, "sitemap-removed", "Page removed",
+            company, page_type, url, "sitemap-removed", "Page removed",
             "Medium",
-            f"{match[0]} product page removed from sitemap "
+            f"{page_type} page removed from {company['name']}'s site "
             "(may be retired/redirected)",
             [url], [], detected_at, extra={"da_relevant": True}))
+
     for url in sorted(set(old) & set(new)):
         if old[url] and new[url] and old[url] != new[url]:
             match = pdp_match(url, settings)
-            if not match:
-                continue
-            records.append(make_record(
-                company, match[0], url, "sitemap-lastmod",
-                "Page updated (lastmod)", "Medium",
-                f"Sitemap lastmod moved {old[url]} -> {new[url]}; "
-                "queued for deep diff",
-                [old[url]], [new[url]], detected_at,
-                extra={"da_relevant": True}))
-            queue.append((url, match[0]))
+            if match:
+                queue.append((url, match[0]))
     return records, queue
 
 
@@ -770,6 +839,70 @@ class SnapshotStore:
 
 
 # ---------------------------------------------------------------------- run
+def is_bot_wall(url) -> bool:
+    """True if a URL is a bot-wall/challenge page, not bank content."""
+    if not url:
+        return False
+    parsed = urlparse(url)
+    host = (parsed.hostname or "").lower()
+    if any(host == h or host.endswith("." + h) for h in BOT_WALL_HOSTS):
+        return True
+    path = parsed.path.lower()
+    return any(word in path for word in BOT_WALL_PATH_WORDS) \
+        and "validate" in host
+
+
+def _normalized_url(url) -> str:
+    """Scheme/host/path only — query strings carry per-request tokens
+    (bot walls, tracking) and must not look like redirect changes."""
+    parsed = urlparse(url or "")
+    return f"{parsed.scheme}://{(parsed.hostname or '').lower()}" \
+           f"{parsed.path.rstrip('/')}"
+
+
+def clean_history_records(records):
+    """Drop known feed-noise classes from rolling history.
+
+    Deterministic and auditable — a record is removed only if it is
+    one of:
+    - a sitemap-lastmod record (lastmod alone is not a change; the
+      deep diff is the record),
+    - a bot-wall "redirect changed" record (summary/after points at
+      a challenge host; the page was never read),
+    - part of a bulk sitemap-new batch for one bank on one day
+      (> BULK_SITEMAP_CHANGE_LIMIT: a sitemap expansion listing
+      pre-existing pages, not launches).
+    Everything else — real content/rate/offer diffs, single fresh
+    new pages, removals — is kept untouched.
+    Returns (kept, removed_count).
+    """
+    batch_sizes = {}
+    for rec in records:
+        if rec.get("source_layer") == "sitemap-new":
+            key = (rec.get("company_id"),
+                   str(rec.get("detected_at", ""))[:10])
+            batch_sizes[key] = batch_sizes.get(key, 0) + 1
+    kept, removed = [], 0
+    for rec in records:
+        layer = rec.get("source_layer")
+        blob = " ".join([str(rec.get("summary", ""))] +
+                        [str(x) for x in rec.get("after", [])] +
+                        [str(x) for x in rec.get("before", [])])
+        if layer == "sitemap-lastmod":
+            removed += 1
+        elif rec.get("category") == "Redirect changed" and \
+                any(h in blob for h in BOT_WALL_HOSTS):
+            removed += 1
+        elif layer == "sitemap-new" and batch_sizes.get(
+                (rec.get("company_id"),
+                 str(rec.get("detected_at", ""))[:10]), 0) \
+                > BULK_SITEMAP_CHANGE_LIMIT:
+            removed += 1
+        else:
+            kept.append(rec)
+    return kept, removed
+
+
 def deep_diff_url(company, page_type, url, layer, fetcher, store,
                   detected_at, alerts):
     """Fetch + diff one page. Returns (record_or_None, ok_bool).
@@ -795,6 +928,28 @@ def deep_diff_url(company, page_type, url, layer, fetcher, store,
         return None, False
 
     final_url = result["final_url"]
+    if is_bot_wall(final_url):
+        # The bank's bot wall answered, not the page. Record a fetch
+        # failure (honest coverage), never a feed change, and never
+        # let challenge-page content become the snapshot baseline.
+        failures = (old_meta or {}).get("consecutive_failures", 0) + 1
+        alerts.append({
+            "company_id": company["id"], "company": company["name"],
+            "type": "fetch_failure", "url": url,
+            "reason": "Bot wall / challenge page instead of content",
+            "http_status": result.get("status"),
+            "consecutive_failures": failures,
+            "detected_at": iso(detected_at),
+        })
+        if old_meta and not is_bot_wall(old_meta.get("final_url")):
+            store.save_page(company["id"], url, old_snap,
+                            {**old_meta, "consecutive_failures": failures,
+                             "last_checked_at": iso(detected_at)})
+        return None, False
+    if old_meta and is_bot_wall(old_meta.get("final_url")):
+        # Previous snapshot is bot-wall content saved before this
+        # guard existed — it is not a baseline. Re-baseline silently.
+        old_snap, old_meta = None, None
     is_pdf = (result["content_type"] == "application/pdf"
               or url.lower().split("?")[0].endswith(".pdf"))
     if is_pdf:
@@ -806,17 +961,21 @@ def deep_diff_url(company, page_type, url, layer, fetcher, store,
 
     record = None
     if old_snap is not None:
-        if old_meta and old_meta.get("final_url") not in (None, final_url):
+        if old_meta and old_meta.get("final_url") and \
+                _normalized_url(old_meta["final_url"]) != \
+                _normalized_url(final_url):
             record = make_record(
                 company, page_type, url, layer, "Redirect changed",
                 "Medium",
-                f"Page now redirects to {final_url} "
-                f"(was {old_meta['final_url']}); tracking target moved",
-                [old_meta["final_url"]], [final_url], detected_at)
+                f"Page now redirects to {_normalized_url(final_url)} "
+                f"(was {_normalized_url(old_meta['final_url'])})",
+                [_normalized_url(old_meta["final_url"])],
+                [_normalized_url(final_url)], detected_at)
             alerts.append({
                 "company_id": company["id"], "company": company["name"],
                 "type": "redirect_changed", "url": url,
-                "reason": f"{old_meta['final_url']} -> {final_url}",
+                "reason": f"{_normalized_url(old_meta['final_url'])} -> "
+                          f"{_normalized_url(final_url)}",
                 "detected_at": iso(detected_at)})
         elif is_pdf and old_snap["hash"] != snap["hash"]:
             record = make_record(
@@ -840,18 +999,28 @@ def deep_diff_url(company, page_type, url, layer, fetcher, store,
 
 def fetch_sitemap_entries(company, fetcher, alerts, detected_at):
     """All sitemap entries for a company (index expanded, depth 2).
-    Returns (entries_or_None, sitemap_urls_used)."""
+    Returns (entries_or_None, sitemap_urls_used, complete_bool).
+    complete=False when any child sitemap failed or a safety cap
+    truncated the inventory: a partial inventory must never be
+    diffed against the stored one (it would fake mass removals,
+    then mass "new pages" when the fetch recovers) nor overwrite it.
+    """
     urls = list(company.get("sitemaps") or [])
     if not urls and company.get("website"):
         urls = fetcher.discover_sitemaps(company["website"]) \
             if hasattr(fetcher, "discover_sitemaps") else []
     entries, used, queue = {}, [], [(u, 0) for u in urls]
+    complete = True
     while queue and len(used) < MAX_SITEMAP_CHILDREN:
         sm_url, depth = queue.pop(0)
         try:
             result = fetcher.fetch(sm_url)
+            if is_bot_wall(result["final_url"]):
+                raise FetchError(sm_url, "Bot wall / challenge page "
+                                         "instead of sitemap")
             found, children = parse_sitemap(body_text(result))
         except Exception as e:
+            complete = False
             reason = e.reason if isinstance(e, FetchError) else str(e)
             alerts.append({
                 "company_id": company["id"], "company": company["name"],
@@ -863,8 +1032,11 @@ def fetch_sitemap_entries(company, fetcher, alerts, detected_at):
         if depth < 2:
             queue.extend((c, depth + 1) for c in children)
         if len(entries) >= MAX_SITEMAP_ENTRIES:
+            complete = False
             break
-    return (entries if used else None), used
+    if queue:
+        complete = False
+    return (entries if used else None), used, complete and bool(used)
 
 
 def run(config, data_dir: Path, fetcher, detected_at=None):
@@ -891,6 +1063,10 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
                   "pdp_attempted": 0, "pdp_failed": 0,
                   "pdp_daily_cap": 0, "pdp_rotation_cycle_days": None,
                   "changes_found": 0, "baseline_run": False,
+                  "sitemap_complete": False,
+                  "new_pages_silenced": 0,
+                  "removed_pages_silenced": 0,
+                  "bulk_sitemap_rebaseline": False,
                   "missing_slots": company.get("missing_slots", [])}
         bank_status[company["id"]] = status
         settings = pdp_settings(config, company)
@@ -906,22 +1082,41 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
         }
         try:
             # Layer 1: sitemap watch
-            entries, used = fetch_sitemap_entries(
+            entries, used, complete = fetch_sitemap_entries(
                 company, fetcher, alerts, detected_at)
             status["sitemap_urls"] = used
+            status["sitemap_complete"] = complete
             queue = []
             if entries is not None:
                 status["sitemap_entry_count"] = len(entries)
                 old_entries = store.load_sitemap(company["id"])
                 if old_entries is None:
                     status["baseline_run"] = True
+                    if complete:
+                        store.save_sitemap(company["id"], entries,
+                                           detected_at)
+                elif not complete:
+                    # Partial inventory: pages found are still real
+                    # (discovery/deep diff below uses them), but
+                    # diffing or overwriting the stored inventory
+                    # would fake mass removals/new pages.
+                    alerts.append({
+                        "company_id": company["id"],
+                        "company": company["name"],
+                        "type": "sitemap_incomplete", "url": "",
+                        "reason": "Sitemap fetch incomplete; inventory "
+                                  "diff skipped this run",
+                        "detected_at": iso(detected_at)})
                 else:
+                    stats = {}
                     recs, queue = diff_sitemap(
                         company, old_entries, entries, detected_at,
-                        settings)
+                        settings, stats=stats)
+                    status.update(stats)
                     new_records.extend(recs)
                     status["changes_found"] += len(recs)
-                store.save_sitemap(company["id"], entries, detected_at)
+                    store.save_sitemap(company["id"], entries,
+                                       detected_at)
             else:
                 alerts.append({
                     "company_id": company["id"], "company": company["name"],
@@ -988,6 +1183,11 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
             history = json.loads(changes_path.read_text()).get("changes", [])
         except Exception:
             history = []
+    # Self-clean known noise classes already in history (bot-wall
+    # redirects, lastmod-only records, bulk first-discovery batches)
+    # so the feed the team sees is real changes only. See
+    # clean_history_records for the exact, auditable rules.
+    history, history_cleaned = clean_history_records(history)
     by_id = {c["id"]: c for c in history}
     for rec in new_records:
         by_id.setdefault(rec["id"], rec)
@@ -1017,6 +1217,7 @@ def run(config, data_dir: Path, fetcher, detected_at=None):
         "rotation_day": rotation_day,
         "new_changes_this_run": len(new_records),
         "total_changes_in_history": len(merged),
+        "history_noise_records_cleaned": history_cleaned,
         "companies": bank_status,
         "alerts": alerts,
     }
