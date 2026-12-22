@@ -1,0 +1,22 @@
+{
+ "ctas": [],
+ "hash": "44e4940e618eceba",
+ "headings": [
+  "Disclaimer"
+ ],
+ "lines": [
+  "Cards",
+  "Debit Cards",
+  "Pay On Call",
+  "Pay on Call Using IVR",
+  "You can also use your ICICI Bank Debit Card for payment on mobile transactions done through Interactive Voice Response (IVR). Your IVR transactions are authenticated by an added layer of security of a One-Time Password. Use your Debit Card for IVR payments as below:",
+  "Call merchant IVR which accepts payments by cards",
+  "Enter Debit Card details as instructed by the IVR",
+  "The merchant will send a one time password to your mobile number registered with us. Alternatively you can generate your OTP by sending a SMS \u201cDOTP <last 4 digits> of your Debit Card to 5676766 from your registered mobile number",
+  "Enter the one time password received on your mobile",
+  "close disclaimer modal",
+  "Disclaimer"
+ ],
+ "meta_description": "Your can also use your ICICI Bank Debit Card for payment on mobile transactions done through Interactive Voice Response (IVR). Find more!",
+ "title": "Pay on Call Using IVR | ICICI Bank"
+}

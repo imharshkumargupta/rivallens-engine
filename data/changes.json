@@ -1,9 +1,208 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T23:47:29.379054Z",
+ "generated_at": "2026-12-22T22:23:28.212187Z",
  "history_days": 90,
- "change_count": 35,
+ "change_count": 38,
  "changes": [
+  {
+   "id": "6aa4af57deec8139",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Homepage",
+   "url": "https://www.idfcfirst.bank.in/",
+   "detected_at": "2026-12-22T22:23:28.212187Z",
+   "source_layer": "priority",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "on balances from \u20b93 lakhs to \u20b925 lakhs",
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?"
+   ],
+   "after": [
+    "on balances above \u20b93 lakhs up to \u20b925 lakhs",
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates"
+   ],
+   "status": "new",
+   "title_before": "IDFC FIRST Bank - Personal Banking, Loans, Accounts, Cards, Investment | IDFC FIRST Bank",
+   "title_after": "IDFC FIRST Bank - Personal Banking, Loans, Accounts, Cards, Investment | IDFC FIRST Bank"
+  },
+  {
+   "id": "3786fb0a6ca37df1",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Credit Cards",
+   "url": "https://www.idfcfirst.bank.in/credit-card/wealth",
+   "detected_at": "2026-12-22T22:23:28.212187Z",
+   "source_layer": "sitemap-deep",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "\u20b9500 gift voucher from your favourite brands",
+    "Get a \u20b9500 gift voucher on top brands upon spending \u20b95,000 within 30 days of card generation.*"
+   ],
+   "after": [
+    "Get a \u20b9500 gift voucher on top brands upon spending \u20b95,000 within 30 days of card generation*."
+   ],
+   "status": "new",
+   "title_before": "Apply for FIRST Wealth Credit Card - Zero Forex Markup | IDFC FIRST Bank",
+   "title_after": "Apply for FIRST Wealth Credit Card - Zero Forex Markup | IDFC FIRST Bank"
+  },
+  {
+   "id": "04567c1bd46241cc",
+   "company_id": "hdfc",
+   "company": "HDFC Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://www.hdfc.bank.in/interest-rates",
+   "detected_at": "2026-12-22T22:23:28.212187Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: ['7.96%'] -> ['7.55%', '7.60%', '7.80%', '7.97%']",
+   "before": [
+    ">= 500 crore to < 1000",
+    ">= 1000 crore",
+    "7.96%",
+    "December 21, 2026 Conversion rate",
+    "91.55",
+    "97.67"
+   ],
+   "after": [
+    ">= 500 crore to < 700",
+    ">= 700 crore",
+    "7.55%",
+    "7.80%",
+    "7.60%",
+    "7.97%"
+   ],
+   "status": "new",
+   "title_before": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank",
+   "title_after": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank"
+  },
+  {
+   "id": "fd82ccedd1e2f6bf",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/corporate/generalbanking/fixeddeposit/ways-to-book-fd",
+   "detected_at": "2026-12-22T22:23:28.212187Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1200 PEOPLE ARE INTERESTED"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Corporate Fixed Deposit",
+   "title_after": "Corporate Fixed Deposit"
+  },
+  {
+   "id": "6eacc96ffe70ad9b",
+   "company_id": "indusind",
+   "company": "IndusInd Bank",
+   "is_my_company": false,
+   "page_type": "Savings Account",
+   "url": "https://bank.indusind.bank.in/in/en/personal/accounts/saving-account.html",
+   "detected_at": "2026-12-22T22:23:28.212187Z",
+   "source_layer": "priority",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "Join the Indus Grand\u00e9 care community for a seamless banking experience blending top-tier services with exclusive rewards. Unlock a world of premium banking that put your convenience first.",
+    "Discover the Indus Care Savings Account, crafted to support your financial well-being with exclusive wellness benefits. Secure your future with an account that truly cares for you.",
+    "Indus Select Savings Account is a premier bank account with numerous privileges and lifestyle offers.",
+    "Indus Delite Savings Account offers tailor made solutions for your delight. Enjoy exciting offers with Delights debit card!",
+    "Indus Multiplier Max Savings Account offers the flexibility of a savings account along with FD-like returns.",
+    "Indus Advantage Prime offers host of features and benefits to offer a convenient banking experience"
+   ],
+   "after": [
+    "Join the Grand\u00e9 care community for a seamless banking experience blending top-tier services with exclusive rewards. Unlock a world of premium banking that put your convenience first.",
+    "Discover the Senior Citizen Savings Account, crafted to support your financial well-being with exclusive wellness benefits. Secure your future with an account that truly cares for you.",
+    "Select Savings Account is a premier bank account with numerous privileges and lifestyle offers.",
+    "Delite Savings Account offers tailor made solutions for your delight. Enjoy exciting offers with Delights debit card!",
+    "Multiplier Max Savings Account offers the flexibility of a savings account along with FD-like returns.",
+    "Advantage Prime offers host of features and benefits to offer a convenient banking experience"
+   ],
+   "status": "new",
+   "title_before": "Savings Account - Open Savings Bank Account Online | IndusInd Bank",
+   "title_after": "Savings Account - Open Savings Bank Account Online | IndusInd Bank"
+  },
+  {
+   "id": "69e610bc8da70303",
+   "company_id": "indusind",
+   "company": "IndusInd Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://bank.indusind.bank.in/in/en/personal/rates.html",
+   "detected_at": "2026-12-22T22:23:28.212187Z",
+   "source_layer": "priority",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "Savings Account Amount Slabs",
+    "*Above 2000 Cr up to 8000 Cr",
+    "OVERNIGHT MIBOR + 101 bps p.a.*",
+    "*Above 8000 Cr up to 8600 Cr",
+    "OVERNIGHT MIBOR + 70 bps p.a.*",
+    "*Above 8600 Cr"
+   ],
+   "after": [
+    "*Daily balance above Rs. 2000 Cr up to Rs. 8000 Cr",
+    "OVERNIGHT MIBOR + 101 bps^",
+    "*Daily balance above Rs. 8000 Cr up to Rs. 8600 Cr",
+    "OVERNIGHT MIBOR + 70 bps^",
+    "*Daily balance above Rs. 8600 Cr",
+    "For more details, please contact your Relationship Manager or visit your nearest Bank Branch"
+   ],
+   "status": "new",
+   "title_before": "IndusInd Bank Interest Rates | FCNR / RFC Deposits Rates | Recurring Deposits Rates",
+   "title_after": "IndusInd Bank Interest Rates | FCNR / RFC Deposits Rates | Recurring Deposits Rates"
+  },
+  {
+   "id": "8debad2aa780be92",
+   "company_id": "federal",
+   "company": "Federal Bank",
+   "is_my_company": false,
+   "page_type": "Personal Loan",
+   "url": "https://www.federal.bank.in/digital-personal-loans",
+   "detected_at": "2026-12-22T22:23:28.212187Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: ['12.00%'] -> []",
+   "before": [
+    "Federal Bank Digital Personal Loan",
+    "Overview",
+    "Federal Bank Digital Personal Loan is designed to help customers meet their personal financial requirements through a seamless and convenient borrowing experience. Eligible customers can avail loans with competitive interest rates, flexible repayment tenures, and minimal documentation requirements, subject to the Bank's credit policies.",
+    "Features & Benefits",
+    "Loan Amount: \u20b950,000 to \u20b95,00,000",
+    "Interest Rate: 12.00% p.a. onwards*"
+   ],
+   "after": [
+    "Verifying your browser before proceeding...",
+    "Incident ID:"
+   ],
+   "status": "new",
+   "title_before": "Digital Personal Loans",
+   "title_after": "Radware Page"
+  },
   {
    "id": "31a31826aa50b251",
    "company_id": "idfc-first",
@@ -163,26 +362,6 @@
    "da_relevant": true
   },
   {
-   "id": "df595572b508af72",
-   "company_id": "icici",
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "page_type": "FD / Deposits",
-   "url": "https://www.icici.bank.in/business-banking/fixed-deposit",
-   "detected_at": "2026-12-21T23:47:29.379054Z",
-   "source_layer": "sitemap-deep",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "1200 PEOPLE ARE INTERESTED"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Corporate Fixed Deposit",
-   "title_after": "Corporate Fixed Deposit"
-  },
-  {
    "id": "f754383f94b050b1",
    "company_id": "icici",
    "company": "ICICI Bank",
@@ -269,46 +448,6 @@
    "title_after": "RuPay UPI Credit Card - Apply for RuPay Credit Card Online | ICICI Bank"
   },
   {
-   "id": "1f1b7b70209aacac",
-   "company_id": "icici",
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "page_type": "FD / Deposits",
-   "url": "https://www.icici.bank.in/personal-banking/deposits",
-   "detected_at": "2026-12-21T23:47:29.379054Z",
-   "source_layer": "sitemap-deep",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "64,945 PEOPLE ARE INTERESTED"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Deposits Account - Invest in Various Types of Deposit Scheme",
-   "title_after": "Deposits Account - Invest in Various Types of Deposit Scheme"
-  },
-  {
-   "id": "fd50d6bf1c22145c",
-   "company_id": "icici",
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "page_type": "FD / Deposits",
-   "url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit",
-   "detected_at": "2026-12-21T23:47:29.379054Z",
-   "source_layer": "sitemap-deep",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "114,529 PEOPLE ARE INTERESTED"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Fixed Deposit - Open FD Online at Attractive Interest Rates | ICICI Bank",
-   "title_after": "Fixed Deposit - Open FD Online at Attractive Interest Rates | ICICI Bank"
-  },
-  {
    "id": "f559b7d9ca9e12c1",
    "company_id": "axis",
    "company": "Axis Bank",
@@ -330,26 +469,6 @@
    "status": "new",
    "title_before": "FD Interest Rates - Check Fixed Deposit Interest Rates (Dec 2026) | Axis Bank",
    "title_after": "FD Interest Rates - Check Fixed Deposit Interest Rates (Dec 2026) | Axis Bank"
-  },
-  {
-   "id": "d2441987128cc244",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Savings Account",
-   "url": "https://www.axis.bank.in/accounts/savings-account/insurance-agent-account",
-   "detected_at": "2026-12-21T23:47:29.379054Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Open Insurance Agent Savings Account Online | Axis Bank",
-   "title_after": "Open Insurance Agent Savings Account Online | Axis Bank"
   },
   {
    "id": "0c60dfb9d09e7ddd",

@@ -4,7 +4,7 @@
   "consecutive_failures": 0,
   "file": "00cb4bd94788ce2f.json",
   "final_url": "https://www.icici.bank.in/",
-  "last_checked_at": "2026-12-21T23:47:29.379054Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Homepage",
   "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
  },
@@ -274,6 +274,24 @@
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Savings Account"
  },
+ "https://www.icici.bank.in/business-banking/accounts/current-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1f35d042f7a1cbb3.json",
+  "final_url": "https://www.icici.bank.in/business-banking/accounts/current-account",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Current Account",
+  "title": "Current Account \u2013 Apply Current Account Online | ICICI Bank"
+ },
+ "https://www.icici.bank.in/business-banking/accounts/current-account/current-account-re-kyc": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cdaefee98fc0b6f3.json",
+  "final_url": "https://www.icici.bank.in/business-banking/accounts/current-account/current-account-re-kyc",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Current Account",
+  "title": "ICICI Bank Current Account KYC Document List"
+ },
  "https://www.icici.bank.in/business-banking/accounts/current-account/gem-current-account": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -282,6 +300,24 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Current Account",
   "title": "GEM Current Account - ICICI Bank Business Banking"
+ },
+ "https://www.icici.bank.in/business-banking/accounts/current-account/private-banking-for-business": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "dd4b1792ce9423eb.json",
+  "final_url": "https://www.icici.bank.in/business-banking/accounts/current-account/private-banking-for-business",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Current Account",
+  "title": "Private Banking for Business | ICICI Bank Current Account"
+ },
+ "https://www.icici.bank.in/business-banking/accounts/current-account/wealth-management-for-business": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7f38c52dea862349.json",
+  "final_url": "https://www.icici.bank.in/business-banking/accounts/current-account/wealth-management-for-business",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Current Account",
+  "title": "Wealth Management for Business | ICICI Bank Current Account Solutions"
  },
  "https://www.icici.bank.in/business-banking/business-loans/aif": {
   "baseline": true,
@@ -311,11 +347,11 @@
   "title": "Commercial Business Loans for Vehicles, Machinery & Construction Equipment's - ICICI Bank"
  },
  "https://www.icici.bank.in/business-banking/business-loans/commercial-business-loans/construction-equipment-loans": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "151b3ce88c99dfa1.json",
   "final_url": "https://www.icici.bank.in/business-banking/business-loans/commercial-business-loans/construction-equipment-loans",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Business / MSME Loan",
   "title": "Construction Equipment Loans - Finance for Machinery - ICICI Bank"
  },
@@ -435,6 +471,15 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Business / MSME Loan",
   "title": "Term Loan- ICICI Bank Business loans"
+ },
+ "https://www.icici.bank.in/business-banking/business-loans/working-capital-basis-financials": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cc3fefb9f3fcd28d.json",
+  "final_url": "https://www.icici.bank.in/business-banking/business-loans/working-capital-basis-financials",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Business / MSME Loan",
+  "title": "Working Capital basis financials"
  },
  "https://www.icici.bank.in/business-banking/business-loans/working-capital-basis-gst-returns": {
   "baseline": true,
@@ -647,22 +692,31 @@
   "title": "FD Interest Rates - Check Current 2024 Fixed Deposit Rates"
  },
  "https://www.icici.bank.in/business-banking/fixed-deposit/overdraft-against-fd": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "9614022325a50b17.json",
   "final_url": "https://www.icici.bank.in/business-banking/fixed-deposit/overdraft-against-fd",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "FD / Deposits",
   "title": "Corporate FDOD: Avail Overdraft Against Fixed Deposit"
  },
  "https://www.icici.bank.in/business-banking/iplay/block-unblock-debit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "8b6fc175c02a8b18.json",
   "final_url": "https://www.icici.bank.in/business-banking/iplay/block-unblock-debit-card",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Manage all your Debit Card related needs seamlessly."
+ },
+ "https://www.icici.bank.in/business-banking/iplay/debit-card-limit-upgrade": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2f6894cb1ecec210.json",
+  "final_url": "https://www.icici.bank.in/business-banking/iplay/debit-card-limit-upgrade",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Upgrade your debit card limit in an instant!"
  },
  "https://www.icici.bank.in/business-banking/iplay/manage-your-fixed-deposit-on-corporate-internet-banking": {
   "baseline": true,
@@ -952,11 +1006,11 @@
   "title": "Corporate Fixed Deposit"
  },
  "https://www.icici.bank.in/corporate/generalbanking/fixed-deposit/overdraft-against-fixed-deposits": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "2da2d804b861158b.json",
   "final_url": "https://www.icici.bank.in/business-banking/fixed-deposit/overdraft-against-fd",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "FD / Deposits",
   "title": "Corporate FDOD: Avail Overdraft Against Fixed Deposit"
  },
@@ -997,11 +1051,11 @@
   "title": "Corporate Fixed Deposit"
  },
  "https://www.icici.bank.in/corporate/generalbanking/fixeddeposit/ways-to-book-fd": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "5ff6c611a27a762b.json",
   "final_url": "https://www.icici.bank.in/business-banking/fixed-deposit",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "FD / Deposits",
   "title": "Corporate Fixed Deposit"
  },
@@ -1221,6 +1275,15 @@
   "page_type": "Savings Account",
   "title": "RFC Savings Account \u2013 Features, Benefits & Eligibility | ICICI Bank"
  },
+ "https://www.icici.bank.in/nri-banking/accounts/savings-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "418c1c4cd924805d.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/accounts/savings-account",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Savings Account",
+  "title": "NRI Savings Account \u2013 Open NRI Account Online | ICICI Bank"
+ },
  "https://www.icici.bank.in/nri-banking/accounts/savings-account/documentation": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1256,11 +1319,11 @@
   "page_type": "FD / Deposits"
  },
  "https://www.icici.bank.in/nri-banking/deposits/fcnr-fd/fcnr-interest-rates": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "f62a249c9330e649.json",
   "final_url": "https://www.icici.bank.in/nri-banking/deposits/fcnr-fd/fcnr-interest-rates",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "FD / Deposits",
   "title": "FCNR (B) Deposit Rates 2026: FCNR FD Interest Rates for NRI Deposits | ICICI Bank"
  },
@@ -1278,7 +1341,7 @@
   "consecutive_failures": 0,
   "file": "95a59fbf086e5fa6.json",
   "final_url": "https://www.icici.bank.in/nri-banking/deposits/fixed-deposit/fd-interest-rates",
-  "last_checked_at": "2026-12-21T23:47:29.379054Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "FD / Deposits",
   "title": "NRI Fixed Deposit Interest Rates \u2013 NRE & NRO FD Rates | ICICI Bank"
  },
@@ -1306,6 +1369,15 @@
   "final_url": "https://www.icici.bank.in/nri-banking/deposits/fixed-deposit/terms-and-conditions",
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "FD / Deposits"
+ },
+ "https://www.icici.bank.in/nri-banking/deposits/recurring-deposits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0ace5ad3f87e9175.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/deposits/recurring-deposits",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "FD / Deposits",
+  "title": "Recurring Deposit for NRI (NRE/NRO RD) | ICICI Bank"
  },
  "https://www.icici.bank.in/nri-banking/deposits/recurring-deposits/rd-interest-rates": {
   "baseline": false,
@@ -1335,11 +1407,11 @@
   "title": "RFC Deposit Interest Rates \u2013 RFC Account | ICICI Bank"
  },
  "https://www.icici.bank.in/nri-banking/documents-form": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "b14e75ccc3e3760b.json",
   "final_url": "https://www.icici.bank.in/nri-banking/documents-form",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "NRI Accounts",
   "title": "Download NRI Account Forms & Documents - ICICI Bank"
  },
@@ -2391,11 +2463,11 @@
   "title": "Accor Hotels Offer - Get 10% instant discount"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/airasia-discount-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "cf0d9431845a62bf.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/airasia-discount-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "AirAsia Discount Offer"
  },
@@ -2416,6 +2488,15 @@
   "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Amazon Akshay Tritiya Offer - Get 5% Cashback"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/amazon-fire-tv-stick-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e4ee32b502c09707.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/amazon-fire-tv-stick-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Amazon Fire TV Stick offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/amazon-sitewide-offer": {
   "baseline": true,
@@ -2453,6 +2534,15 @@
   "page_type": "Debit Cards",
   "title": "Arcee Electonics EMI offer - Get 10% Cashback"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/archies-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "66212dbf8728f197.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/archies-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Archies offer - Get 10% Instant discount"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/athome-cashback-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2461,6 +2551,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Debit Cards",
   "title": "@Home offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/avis-car-rentals-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "80e15e2ba4b0e21c.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/avis-car-rentals-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "AVIS car rentals offer - Get up to 35% off"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/baggit-offer": {
   "baseline": true,
@@ -2481,11 +2580,11 @@
   "title": "Basicslife Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bata-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "87a778e61a5d4853.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bata-offer",
-  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Get 5% cashback at Bata!"
  },
@@ -2508,11 +2607,11 @@
   "title": "ICICI Bank Big Bazaar Visa Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bigc-lot-mobile-phone": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "96c4971426005ad9.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bigc-lot-mobile-phone",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "BigC & Lot Mobile Offer"
  },
@@ -2543,6 +2642,15 @@
   "page_type": "Debit Cards",
   "title": "Book Festive Event tickets at BookMyShow"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bombay-store-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5bcdbd6f67a8eeec.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bombay-store-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "The Bombay Store Offer"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/bookaflower-discount-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2551,6 +2659,24 @@
   "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "25% Off - Bookaflower Promo Code"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/callhealth-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "228b4e50aab93f50.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/callhealth-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get instant 40% off up to Rs 120 on Tele \u2013 consultation at Practo"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/cc-insurance-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b773ff4814366897.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/cc-insurance-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Life Insurance Offer - ICICI Bank Credit Card Offers"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ccd-combo-meal-offer": {
   "baseline": true,
@@ -2578,6 +2704,42 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Debit Cards",
   "title": "Celio Offers - Rs 500 Discount"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/central-festive-bonanza-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e9515facb4ca6879.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/central-festive-bonanza-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get 10% instant discount at Central"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/cheapticket-domestic-flight-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1a4c2d5c835ee83e.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/cheapticket-domestic-flight-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Cheapticket Coupons - 12% Discount"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/chunmun-outlets-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4009e03e2b0b1c36.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/chunmun-outlets-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "CHUNMUN Offer \u2013 Get 5% instant discount"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/cleartrip-travelfest-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "03d5ec867397ad1b.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/cleartrip-travelfest-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Cleartrip Travelfest Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/clut-outlets-offer": {
   "baseline": true,
@@ -2647,9 +2809,18 @@
   "consecutive_failures": 0,
   "file": "7d0e016aae17e1de.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/dineout-offer",
-  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Dineout Offer - Get 10% cashback"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/docket-tech-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d42983d418292bfa.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/docket-tech-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Docket Tech Solutions - 15% off on Documentation"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/dr-batra-offer": {
   "baseline": false,
@@ -2660,12 +2831,21 @@
   "page_type": "Debit Cards",
   "title": "Dr Batra\u2019s offer \u2014 Get 25% off"
  },
- "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/easemytrip-flights-offer": {
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/dubai-shopping-": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4942393a4c4ed276.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/dubai-shopping-",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Dubai Shopping Festival Debit"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/easemytrip-flights-offer": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "58d53ad2482043a5.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/easemytrip-flights-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Get up to 20% instant discount on EaseMyTrip"
  },
@@ -2706,20 +2886,20 @@
   "title": "Festive offers \u2013 Van Heusen and more"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/eoss-offers": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "b5cf112a57fe0e4e.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/eoss-offers",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "EOSS"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ethiko-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "ff1f1d8c39f8348a.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ethiko-offer",
-  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Get 15% discount on Ethiko products"
  },
@@ -2750,6 +2930,15 @@
   "page_type": "Debit Cards",
   "title": "EVOK Offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/expedia-cashback-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3f1a1d5e8f90bcd3.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/expedia-cashback-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Expedia Offer"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/fabindia-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2759,14 +2948,32 @@
   "page_type": "Debit Cards",
   "title": "Fabindia offers - Get up to Rs 1000 off"
  },
- "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/flipkart-discount-offer": {
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ferns-n-petals-offer": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9a3cbe89b89650a8.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ferns-n-petals-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Ferns and Petals offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/flipkart-discount-offer": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "869274d78eef85cc.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/flipkart-discount-offer",
-  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Get 5% discount at Flipkart.com"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/flipkart-shopping-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8814bc7557fdb40e.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/flipkart-shopping-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Flipkart National Shopping Days Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/foodie-friday-offer": {
   "baseline": true,
@@ -2777,6 +2984,33 @@
   "page_type": "Debit Cards",
   "title": "Everyday Delights Foodie Fridays Offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/foodstreet-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "63b27bc1f5effc0e.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/foodstreet-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "The Foodstreet offer - Get 15% off"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/gaana-plus-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ef9e9e57ca49a7de.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/gaana-plus-discount-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Gaana Plus Offer - Get Discount worth Rs.150 on 15 months Gaana Plus Subscription"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/gaana-plus-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "55e9edcae51891e7.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/gaana-plus-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Gaana Plus Offer - Get 3 months of Gaana+ subscription absolutely free"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/google-pixel-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2785,6 +3019,15 @@
   "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Google Pixel Cashback Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/goqii-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "015753e863263e50.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/goqii-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get complimentary 2 month Goqii play subscription"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/great-eastern-offer": {
   "baseline": true,
@@ -2813,6 +3056,24 @@
   "page_type": "Debit Cards",
   "title": "Get flat 10 % Instant Discount at Grofers"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/happy-mobile-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3d2d7b710d86c6d0.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/happy-mobile-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get 5% instant discount at Happi Mobiles stores"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/harman-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "47f516ea4fc5325d.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/harman-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get exciting cashbacks at Harman"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/health-n-glow-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2823,13 +3084,22 @@
   "title": "Get 15% instant discount, up to Rs 1000 on minimum spends of Rs 499"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/hero-two-wheelers-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "e4063433abc386a2.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/hero-two-wheelers-offer",
-  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Get 5% cashback on Hero two wheelers offer valid on Credit and Debit Card EMI transactions only"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/hitachi-emi-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c3bc68c49abe631a.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/hitachi-emi-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get 10% cashback on Hitachi products"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/honda-2-wheeler-offer": {
   "baseline": true,
@@ -2868,11 +3138,11 @@
   "title": "Imagicaa offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/india-circus-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "8ca899d43667c825.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/india-circus-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "India Circus Discount Offer - Get 25% Off"
  },
@@ -2903,12 +3173,21 @@
   "page_type": "Debit Cards",
   "title": "Jabong Offer \u2013 Get 10% Cashback"
  },
- "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jaypore-offer": {
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jalesh-cruise-offer": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d1571d808cf857fa.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jalesh-cruise-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Jalesh Cruise Offer - Flat 15% discount"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jaypore-offer": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "4a79ba880b5a9803.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jaypore-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "ICICI Bank Jaypore Offer"
  },
@@ -2921,6 +3200,15 @@
   "page_type": "Debit Cards",
   "title": "Get JBL Headphones on International Spends"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jewellery-credit-debit-card-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f756fabdb90f24be.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jewellery-credit-debit-card-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get rewarded this Akshaya Tritiya"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jio-gst-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2929,6 +3217,15 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Debit Cards",
   "title": "JioGST Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jio-mall-cashback-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "545cfa54ebfbad90.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jio-mall-cashback-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Jio World Drive Mall \u2013 Get 10% cashback, up to Rs 4,000"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/jiomart-offer": {
   "baseline": true,
@@ -2966,6 +3263,15 @@
   "page_type": "Debit Cards",
   "title": "Khaugalideals"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/klook-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bd2c684f21cfea18.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/klook-discount-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "KLOOK Discount Offer - Get Up to 70%"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/lakme": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2993,6 +3299,33 @@
   "page_type": "Debit Cards",
   "title": "Letscomply Service Offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/magzter-card-offer-new": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0df93b8a1feece7b.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/magzter-card-offer-new",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get 3 month Gold Subscription for \u20b999"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/mainland-china-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5f7d840c97862c89.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/mainland-china-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Mainland China - ICICI Bank Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/maxfashion-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "74bb36fc02941dee.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/maxfashion-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Maxfashion offer - Get 5% cashback"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/mcdonalds-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3010,6 +3343,24 @@
   "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "MakeMyTrip App Offer - 5% Cashback"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/musafir-holiday-package-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f0c197501f4c4867.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/musafir-holiday-package-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Musafir Holiday Package Offers - 5% Off"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/my-taxi-india-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "aebeeff945b2c12b.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/my-taxi-india-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "My Taxi India Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/myles-car-discount-offer": {
   "baseline": true,
@@ -3030,11 +3381,20 @@
   "title": "Myles Cars discount offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/myntra-fashion-sale-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "9d4e4e3ec98c7149.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/myntra-fashion-sale-offer",
-  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Myntra Offer - Get 10% instant discount"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/myntra-instant-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ca85798ad503f45d.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/myntra-instant-discount-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Myntra Offer - Get 10% instant discount"
  },
@@ -3046,6 +3406,15 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Debit Cards",
   "title": "Nearbuy Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/oberoi-mall-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8ec6655a9ff32e87.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/oberoi-mall-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Oberoi Mall: 10% cashback offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/oh-calcutta-offer": {
   "baseline": false,
@@ -3111,11 +3480,11 @@
   "title": "Get a flat Rs.150 instant discount at Pharmeasy"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/pharmeasy-offer-icici": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "d83d6288217520f1.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/pharmeasy-offer-icici",
-  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Flat Rs.150 instant discount on Pharmeasy"
  },
@@ -3174,11 +3543,11 @@
   "title": "Redmi Y3 offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/redmorph-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "033634f091ee0b61.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/redmorph-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Get 45% off* on Redmorph app and secure your phone"
  },
@@ -3245,6 +3614,15 @@
   "page_type": "Debit Cards",
   "title": "AceYourSpends Offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/squats-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d626f62fe29b1aea.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/squats-discount-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get 10% discount at Squats!"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/sterling-holiday-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3308,6 +3686,15 @@
   "page_type": "Debit Cards",
   "title": "Tara Jewellers"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/tata-teleservices-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "31bbbd7412251337.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/tata-teleservices-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "TATA Offer - Get Free router and managed services"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/tatasky-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3318,11 +3705,11 @@
   "title": "TataSky Offer"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/tbz": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "9b116473b704b3a1.json",
   "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/tbz",
-  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "TBZ Offer"
  },
@@ -3335,6 +3722,24 @@
   "page_type": "Debit Cards",
   "title": "Get up to Rs 5,000 cashback, at TBZ"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/thailand-bonanza-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2907e54518bc6c52.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/thailand-bonanza-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Thailand Bonanza Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ticket-new-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "24774b49fd5e0dc4.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/ticket-new-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get flat Rs. 75 off at TicketNew.com"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/timios-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3344,6 +3749,15 @@
   "page_type": "Debit Cards",
   "title": "Get 15% discount on Timios offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/titan-cashback-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f8f0282a278a2a8c.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/titan-cashback-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Titan Online discount offer"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/top-spender-win": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3352,6 +3766,15 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Debit Cards",
   "title": "End of Season Sale Engagement Campaign"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/travel-delights": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "24e4285373d70f9b.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/travel-delights",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Travel Delights"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/travel-easy-offer": {
   "baseline": true,
@@ -3370,6 +3793,33 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Debit Cards",
   "title": "Travelfest Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/travelyaari-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0cfe05b556efa2f3.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/travelyaari-discount-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Travel Yaari Coupon Code - Get Rs.300 Off"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/urban-company-painting-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8113f8d6a3089aeb.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/urban-company-painting-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get Rs.1000 off by Urban Company Painting"
+ },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/vaango-discount-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6ae3bc0bb37b529a.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/vaango-discount-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get 20% Discount on your Bill - Vaango"
  },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/vlcc-offer": {
   "baseline": true,
@@ -3434,6 +3884,15 @@
   "page_type": "Debit Cards",
   "title": "Yatra Anniversary Sale Offer"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/yatra-cashback-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7588490c4817aaf0.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/yatra-cashback-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get up to 45% off at Yatra"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/yatra-discount-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3443,6 +3902,15 @@
   "page_type": "Debit Cards",
   "title": "Yatra Offer - Get flat Rs. 1,000 off"
  },
+ "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/yatra-international-flight-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "89a326c387af0753.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/yatra-international-flight-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Save upto Rs 2500 at Yatra.com"
+ },
  "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/zoom-car-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3451,6 +3919,15 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Debit Cards",
   "title": "Get 20% off on Car Rentals"
+ },
+ "https://www.icici.bank.in/offers/debit-card/5000cashbackoffer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "aa5b2a603df4f962.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/5000cashbackoffer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Festive Delights"
  },
  "https://www.icici.bank.in/offers/debit-card/agoda-offer-cc": {
   "baseline": true,
@@ -3497,6 +3974,15 @@
   "page_type": "Debit Cards",
   "title": "Bill Pay Offer"
  },
+ "https://www.icici.bank.in/offers/debit-card/bluestone": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "910335716eb0155a.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/bluestone",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Bluestone Offer"
+ },
  "https://www.icici.bank.in/offers/debit-card/bms-blockbustermovies-offer": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -3524,6 +4010,15 @@
   "page_type": "Debit Cards",
   "title": "Olympics Campaign Offer"
  },
+ "https://www.icici.bank.in/offers/debit-card/bus-travel-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "50120e5ebdadfa4b.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/bus-travel-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Bus Travel Offer"
+ },
  "https://www.icici.bank.in/offers/debit-card/cash-back-on-international-trip-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3543,11 +4038,11 @@
   "title": "Use ICICI Bank Debit Card and Get Rs 150 Cash Back"
  },
  "https://www.icici.bank.in/offers/debit-card/daily-top-spender-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "8307fb10842d493c.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/daily-top-spender-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Debit Card Offer \u2013 Top 3 spenders get a free Kindle"
  },
@@ -3578,6 +4073,15 @@
   "page_type": "Debit Cards",
   "title": "Jabong Additional 10% Off"
  },
+ "https://www.icici.bank.in/offers/debit-card/debit-card-atm-pin-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5dc0f73aad55e019.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/debit-card-atm-pin-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Debit Card ATM PIN Offer"
+ },
  "https://www.icici.bank.in/offers/debit-card/debit-card-cashback-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3595,6 +4099,15 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Debit Cards",
   "title": "Generate Debit Card PIN of Your Choice Shop and get a BookMyShow Voucher"
+ },
+ "https://www.icici.bank.in/offers/debit-card/diya-mobile-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "19bb72412446dbb1.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/diya-mobile-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Diya-Gili Apparel Offer"
  },
  "https://www.icici.bank.in/offers/debit-card/ebay-5x-payback-point-offer": {
   "baseline": false,
@@ -3650,6 +4163,15 @@
   "page_type": "Debit Cards",
   "title": "Debit Card Offer - Rs 250 Dominos Coupon"
  },
+ "https://www.icici.bank.in/offers/debit-card/fortune-hotel": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "39d8579c9c335ed2.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/fortune-hotel",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Fortune Hotel Offer"
+ },
  "https://www.icici.bank.in/offers/debit-card/fourfountainsspa": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3658,6 +4180,24 @@
   "last_checked_at": "2026-12-20T20:41:44.632321Z",
   "page_type": "Debit Cards",
   "title": "Four Fountains Spa Offer"
+ },
+ "https://www.icici.bank.in/offers/debit-card/get-cashback-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6a0d058f0b7ffdc2.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/get-cashback-debit-card",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Debit Card Offers - 10% Cashback"
+ },
+ "https://www.icici.bank.in/offers/debit-card/goibibo-hotel-dc-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a06c7158e7de9a7d.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/goibibo-hotel-dc-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Goibibo Offer - Rs.1000 GoCash for MasterCard Business Debit/Credit Card Holders"
  },
  "https://www.icici.bank.in/offers/debit-card/homepod-offer": {
   "baseline": true,
@@ -3677,6 +4217,24 @@
   "page_type": "Debit Cards",
   "title": "HPCL 'Touch & pay' Offer"
  },
+ "https://www.icici.bank.in/offers/debit-card/inox-movies-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ab3444e92722e65b.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/inox-movies-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Inox Buy 1 Get 1 Free Movie Ticket Offer"
+ },
+ "https://www.icici.bank.in/offers/debit-card/international-debit-card-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ce1d4402030c9302.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/international-debit-card-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "International Debit Card Offer"
+ },
  "https://www.icici.bank.in/offers/debit-card/international-ecom-campaign-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3687,13 +4245,40 @@
   "title": "International E-com Campaign Offer"
  },
  "https://www.icici.bank.in/offers/debit-card/international-spenders-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "595af0d71b46cf25.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/international-spenders-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "International Holiday can get you Mega Prizes"
+ },
+ "https://www.icici.bank.in/offers/debit-card/irctc-cashback-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f12dc0634a38302a.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/irctc-cashback-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Get flat Rs. 50 cashback on Train Tickets"
+ },
+ "https://www.icici.bank.in/offers/debit-card/irctc-diwali-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9c6580c888c859d4.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/irctc-diwali-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "IRCTC Diwali offer"
+ },
+ "https://www.icici.bank.in/offers/debit-card/killer-merchandise-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8544e0bc10eb7534.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/killer-merchandise-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Killer Merchandise Offer - Get Accessories Free*"
  },
  "https://www.icici.bank.in/offers/debit-card/killer-watch-offer": {
   "baseline": true,
@@ -3730,6 +4315,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Debit Cards",
   "title": "Mom and Me Offer"
+ },
+ "https://www.icici.bank.in/offers/debit-card/movida-ebay": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "680af5c4c1395223.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/movida-ebay",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Movida eBay India Offer"
  },
  "https://www.icici.bank.in/offers/debit-card/movida-offer": {
   "baseline": true,
@@ -3776,6 +4370,24 @@
   "page_type": "Debit Cards",
   "title": "Debit Card Offer - Free Obi Mobile"
  },
+ "https://www.icici.bank.in/offers/debit-card/one-plus-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c8fb405622cb0ee2.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/one-plus-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "OnePlus 7 EMI offer \u2013 Get up to Rs 2,000 off"
+ },
+ "https://www.icici.bank.in/offers/debit-card/panasonic-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "add621f95fbf5152.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/panasonic-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Panasonic offer \u2013 Get 15% cashback"
+ },
  "https://www.icici.bank.in/offers/debit-card/paypal-shop-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3784,6 +4396,15 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Debit Cards",
   "title": "Fabulous International Offers"
+ },
+ "https://www.icici.bank.in/offers/debit-card/payumoney-discount": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b840f10e80f99eb8.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/payumoney-discount",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "PayUMoney Movies Discount Offer"
  },
  "https://www.icici.bank.in/offers/debit-card/printvenue": {
   "baseline": true,
@@ -3794,14 +4415,32 @@
   "page_type": "Debit Cards",
   "title": "Printvenue offer"
  },
- "https://www.icici.bank.in/offers/debit-card/radisson-blue": {
+ "https://www.icici.bank.in/offers/debit-card/radisson": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "71a3b5040af34ece.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/radisson",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Radisson Offer"
+ },
+ "https://www.icici.bank.in/offers/debit-card/radisson-blue": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "7bc214a290b3d4e2.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/radisson-blue",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Radisson Blu offer"
+ },
+ "https://www.icici.bank.in/offers/debit-card/reliance-digital-cashback-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "60a8b7eca12994ae.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/reliance-digital-cashback-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Reliance Digital Offer - Get Rs.4500 instant discount"
  },
  "https://www.icici.bank.in/offers/debit-card/samsung-carnival-offer": {
   "baseline": true,
@@ -3821,6 +4460,24 @@
   "page_type": "Debit Cards",
   "title": "Win Samsung LED TV offer"
  },
+ "https://www.icici.bank.in/offers/debit-card/season-sale-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b8e4d0adf315a50d.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/season-sale-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "End of Season Sale Offer"
+ },
+ "https://www.icici.bank.in/offers/debit-card/seniorshelf-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9fa0c0d816be3034.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/seniorshelf-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Senior Shelf Offer"
+ },
  "https://www.icici.bank.in/offers/debit-card/shopclues-cashback-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3829,6 +4486,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Debit Cards",
   "title": "Shopclues Cashback Offer"
+ },
+ "https://www.icici.bank.in/offers/debit-card/shopclues-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fe84bdf173f0dca7.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/shopclues-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Shopclues offer"
  },
  "https://www.icici.bank.in/offers/debit-card/sony-debit-card-emi-offer": {
   "baseline": true,
@@ -3858,11 +4524,11 @@
   "title": "Sulekha.com Offer"
  },
  "https://www.icici.bank.in/offers/debit-card/tambulya-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "2ba0d41eede89ee5.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/tambulya-offer",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Tambulya Offer"
  },
@@ -3875,12 +4541,30 @@
   "page_type": "Debit Cards",
   "title": "Thomascook Vacation Offer"
  },
- "https://www.icici.bank.in/offers/debit-card/twitter-ads-campaign-offer": {
+ "https://www.icici.bank.in/offers/debit-card/thyrocare-wellness-offer": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d4e02d3b1e74a4bd.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/thyrocare-wellness-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Thyrocare Offer"
+ },
+ "https://www.icici.bank.in/offers/debit-card/top-spender-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ccdd6bb2961b3fac.json",
+  "final_url": "https://www.icici.bank.in/offers/debit-card/top-spender-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Top Spenders Offer - Win a Samsung LED TV"
+ },
+ "https://www.icici.bank.in/offers/debit-card/twitter-ads-campaign-offer": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "b060ed7e83ad4340.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/twitter-ads-campaign-offer",
-  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Twitter ads campaign Offer"
  },
@@ -3921,11 +4605,11 @@
   "title": "Get 25% off on Zoho Books Subscription Plans"
  },
  "https://www.icici.bank.in/offers/debit-card/zomato-discount-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "4e8adb8b6bd7d646.json",
   "final_url": "https://www.icici.bank.in/offers/debit-card/zomato-discount-offer",
-  "last_checked_at": "2026-12-20T20:41:44.632321Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Debit Cards",
   "title": "Zomato Offer & Deal - 20% Off"
  },
@@ -5099,6 +5783,15 @@
   "page_type": "Offers",
   "title": "Save up to Rs 1,000 on Myntra"
  },
+ "https://www.icici.bank.in/offers/savings-account/fathers-day-campaign": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a68f8dad51873b3f.json",
+  "final_url": "https://www.icici.bank.in/offers/savings-account/fathers-day-campaign",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Savings Account",
+  "title": "Know the type of father you are!"
+ },
  "https://www.icici.bank.in/offers/senior-club-saving-acc/bookmyshow-offer": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -5404,6 +6097,15 @@
   "last_checked_at": "2026-12-21T23:47:29.379054Z",
   "page_type": "Offers",
   "title": "Goibibo Travel Mondays Offer"
+ },
+ "https://www.icici.bank.in/offers/travel/load-travelcard-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d99829b770f0e691.json",
+  "final_url": "https://www.icici.bank.in/offers/travel/load-travelcard-offer",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Load $1,000 and get Rs 1,000"
  },
  "https://www.icici.bank.in/offers/travel/swisse-offer": {
   "baseline": true,
@@ -5828,6 +6530,15 @@
   "page_type": "Savings Account",
   "title": "Change Communication Address for Bank Account | ICICI Bank"
  },
+ "https://www.icici.bank.in/personal-banking/accounts/savings-account/address-change-request-tnc": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "704c24818de57e35.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/address-change-request-tnc",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Savings Account",
+  "title": "Address Change Request Terms and Conditions"
+ },
  "https://www.icici.bank.in/personal-banking/accounts/savings-account/basic-savings-bank-deposit-account": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -5838,13 +6549,40 @@
   "title": "Basic Savings Bank Deposit Account | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/accounts/savings-account/cashwithdrawl-non-iciciatm-query": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "b2d32fe23cce2dc0.json",
   "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/cashwithdrawl-non-iciciatm-query",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Savings Account",
   "title": "Query Regarding Cash Withdrawal from Non-ICICI Bank ATM"
+ },
+ "https://www.icici.bank.in/personal-banking/accounts/savings-account/cheque-book-request-nr": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "57f9184a5b9d899d.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/cheque-book-request-nr",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Savings Account",
+  "title": "Cheque Book Request Not Received"
+ },
+ "https://www.icici.bank.in/personal-banking/accounts/savings-account/cheque-book-request-tnc": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e56ff3084fd88091.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/cheque-book-request-tnc",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Savings Account",
+  "title": "ICICI Bank Cheque Book Request: Online & Offline Process Guide"
+ },
+ "https://www.icici.bank.in/personal-banking/accounts/savings-account/cheque-status-inquiry": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f33c2405612519d5.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/cheque-status-inquiry",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Savings Account",
+  "title": "ICICI Bank Cheque Status Inquiry | Cheque Number Tracking"
  },
  "https://www.icici.bank.in/personal-banking/accounts/savings-account/dbt-consent-tnc": {
   "baseline": true,
@@ -5874,13 +6612,22 @@
   "title": "HUF Savings Account \u2013 Benefits, Tax Savings & Apply Online"
  },
  "https://www.icici.bank.in/personal-banking/accounts/savings-account/insurance-cover": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "f6ae97d795255ecc.json",
   "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/insurance-cover",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Savings Account",
   "title": "Insurance Benefits with ICICI Bank Savings Account"
+ },
+ "https://www.icici.bank.in/personal-banking/accounts/savings-account/large-value-cash-transactions-tnc": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "dcc0509e11957165.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/large-value-cash-transactions-tnc",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Savings Account",
+  "title": "Large value cash transactions - ICICI BANK"
  },
  "https://www.icici.bank.in/personal-banking/accounts/savings-account/pension-savings-account": {
   "baseline": true,
@@ -5891,6 +6638,15 @@
   "page_type": "Savings Account",
   "title": "Pension Savings Account from ICICI Bank - Secure Your Retirement"
  },
+ "https://www.icici.bank.in/personal-banking/accounts/savings-account/redispatch-refund-cheque-request": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0c60b23a11f0fb56.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/redispatch-refund-cheque-request",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Savings Account",
+  "title": "Request for re-dispatch of refund cheque"
+ },
  "https://www.icici.bank.in/personal-banking/accounts/savings-account/req-add-dele-of-joint-holder-np": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -5899,6 +6655,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Savings Account",
   "title": "Request for Addition or Deletion of Joint Holder(s) not processed"
+ },
+ "https://www.icici.bank.in/personal-banking/accounts/savings-account/senior-citizens": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6c6b239e68564501.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/senior-citizens",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Savings Account",
+  "title": "Senior Citizen Account - Open Senior Citizen Savings Bank Account at ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/accounts/savings-account/senior-citizens/door-step-banking": {
   "baseline": false,
@@ -6215,6 +6980,51 @@
   "page_type": "Credit Cards",
   "title": "Credit Card International Transaction Fees & Charges | ICICI Bank"
  },
+ "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-3d-secure": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "da9f455452b28880.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-3d-secure",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Add a 3D Secure Layer to Your Debit Card Payments | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-online-security": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "025218f874d517da.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-online-security",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Online Security - ICICI Bank Debit Card"
+ },
+ "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-using-iver": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f94260e0ccf3ad2d.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-using-iver",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Pay on Call Using IVR | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/cards/debit-card/generate-atm-debit-card-pin": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "44ac75997b8f340f.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/generate-atm-debit-card-pin",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "How to Generate ICICI Bank ATM or Debit Card PIN Online"
+ },
+ "https://www.icici.bank.in/personal-banking/cards/debit-card/sapphiro": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "36d6963395831322.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/sapphiro",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Sapphiro Debit Cards | Apply Online for Sapphiro Debit Cards"
+ },
  "https://www.icici.bank.in/personal-banking/cards/debit-cards-emv-chip-card": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -6301,7 +7111,7 @@
   "consecutive_failures": 0,
   "file": "cb52cd0f4cf32c48.json",
   "final_url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
-  "last_checked_at": "2026-12-21T23:47:29.379054Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "FD Rates",
   "title": "FD Interest Rates - Check Latest Fixed Deposit Rates | ICICI Bank"
  },
@@ -6331,6 +7141,24 @@
   "last_checked_at": "2026-12-21T23:47:29.379054Z",
   "page_type": "FD / Deposits",
   "title": "ICICI Bank Tax Saver FD - Secure Investment with Tax Benefits"
+ },
+ "https://www.icici.bank.in/personal-banking/deposits/iwish": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c1cb8358b0fde9d5.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/deposits/iwish",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "FD / Deposits",
+  "title": "iWish Goal Based Savings - Open Goal Based Savings Account"
+ },
+ "https://www.icici.bank.in/personal-banking/deposits/iwish/interest-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e125367faa793682.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/deposits/iwish/interest-rates",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "FD / Deposits",
+  "title": "ICICI Bank iWish Flexible RD Interest Rates \u2013 RD Savings Plan"
  },
  "https://www.icici.bank.in/personal-banking/deposits/recurring-deposits": {
   "baseline": true,
@@ -6494,6 +7322,24 @@
   "page_type": "Car / Auto Loan",
   "title": "100% digital Two-wheeler Loans | ICICI Bank | iMobile app"
  },
+ "https://www.icici.bank.in/personal-banking/iplay/features-benefits-upgrading-expressions-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c94fb16f2baae9dd.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/iplay/features-benefits-upgrading-expressions-debit-card",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "Features and Benefits on Upgrading to ICICI Bank Expressions Debit Card"
+ },
+ "https://www.icici.bank.in/personal-banking/iplay/how-to-avail-your-icici-bank-expression-debit-card-expression-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3648e9bef4593554.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/iplay/how-to-avail-your-icici-bank-expression-debit-card-expression-debit-card",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "How to avail your ICICI Bank Expression Debit Card"
+ },
  "https://www.icici.bank.in/personal-banking/iplay/manage-your-debit-card-imobile": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -6539,6 +7385,15 @@
   "page_type": "Accounts (other)",
   "title": "iMobile:How to Open PPF Account"
  },
+ "https://www.icici.bank.in/personal-banking/iplay/reload-your-icici-bank-forex-prepaid-card-using-icici-bank-imobile-pay-app": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f2dfa594cd561799.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/iplay/reload-your-icici-bank-forex-prepaid-card-using-icici-bank-imobile-pay-app",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Reload your ICICI Bank Forex Prepaid Card using ICICI Bank iMobile app"
+ },
  "https://www.icici.bank.in/personal-banking/iplay/show-to-upgrade-your-icici-bank-credit-card-credit-card-upgrade": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -6556,6 +7411,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Credit Cards",
   "title": "Design your own card - Upgrade to ICICI Bank Expressions Credit Card"
+ },
+ "https://www.icici.bank.in/personal-banking/iplay/upgrade-your-debit-card-in-few-easy-steps": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3a70014d88d6d88c.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/iplay/upgrade-your-debit-card-in-few-easy-steps",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Debit Cards",
+  "title": "How to upgrade your ICICI Bank Debit Card"
  },
  "https://www.icici.bank.in/personal-banking/loans": {
   "baseline": true,
@@ -6585,13 +7449,22 @@
   "title": "Apply for Pre-Approved Car Loan Online | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/car-loan/eligibility-criteria": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "979d489456429fc2.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/car-loan/eligibility-criteria",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Car / Auto Loan",
   "title": "Check Eligibility Criteria for Car Loan | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/car-loan/existing-customers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c8920f36c5dff8c3.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/car-loan/existing-customers",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Car / Auto Loan",
+  "title": "Apply for a Loan Against Your Car Online | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/car-loan/interest-rate": {
   "baseline": true,
@@ -6665,6 +7538,15 @@
   "page_type": "Education Loan",
   "title": "Useful info & customer guidance - Education Loan | ICICI Bank"
  },
+ "https://www.icici.bank.in/personal-banking/loans/education-loan/important-notice": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "70d7ca57dd8d142a.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/education-loan/important-notice",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Education Loan",
+  "title": "Important notices for Education Loan | ICICI Bank"
+ },
  "https://www.icici.bank.in/personal-banking/loans/education-loan/interest-rates": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -6728,6 +7610,15 @@
   "page_type": "Home Loan",
   "title": "Home Loan Interest Rates (Dec 2026) Starting at 8.50%* p.a | ICICI Bank"
  },
+ "https://www.icici.bank.in/personal-banking/loans/home-loan/land-loan/confirming-construction-of-house": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "db6da3af235c3ed0.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/land-loan/confirming-construction-of-house",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Home Loan",
+  "title": "Confirming Construction of the House | ICICI Bank"
+ },
  "https://www.icici.bank.in/personal-banking/loans/home-loan/lease-rental-discounting": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -6736,6 +7627,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Home Loan",
   "title": "Lease Rental Discounting (LRD) - Get Loan Against Rental Property | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/home-loan/loan-against-property/interest-rates": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c6e542059d33fe59.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/loan-against-property/interest-rates",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Home Loan",
+  "title": "Loan against Property Interest Rate - Mortgage Loan Interest Rates | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/home-loan/loan-against-property/required-documents": {
   "baseline": true,
@@ -6781,6 +7681,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Home Loan",
   "title": "Home Loan Repayment Options in India"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/home-loan/ri-disbursement-documents": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8df49c3984ff9807.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/ri-disbursement-documents",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Home Loan",
+  "title": "ICICI Bank Home Loan ReDisbursement Documents | Hassle-Free Process"
  },
  "https://www.icici.bank.in/personal-banking/loans/home-loan/service-charges": {
   "baseline": true,
@@ -6845,6 +7754,15 @@
   "page_type": "Loan Against Property / Securities",
   "title": "Loan Against Mutual Funds \u2013 LAMF Interest Rates and Eligibility"
  },
+ "https://www.icici.bank.in/personal-banking/loans/loan-against-securities/sanctioning": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3c8ff57112a9986f.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/loan-against-securities/sanctioning",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "Loan Against Securities | Loan Sanctioning| Bank Loan | Loan Bank | Security Bank Loans | ICICI Bank"
+ },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/1-lakh-personal-loan": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -6862,6 +7780,15 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Personal Loan",
   "title": "\u20b910 Lakh Loan - Apply for \u20b910 Lakh Personal Loan Online | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/personal-loan/12-lakh-personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "db1b07dc8955cf25.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/12-lakh-personal-loan",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Personal Loan",
+  "title": "\u20b912Lakh Loan - Apply for \u20b912 Lakh Personal Loan Online | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/2-lakh-personal-loan": {
   "baseline": false,
@@ -6900,11 +7827,11 @@
   "title": "\u20b950Lakh Loan - Apply for \u20b950 Lakh Personal Loan Online | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/60000-personal-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "51aa2e51c5147d5b.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/60000-personal-loan",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Personal Loan",
   "title": "\u20b960,000 Loan - Apply for \u20b960,000 Personal Loan Online | ICICI Bank"
  },
@@ -6926,6 +7853,15 @@
   "page_type": "Personal Loan",
   "title": "\u20b970,000 Loan - Apply for \u20b960,000 Personal Loan Online | ICICI Bank"
  },
+ "https://www.icici.bank.in/personal-banking/loans/personal-loan/application-process": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "15a536e5301c8b2d.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/application-process",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Personal Loan",
+  "title": "Personal Loan Application Process: Apply Online | ICICI Bank"
+ },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/business-instalment-loan": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -6944,6 +7880,15 @@
   "page_type": "Personal Loan",
   "title": "Apply for a Instant Personal Loan in Coimbatore | ICICI Bank"
  },
+ "https://www.icici.bank.in/personal-banking/loans/personal-loan/delhi": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "53567886bcf9505f.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/delhi",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Personal Loan",
+  "title": "Apply for a Instant Personal Loan in Delhi | ICICI Bank"
+ },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/documentation": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -6952,6 +7897,24 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Personal Loan",
   "title": "Documents Required for Personal Loan in India | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/personal-loan/eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "40aa62a59856fcd0.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/eligibility",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Personal Loan",
+  "title": "Personal Loan Eligibility Calculator: Check Eligibility Online | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/personal-loan/marriage-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "af3f18f64f22929d.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/marriage-loans",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Personal Loan",
+  "title": "Marriage Loan - Apply for a Wedding Loan in India | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/online-courses": {
   "baseline": true,
@@ -6979,6 +7942,24 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Personal Loan",
   "title": "Personal Loan Balance Transfer @ 10.85% - Lower Your Monthly EMI"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-for-medical-emergency": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e3b9e0b7bac978a7.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-for-medical-emergency",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Personal Loan",
+  "title": "Personal Medical Loan - Apply Personal Loan for Medical Emergency | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-for-rs-40000-salary": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "218d4098a3f5b716.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-for-rs-40000-salary",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Personal Loan",
+  "title": "Personal Loan for \u20b940,000 salary"
  },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-for-self-employed": {
   "baseline": false,
@@ -7012,7 +7993,7 @@
   "consecutive_failures": 0,
   "file": "de102b6116fa66f4.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-interest-rates",
-  "last_checked_at": "2026-12-21T23:47:29.379054Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Personal Loan",
   "title": "Personal Loan Interest Rate (Dec'26) - Starts @ 10.25% | ICICI Bank"
  },
@@ -7042,6 +8023,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Personal Loan",
   "title": "Personal Loans Processing Fee and Services Charges | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/personal-loan/surat": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bfabf38a9ace8585.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/surat",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Personal Loan",
+  "title": "Personal Loan in surat"
  },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/travel-loan": {
   "baseline": true,
@@ -7087,6 +8077,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Car / Auto Loan",
   "title": "Two Wheeler Loan | ICICI Bank Loans"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/two-wheeler-loan/documents-required": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "343fc78d7d30a68c.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/two-wheeler-loan/documents-required",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Car / Auto Loan",
+  "title": "Documents Required for Two-wheeler Loan 2026 | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/two-wheeler-loan/ev-bike-loan": {
   "baseline": true,
@@ -7168,6 +8167,15 @@
   "last_checked_at": "2026-12-20T06:08:43.897229Z",
   "page_type": "Forex / Remittance",
   "title": "iMobile : Fast & Secure UPI Payments App by ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/rural/agritraders/loan-against-warehouse/document": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "08497a8f7a4f1383.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/rural/agritraders/loan-against-warehouse/document",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "Documents required for Loan against Warehouse Receipt - Rural Banking"
  },
  "https://www.icici.bank.in/personal-banking/rural/agritraders/working-capital-loan/document": {
   "baseline": true,
@@ -7251,11 +8259,11 @@
   "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
  },
  "https://www.icici.bank.in/rural/agritraders/loan-against-warehouse/review": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "6884eb5fcff66219.json",
   "final_url": "https://www.icici.bank.in/",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Loan Against Property / Securities",
   "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
  },
@@ -7314,11 +8322,11 @@
   "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
  },
  "https://www.icici.bank.in/rural/agritraders/working-capital-loan/test": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "d578681a1291a9fe.json",
   "final_url": "https://www.icici.bank.in/",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Business / MSME Loan",
   "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
  },

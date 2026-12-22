@@ -241,6 +241,15 @@
   "page_type": "Car / Auto Loan",
   "title": "Radware Block Page"
  },
+ "https://www.federal.bank.in/cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "219065da50f86f82.json",
+  "final_url": "https://www.federal.bank.in/cards",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Cards (other)",
+  "title": "Radware Page"
+ },
  "https://www.federal.bank.in/celesta-credit-card": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -527,13 +536,13 @@
   "title": "Radware Block Page"
  },
  "https://www.federal.bank.in/credit-cards": {
-  "baseline": false,
+  "baseline": true,
   "consecutive_failures": 0,
   "file": "a599f7524bc04232.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=3160bfaa-b68c-4280-ba72-d6889082b25f&ssb=52044383575&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcredit-cards&ssi=08c616aa-e42i-4ae1-a465-0c9d51212a44&ssk=botmanager_support@radware.com&ssm=97880111479252703101394812101981&ssn=ce40015cc969d16e2d87fe064dbf29d11a7cf24c3dcb-ddd1-4f84-9c941e&sso=175106d0-0f0c94a3ca04f864fe841e85bb5f8a824bfe7a242cdb5606&ssp=55558764061797632325179761830121713&ssq=67486836421148019162164211739302467640041&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBmMjRjM2RjYi1kZGQxLTRmODQtOTZkMC0wZjBjOTRhM2NhMDQxLTE3OTc2NjQyMTE1ODUwLTAwMWQ3Nzk1ZjYwYmYxN2RlYjAxMCIsInV6bXgiOiI3ZmMwMDAwZTdhMTFlNy04NzkyLTRkODMtODBjYS0xNmM2YzFlYTAxMzExLTE3OTc2NjQyMTE1ODUwLTAxMmEzNzJmMDY5YmJjZGZjYzMxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/credit-cards",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Credit Cards",
-  "title": "Radware Block Page"
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/credit-cards-cvp-terms-and-conditions": {
   "baseline": true,
@@ -649,13 +658,13 @@
   "page_type": "FD / Deposits"
  },
  "https://www.federal.bank.in/deposit-rate": {
-  "baseline": false,
+  "baseline": true,
   "consecutive_failures": 0,
   "file": "c9a746475e659c85.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=5a998e54-3ad0-4530-9065-525ef5b61b8b&ssb=30330338078&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fdeposit-rate&ssi=755204e6-e42i-4c64-955d-80874e04d2db&ssk=botmanager_support@radware.com&ssm=84593975831451365101068314157550&ssn=43bde964562ad8954f7b6e129ae3fee85b72a6036157-fdba-48e7-8a39ed&sso=b7180d70-ad70f16ff12fc26361c42c87250e3a414a668ca415958c4a&ssp=40704672131797687099179762406461625&ssq=42749706405785464023464057475893450761257&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZjI3MTM5ZmUtNzRmZi00NjkwLWE4YTAtODQ5OTk1MmYzNjcwMS0xNzk3NjY0MDU3MTYxMC0wMTIyMmNkNDc5MjExYzgzOGRjMTAiLCJfX3V6bWYiOiI3ZjkwMDBhNjAzNjE1Ny1mZGJhLTQ4ZTctOGQ3MC1hZDcwZjE2ZmYxMmYxLTE3OTc2NjQwNTcxNjEwLTAwMTQ2ZmJjNGZhN2MwNDcyYTYxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/deposit-rate",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "FD Rates",
-  "title": "Radware Block Page"
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/deposits": {
   "baseline": true,
@@ -689,9 +698,9 @@
   "consecutive_failures": 0,
   "file": "7935b36a7aab1cd1.json",
   "final_url": "https://www.federal.bank.in/digital-personal-loans",
-  "last_checked_at": "2026-12-21T23:47:29.379054Z",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Personal Loan",
-  "title": "Digital Personal Loans"
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/digital-personal-loans-vs-traditional-bank-loans": {
   "baseline": true,
@@ -1184,6 +1193,15 @@
   "final_url": "https://validate.perfdrive.com/?ssa=5c239d02-0b3e-40fb-8980-5a95e60d19ee&ssb=24405339352&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fgold-loan-rate-per-gram&ssi=65bd01a7-e42i-4347-b565-c2338e666fd8&ssk=botmanager_support@radware.com&ssm=20078775198337379106867723821120&ssn=36796018ec218e604315110ff6afad1d9a87f31a2666-37a5-4402-a50b46&sso=df8f554b-35c596bf25e76c81f85c3b51efcdd5807a0634052d3295dc&ssp=73682633201797468249179747379737979&ssq=81155527905871253202179058226894567756575&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZDBlNGQzZjItZmY5YS00YWFmLTg0OWMtM2NmZTlhMzY0MzkyMS0xNzk3NDc5MDU4NzYwMC0wMTI3NDZiZTRhMmI0MWYyYzU0MTAiLCJfX3V6bWYiOiI3ZjkwMDBmMzFhMjY2Ni0zN2E1LTQ0MDItYTU0Yi0zNWM1OTZiZjI1ZTcxLTE3OTc0NzkwNTg3NjAwLTAwMWYwZWI5YTJhYjI5NDRiYjUxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Loans (other)"
+ },
+ "https://www.federal.bank.in/gold-loans": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "040979a88c35fffb.json",
+  "final_url": "https://www.federal.bank.in/gold-loans",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "page_type": "Gold Loan",
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/hdfc-ergo-general-insurance": {
   "baseline": true,
@@ -1913,13 +1931,13 @@
   "title": "Radware Block Page"
  },
  "https://www.federal.bank.in/rupay-credit-card-upi": {
-  "baseline": false,
+  "baseline": true,
   "consecutive_failures": 0,
   "file": "34883e5489d26ad7.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=82a50734-ce64-4e40-8481-c037c7c2e7f6&ssb=18898331862&ssc=https%3A%2F%2Fwww.federal.bank.in%2Frupay-credit-card-upi&ssi=ce41347b-e42i-4b30-b481-3d1d5b400b7d&ssk=botmanager_support@radware.com&ssm=52725950143913266107658759070159&ssn=4a87c1cf26cc75d9c7c6808db3570986c7299377b924-f24b-4980-bef01b&sso=077cfbd3-22969014d1fdbd21442a3d369fe6ea4eed23aa5e2a01ec12&ssp=09377044631797623413179761404571168&ssq=30577606423166799223264231980559936739673&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZDBhN2EyOTUtZGRjZC00MTE1LWFlOWUtNTY5MzgzYzRhNWI2MS0xNzk3NjY0MjMxNjgxMC0wMTIxYWI3YjQ4MzU2MTQxZDhkMTAiLCJfX3V6bWYiOiI3ZjkwMDA5Mzc3YjkyNC1mMjRiLTQ5ODAtYmJkMy0yMjk2OTAxNGQxZmQxLTE3OTc2NjQyMzE2ODEwLTAwMTFkZTY0OTJkMjA2ZDI4MDUxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/rupay-credit-card-upi",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Credit Cards",
-  "title": "Radware Block Page"
+  "title": "RuPay Credit Card UPI"
  },
  "https://www.federal.bank.in/rupay-jcb-campaign": {
   "baseline": true,
@@ -2062,13 +2080,13 @@
   "title": "Radware Block Page"
  },
  "https://www.federal.bank.in/savings-rate": {
-  "baseline": false,
+  "baseline": true,
   "consecutive_failures": 0,
   "file": "641820b12a95acee.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=f2bf492a-73e5-4c11-8ce2-90553eee2ea3&ssb=63461375119&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fsavings-rate&ssi=35f15367-e42i-4fb7-aa32-7061acb06ac3&ssk=botmanager_support@radware.com&ssm=60893200537630814100426471899789&ssn=eed689da7ae6dee9f5a5f15c7f8ee98a9148aabb6746-daea-431d-9c26b2&sso=f0283e16-4a2fdfe7790a9a37030474441ee3fd699033a744f691d57f&ssp=45921522711797660719179766152684638&ssq=63455506405917785232364059957727641703055&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBhYWJiNjc0Ni1kYWVhLTQzMWQtOWUxNi00YTJmZGZlNzc5MGExLTE3OTc2NjQwNTkyMTkwLTAwMTE0YmVkMjQ5NDcxMTIxYzQxMCIsInV6bXgiOiI3ZmMwMDAzNWZhM2NiNi05ZTBhLTRjNTktYjhjMS1mOTE4M2ZiZTVhMDYxLTE3OTc2NjQwNTkyMTkwLTAxMmNiOGFhNmE4ZmZhMTQ2ZDcxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/savings-rate",
+  "last_checked_at": "2026-12-22T22:23:28.212187Z",
   "page_type": "Savings Account",
-  "title": "Radware Block Page"
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/seasonal-offers-and-discounts-on-credit-card-emis": {
   "baseline": false,
