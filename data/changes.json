@@ -1,9 +1,388 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T20:41:44.632321Z",
+ "generated_at": "2026-12-21T23:47:29.379054Z",
  "history_days": 90,
- "change_count": 20,
+ "change_count": 35,
  "changes": [
+  {
+   "id": "31a31826aa50b251",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Credit Cards",
+   "url": "https://www.idfcfirst.bank.in/credit-card",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: [] -> ['10%']",
+   "before": [
+    "Get up to \u20b93,250 Off",
+    "on Pepperfry with your Credit Card transactions only",
+    "IDFC FIRST Private Credit card:,Gaj Credit card:Flat \u20b91,000 Instant Discount| MOV : \u20b95,000",
+    "IndiGo IDFC FIRST, IDFC FIRST Bank Ashva, Mayura Credit Card, Credit Card, Diamond Reserve, Business Multiplier, WOW Black Credit Cards- Max Discount : \u20b9400 | MOV : \u20b94,000",
+    "Flat \u20b9350 Off on FIRST Millennia, FIRST Classic, FIRST Select, Family, HPCL Power/power Plus, LIC Select/Classic, SWYP, FIRST WOW Credit Cards | Minimum Purchase: \u20b93,500",
+    "International Hotels"
+   ],
+   "after": [
+    "Get up to \u20b91,000 Off",
+    "10% discount up to \u20b91,500",
+    "Get up to \u20b93,500 Off",
+    "on Pepperfry with your Credit Card EMI transactions only",
+    "FS means full swipe i.e. non-emi transactions",
+    "Offer applicable on IDFC FIRST Private Credit card:,Gaj Credit card:Flat \u20b91,000 Instant Discount| MOV : \u20b95,000"
+   ],
+   "status": "new",
+   "title_before": "Credit Card - Apply for Credit Card Online & Get Instant Approval | IDFC FIRST Bank",
+   "title_after": "Credit Card - Apply for Credit Card Online & Get Instant Approval | IDFC FIRST Bank"
+  },
+  {
+   "id": "f2f67be71ec1808a",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Credit Cards",
+   "url": "https://www.idfcfirst.bank.in/credit-card/select",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "sitemap-deep",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "\u20b9500 gift voucher from your favourite brand",
+    "Get a \u20b9500 gift voucher on top brands upon spending \u20b95,000 within 30 days of card generation.*"
+   ],
+   "after": [
+    "Get a \u20b9500 gift voucher on top brands upon spending \u20b95,000 within 30 days of card generation*."
+   ],
+   "status": "new",
+   "title_before": "Apply for FIRST Select Credit Card - Lifetime Free with Travel Benefits | IDFC FIRST Bank",
+   "title_after": "Apply for FIRST Select Credit Card - Lifetime Free with Travel Benefits | IDFC FIRST Bank"
+  },
+  {
+   "id": "6548a38998611a65",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Credit Cards",
+   "url": "https://www.idfcfirst.bank.in/credit-card/classic",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "sitemap-deep",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "\u20b9500 gift voucher from your favourite brand",
+    "Get a \u20b9500 gift voucher on top brands upon spending \u20b95,000 within 30 days of card generation.*"
+   ],
+   "after": [
+    "Get a \u20b9500 gift voucher on top brands upon spending \u20b95,000 within 30 days of card generation*."
+   ],
+   "status": "new",
+   "title_before": "Apply for FIRST Classic Credit Card - Lifetime Free Card | IDFC FIRST Bank",
+   "title_after": "Apply for FIRST Classic Credit Card - Lifetime Free Card | IDFC FIRST Bank"
+  },
+  {
+   "id": "f27f715674d437ea",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Credit Cards",
+   "url": "https://www.idfcfirst.bank.in/credit-card/swyp-emi-credit-card",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "sitemap-deep",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: ['10%', '20%'] -> []",
+   "before": [
+    "Up to \u20b975 on orders above \u20b9599",
+    "10% off\u200b",
+    "Up to \u20b9100 on orders of \u20b9750 and above, twice a month. \u200b",
+    "Up to \u20b91,000 on spends of \u20b92,499 and above, once a month",
+    "20% off\u200b",
+    "Up to \u20b91,000 on spends of \u20b93,000, once a month"
+   ],
+   "after": [
+    "Up to \u20b950 on orders above \u20b9499",
+    "Up to \u20b950 on order of \u20b9999 and above, oncea month\u200b",
+    "Discount of up to \u20b9100 on orders of \u20b9299 and above\u200b"
+   ],
+   "status": "new",
+   "title_before": "Apply for FIRST SWYP Credit Card - Instant EMI & Rewards | IDFC FIRST Bank",
+   "title_after": "Apply for FIRST SWYP Credit Card - Instant EMI & Rewards | IDFC FIRST Bank"
+  },
+  {
+   "id": "2fd6b1c9d7835b09",
+   "company_id": "hdfc",
+   "company": "HDFC Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://www.hdfc.bank.in/interest-rates",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: ['7.53%'] -> []",
+   "before": [
+    "RATES - DOMESTIC/NRE/NRO TERM DEPOSITS FOR AMOUNTS EQUAL & MORE THAN RS. 5 Cr (Withdrawable)",
+    "5crore to <5.25 crore",
+    ">=5.25 crore to <5.50 crore",
+    ">=5.50 crore to <24.75 crore",
+    ">=24.75 crore to <25 crore",
+    "7.53%"
+   ],
+   "after": [
+    "Non Financial Entities",
+    "Financial Entities",
+    "Individual Customers",
+    "Term Deposit Rates for Non Financial Entities- DOMESTIC/NRE/NRO TERM DEPOSITS FOR AMOUNTS EQUAL & MORE THAN RS. 5 Cr (Withdrawable)",
+    "5crore to <25 crore",
+    "The above rates are applicable for all entities other than Financial Entities & Individual customers"
+   ],
+   "status": "new",
+   "title_before": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank",
+   "title_after": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank"
+  },
+  {
+   "id": "1c88e759abab52c1",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FASTag",
+   "url": "https://www.icici.bank.in/personal-banking/payments/fastag/fastag-portability-one-tag-overview",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "sitemap-new",
+   "category": "New page",
+   "importance": "High",
+   "summary": "New FASTag page on ICICI Bank's site",
+   "before": [],
+   "after": [
+    "https://www.icici.bank.in/personal-banking/payments/fastag/fastag-portability-one-tag-overview"
+   ],
+   "status": "new",
+   "da_relevant": true
+  },
+  {
+   "id": "df595572b508af72",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/business-banking/fixed-deposit",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "sitemap-deep",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1200 PEOPLE ARE INTERESTED"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Corporate Fixed Deposit",
+   "title_after": "Corporate Fixed Deposit"
+  },
+  {
+   "id": "f754383f94b050b1",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/nri-banking/deposits/fixed-deposit/fd-interest-rates",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "sitemap-deep",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "OPEN FIXED DEPOSIT"
+   ],
+   "after": [
+    "Open Fixed Deposit"
+   ],
+   "status": "new",
+   "title_before": "NRI Fixed Deposit Interest Rates \u2013 NRE & NRO FD Rates | ICICI Bank",
+   "title_after": "NRI Fixed Deposit Interest Rates \u2013 NRE & NRO FD Rates | ICICI Bank"
+  },
+  {
+   "id": "a1c6bece22a3541e",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.icici.bank.in/nri-banking/money-transfer/money-transfer-rates",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "sitemap-deep",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "92.14",
+    "25.08",
+    "64.07",
+    "100.40*",
+    "71.25",
+    "119.61"
+   ],
+   "after": [
+    "91.97",
+    "25.05",
+    "62.81",
+    "98.86*",
+    "70.64",
+    "117.43"
+   ],
+   "status": "new",
+   "title_before": "Currency Exchange Rates - ICICI Bank NRI Services",
+   "title_after": "Currency Exchange Rates - ICICI Bank NRI Services"
+  },
+  {
+   "id": "9f0d33b44dc77666",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "sitemap-deep",
+   "category": "Fee / eligibility change",
+   "importance": "High",
+   "summary": "Fee or eligibility language changed",
+   "before": [
+    "30,286 PEOPLE ARE INTERESTED",
+    "Yes. ICICI Bank RuPay Credit Cards come with movie ticket offers on BookMyShow. The offers and discount depend on your Card variant:",
+    "What is the benefit of using the ICICI Bank RuPay Credit Card?",
+    "The ICICI Bank RuPay Credit Card offers:",
+    "Reward points on UPI and card transactions",
+    "Seamless linking to UPI apps for easy payments"
+   ],
+   "after": [
+    "How Does a RuPay Credit Card Work?",
+    "Yes. ICICI Bank RuPay Credit Cards come with movie ticket offers on BookMyShow and INOX. The offers and discount depend on your Card variant:",
+    "Yes, ICICI Bank RuPay Credit Cards may include charges such as joining fees, annual fees, interest charges, cash withdrawal fees and late payment charges, depending on the selected card variant and usage pattern. Customers should review the applicable schedule of charges before using the Credit Card",
+    "What are the pre-requisites for linking the ICICI Bank RuPay Credit Card on the iMobile App?",
+    "The ICICI Bank RuPay Credit Card can be linked on the iMobile App post 1 hour of the RuPay Credit Card creation. For non-QR code UPI transactions (e.g. online payments), online transactions must be enabled for your Credit Card. QR code-based UPI transactions via iMobile App can be initiated after the RuPay Credit Card is successfully linked to UPI.",
+    "How do I link the ICICI Bank RuPay Credit Card with the iMobile App for UPI payments?"
+   ],
+   "status": "new",
+   "title_before": "RuPay UPI Credit Card - Apply for RuPay Credit Card Online | ICICI Bank",
+   "title_after": "RuPay UPI Credit Card - Apply for RuPay Credit Card Online | ICICI Bank"
+  },
+  {
+   "id": "1f1b7b70209aacac",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/personal-banking/deposits",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "sitemap-deep",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "64,945 PEOPLE ARE INTERESTED"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Deposits Account - Invest in Various Types of Deposit Scheme",
+   "title_after": "Deposits Account - Invest in Various Types of Deposit Scheme"
+  },
+  {
+   "id": "fd50d6bf1c22145c",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "sitemap-deep",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "114,529 PEOPLE ARE INTERESTED"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Fixed Deposit - Open FD Online at Attractive Interest Rates | ICICI Bank",
+   "title_after": "Fixed Deposit - Open FD Online at Attractive Interest Rates | ICICI Bank"
+  },
+  {
+   "id": "f559b7d9ca9e12c1",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://www.axis.bank.in/deposits/fixed-deposits/fd-interest-rates",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "priority",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "FD Interest Rates*",
+    "but also influence your overall financial growth, enabling you to reach your financial milestones faster. By staying informed about our latest FD interest rates, you can unlock doors to new growth opportunities, realise your financial goals, and build a brighter financial future."
+   ],
+   "after": [
+    "FD Interest Rates* \u2013 Check Latest Fixed Deposit Rates Online"
+   ],
+   "status": "new",
+   "title_before": "FD Interest Rates - Check Fixed Deposit Interest Rates (Dec 2026) | Axis Bank",
+   "title_after": "FD Interest Rates - Check Fixed Deposit Interest Rates (Dec 2026) | Axis Bank"
+  },
+  {
+   "id": "d2441987128cc244",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Savings Account",
+   "url": "https://www.axis.bank.in/accounts/savings-account/insurance-agent-account",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "130 Views"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Open Insurance Agent Savings Account Online | Axis Bank",
+   "title_after": "Open Insurance Agent Savings Account Online | Axis Bank"
+  },
+  {
+   "id": "0c60dfb9d09e7ddd",
+   "company_id": "indusind",
+   "company": "IndusInd Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://bank.indusind.bank.in/in/en/personal/rates.html",
+   "detected_at": "2026-12-21T23:47:29.379054Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: ['9.30%', '9.35%', '9.60%', '9.85%'] -> ['10.15%', '10.25%', '9.40%', '9.45%', '9.70%']",
+   "before": [
+    "9.30%",
+    "9.35%",
+    "9.60%",
+    "9.85%",
+    "58.46",
+    "60.82"
+   ],
+   "after": [
+    "9.40%",
+    "9.45%",
+    "9.70%",
+    "10.15%",
+    "10.25%",
+    "58.57"
+   ],
+   "status": "new",
+   "title_before": "IndusInd Bank Interest Rates | FCNR / RFC Deposits Rates | Recurring Deposits Rates",
+   "title_after": "IndusInd Bank Interest Rates | FCNR / RFC Deposits Rates | Recurring Deposits Rates"
+  },
   {
    "id": "9f953fd2449b9242",
    "company_id": "indusind",

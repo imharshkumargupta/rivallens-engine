@@ -1,0 +1,37 @@
+{
+ "ctas": [],
+ "hash": "92b0b82c0c37fe2e",
+ "headings": [
+  "Power eColl Virtual Account Collection",
+  "Features & Benefits",
+  "Opening an Account was never this easy",
+  "How it works?"
+ ],
+ "lines": [
+  "Power eColl Virtual Account Collection",
+  "will be only for validated transactions, which will follow with MIS inclusive of the remitter details.",
+  "Features & Benefits",
+  "Credit to single/multiple account",
+  "Identification of remitter",
+  "Reconciliation of voluminous transactions",
+  "Validation of transactions through offline data maintained with Axis Bank or online through Host-to-Host (API) integration with client web service",
+  "Validation of transaction at multiple level codes",
+  "Parking account feature for validation failed/timeout cases",
+  "Customised reverse feed via email/SFTP/API",
+  "MIS dispatch at customised frequency",
+  "SAP integration",
+  "Dedicated IFSC based processing",
+  "MIS will be auto triggered to the corporate which will ease out the reconciliation process and improve transaction inflow efficiency.",
+  "Opening an Account was never this easy",
+  "How it works?",
+  "Register with Axis Bank to avail of Power eColl \u2013 Virtual account based collection that works best for you",
+  "For offline validation, master data will be maintained with Axis Bank",
+  "Remitter will initiate transaction to virtual account & specified IFSC",
+  "Under offline solution, transaction will be validated with the master data maintained with Axis Bank. Under online solution, transaction details will be sent to client via API for validation.",
+  "Transactions validated successfully will be credited to client\u2019s account. Failed transactions will be returned to Remitter",
+  "Reverse feed will be dispatched to client via Email/SFTP/API",
+  "Scroll To Top"
+ ],
+ "meta_description": "Power E-Coll Virtual Account Collection helps identify remitter details for RTGS/NEFT/IMPS payments. Visit Axis Bank today to get started!",
+ "title": "Power E-Coll Virtual Account Collection Online | Axis Bank"
+}
