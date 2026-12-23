@@ -482,13 +482,13 @@
   "title": "Radware Block Page"
  },
  "https://www.federal.bank.in/credit-card-offers": {
-  "baseline": false,
+  "baseline": true,
   "consecutive_failures": 0,
   "file": "3b2ef0b0110f9ac5.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=94401b1f-a964-4124-8bb1-485d4b48eeec&ssb=92874340395&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcredit-card-offers&ssi=270b0ce0-e42i-476d-a1c2-3d5cc88d87fc&ssk=botmanager_support@radware.com&ssm=61702358271757728101022271694559&ssn=ded1d2179a983f59eca21ba0f681203d464d39c73dc9-b957-441b-adad8e&sso=6f44f5c3-109e584ba19344b264b26a237ae2ee6d3ac40ae46e4d3645&ssp=93806638251797685449179765574746705&ssq=58315846421594660429064215599523523808480&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwNmY0OTJjNTAtNjlhNi00NGY2LTljYjItOGU5ZDY3NDBkYWEzMS0xNzk3NjY0MjE1NjgyMC0wMTJiMzBhZjJhNjMxNmY4MDhlMTAiLCJfX3V6bWYiOiI3ZjkwMDAzOWM3M2RjOS1iOTU3LTQ0MWItYTVjMy0xMDllNTg0YmExOTMxLTE3OTc2NjQyMTU2ODIwLTAwMTFkZGRhMDI1ZjE5MWY0MGYxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/credit-card-offers",
+  "last_checked_at": "2026-12-23T22:07:30.046460Z",
   "page_type": "Credit Cards",
-  "title": "Radware Block Page"
+  "title": "Credit card offers"
  },
  "https://www.federal.bank.in/credit-card-onboarding": {
   "baseline": false,
@@ -536,11 +536,11 @@
   "title": "Radware Block Page"
  },
  "https://www.federal.bank.in/credit-cards": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "a599f7524bc04232.json",
   "final_url": "https://www.federal.bank.in/credit-cards",
-  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "last_checked_at": "2026-12-23T22:07:30.046460Z",
   "page_type": "Credit Cards",
   "title": "Radware Page"
  },
@@ -605,6 +605,15 @@
   "page_type": "Debit Cards",
   "title": "Radware Block Page"
  },
+ "https://www.federal.bank.in/debit-cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f0d407ea4db68e8b.json",
+  "final_url": "https://www.federal.bank.in/debit-cards",
+  "last_checked_at": "2026-12-23T22:07:30.046460Z",
+  "page_type": "Debit Cards",
+  "title": "Radware Page"
+ },
  "https://www.federal.bank.in/debunking-common-health-insurance-myths": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -658,11 +667,11 @@
   "page_type": "FD / Deposits"
  },
  "https://www.federal.bank.in/deposit-rate": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "c9a746475e659c85.json",
   "final_url": "https://www.federal.bank.in/deposit-rate",
-  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "last_checked_at": "2026-12-23T22:07:30.046460Z",
   "page_type": "FD Rates",
   "title": "Radware Page"
  },
@@ -698,7 +707,7 @@
   "consecutive_failures": 0,
   "file": "7935b36a7aab1cd1.json",
   "final_url": "https://www.federal.bank.in/digital-personal-loans",
-  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "last_checked_at": "2026-12-23T22:07:30.046460Z",
   "page_type": "Personal Loan",
   "title": "Radware Page"
  },
@@ -1123,6 +1132,15 @@
   "final_url": "https://validate.perfdrive.com/?ssa=a23c5be4-fd34-4fe6-9333-6e10576d2b0b&ssb=99813392073&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffinancing-dealers&ssi=cf74ea08-e42i-4c28-aed0-7deb6187f1a5&ssk=botmanager_support@radware.com&ssm=92495014611622688101722336681933&ssn=0835f2bb24f73f30a735a4b0e08ab6240c3b6f2df671-ca5b-4d5a-843768&sso=77592030-fc9726c956de65d7463b2bb1597b5cf3d22eef4330afee90&ssp=40668605211797494437179743514518692&ssq=69810727905262884882679052256369015997483&ssr=MTcyLjE3NC4xMzMuMTI5&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDZmMmRmNjcxLWNhNWItNGQ1YS04MDMwLWZjOTcyNmM5NTZkZTEtMTc5NzQ3OTA1Mjc5MzAtMDAxMzcwNWU2ZmI5ZTkyZDE4MTEwIiwidXpteCI6IjdmYzAwMGM0OTQzM2NkLWQzZDYtNGY4OC1iNGRhLWYzYmYzYWFhN2JmMTEtMTc5NzQ3OTA1Mjc5MzAtMDEyOGUxNTM4ODliZmJjZGI1YzEwIn0=",
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Offers"
+ },
+ "https://www.federal.bank.in/fixed-deposits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8eae725f92a8e4ab.json",
+  "final_url": "https://www.federal.bank.in/fixed-deposits",
+  "last_checked_at": "2026-12-23T22:07:30.046460Z",
+  "page_type": "FD / Deposits",
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/fixed-deposits-vs-cash-certificates": {
   "baseline": true,
@@ -1932,10 +1950,10 @@
  },
  "https://www.federal.bank.in/rupay-credit-card-upi": {
   "baseline": true,
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "file": "34883e5489d26ad7.json",
   "final_url": "https://www.federal.bank.in/rupay-credit-card-upi",
-  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "last_checked_at": "2026-12-23T22:07:30.046460Z",
   "page_type": "Credit Cards",
   "title": "RuPay Credit Card UPI"
  },
@@ -2080,11 +2098,11 @@
   "title": "Radware Block Page"
  },
  "https://www.federal.bank.in/savings-rate": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "641820b12a95acee.json",
   "final_url": "https://www.federal.bank.in/savings-rate",
-  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "last_checked_at": "2026-12-23T22:07:30.046460Z",
   "page_type": "Savings Account",
   "title": "Radware Page"
  },

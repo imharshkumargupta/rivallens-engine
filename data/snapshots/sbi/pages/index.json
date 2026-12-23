@@ -1,10 +1,10 @@
 {
  "https://sbi.bank.in/": {
   "baseline": false,
-  "consecutive_failures": 6,
+  "consecutive_failures": 7,
   "file": "517ca28bfad8f2e5.json",
   "final_url": "https://sbi.bank.in/",
-  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "last_checked_at": "2026-12-23T22:07:30.046460Z",
   "page_type": "Homepage",
   "title": "Request Rejected"
  },

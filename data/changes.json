@@ -1,9 +1,211 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T22:23:28.212187Z",
+ "generated_at": "2026-12-23T22:07:30.046460Z",
  "history_days": 90,
- "change_count": 38,
+ "change_count": 45,
  "changes": [
+  {
+   "id": "e56145a33ae30d34",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Homepage",
+   "url": "https://www.idfcfirst.bank.in/",
+   "detected_at": "2026-12-23T22:07:30.046460Z",
+   "source_layer": "priority",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Getting the Most from Your GIFT City Account: Features Customers Miss",
+    "Common Myths About GIFT City Banking Explained",
+    "Understanding Key Differences Between GIFT City, NRE & NRO Accounts",
+    "Investing in Global Markets? Discover How GIFT City Banking Benefits NRIs",
+    "Living in the UK? Avoid These NRI Banking Mistakes",
+    "Got Paid in Foreign Currency? How to Choose the Right NRI Account in India"
+   ],
+   "after": [
+    "Residing in the US? Here's How NRIs Can Use UPI for Payments in India",
+    "Sold Property in India? Here's How NRE and NRO Accounts Differ",
+    "Have \u20b950 Lakhs+ to Park in India? Here's How NRIs Can Choose the Right Accounts",
+    "Managing Money from Abroad? How Mobile Banking Helps NRIs Save and Invest",
+    "Juggling NRE, NRO and FCNR Accounts? Here's How to Manage Them with Ease",
+    "Moving a Lump Sum Between NRE Accounts? Here's How It Works"
+   ],
+   "status": "new",
+   "title_before": "IDFC FIRST Bank - Personal Banking, Loans, Accounts, Cards, Investment | IDFC FIRST Bank",
+   "title_after": "IDFC FIRST Bank - Personal Banking, Loans, Accounts, Cards, Investment | IDFC FIRST Bank"
+  },
+  {
+   "id": "81b503c3b71b352b",
+   "company_id": "hdfc",
+   "company": "HDFC Bank",
+   "is_my_company": false,
+   "page_type": "Homepage",
+   "url": "https://www.hdfc.bank.in/",
+   "detected_at": "2026-12-23T22:07:30.046460Z",
+   "source_layer": "priority",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [],
+   "after": [
+    "MyLoans",
+    "Experience effortless loan servicing on one smart platform"
+   ],
+   "status": "new",
+   "title_before": "Personal Banking & Netbanking Services | HDFC Bank",
+   "title_after": "Personal Banking & Netbanking Services | HDFC Bank"
+  },
+  {
+   "id": "554868eecde6ae3b",
+   "company_id": "hdfc",
+   "company": "HDFC Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://www.hdfc.bank.in/interest-rates",
+   "detected_at": "2026-12-23T22:07:30.046460Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: ['5.65%', '7.91%', '7.95%'] -> ['5.45%', '7.75%', '7.96%', '8.00%']",
+   "before": [
+    ">= 500 crore to < 700",
+    ">= 700 crore",
+    "5.65%",
+    "7.91%",
+    "7.95%",
+    "December 22, 2026 Conversion rate"
+   ],
+   "after": [
+    ">= 500 crore to < 1000",
+    ">= 1000 crore",
+    "7.75%",
+    "8.00%",
+    "5.45%",
+    "7.96%"
+   ],
+   "status": "new",
+   "title_before": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank",
+   "title_after": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank"
+  },
+  {
+   "id": "116266147fec1ac0",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.axis.bank.in/cards/credit-card",
+   "detected_at": "2026-12-23T22:07:30.046460Z",
+   "source_layer": "priority",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [],
+   "after": [
+    "List of DSA for Credit Cards"
+   ],
+   "status": "new",
+   "title_before": "Credit Card - Apply for Credit Card Online & Get Instant Approval | Axis Bank",
+   "title_after": "Credit Card - Apply for Credit Card Online & Get Instant Approval | Axis Bank"
+  },
+  {
+   "id": "da1a3e31bb2b390b",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Savings Account",
+   "url": "https://www.axis.bank.in/accounts/savings-account/compare-savings-account",
+   "detected_at": "2026-12-23T22:07:30.046460Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "130 Views"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Compare Savings Accounts & Choose the Best Option | Axis Bank",
+   "title_after": "Compare Savings Accounts & Choose the Best Option | Axis Bank"
+  },
+  {
+   "id": "6cf13787741ecf9b",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Savings Account",
+   "url": "https://www.axis.bank.in/accounts/savings-account/basic-savings-bank-deposit-account",
+   "detected_at": "2026-12-23T22:07:30.046460Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "130 Views"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "BSBDA Account - Open Basic Savings Bank Deposit Account | Axis Bank",
+   "title_after": "BSBDA Account - Open Basic Savings Bank Deposit Account | Axis Bank"
+  },
+  {
+   "id": "a1379ed41d71c348",
+   "company_id": "indusind",
+   "company": "IndusInd Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card.html",
+   "detected_at": "2026-12-23T22:07:30.046460Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: [] -> ['1%', '2%', '5%']",
+   "before": [],
+   "after": [
+    "The IndusInd Bank Cashin Credit Card offers a comprehensive range of features such as scan & pay via UPI, 5% cashback on online spends.",
+    "5% Cashback on online (e-commerce) spends*",
+    "2% Cashback on UPI Scan & Pay*",
+    "1% Cashback on in-store (POS) spends*",
+    "The IndusInd Bank Cashin Plus Credit Card offers a comprehensive range of features such as scan & pay via UPI, 5% cashback on online spends, zero forex mark-up, domestic lounge access, movie tickets and much more.",
+    "5% | 2% | 1% Cashback on Online (e-commerce) | UPI Scan & Pay | In-store spends*"
+   ],
+   "status": "new",
+   "title_before": "Credit Card - Apply for a Credit Card Online & Get Instant Approval",
+   "title_after": "Credit Card - Apply for a Credit Card Online & Get Instant Approval"
+  },
+  {
+   "id": "496fa6a601e28bf2",
+   "company_id": "indusind",
+   "company": "IndusInd Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://bank.indusind.bank.in/in/en/personal/rates.html",
+   "detected_at": "2026-12-23T22:07:30.046460Z",
+   "source_layer": "priority",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "24.45",
+    "25.92",
+    "24.3",
+    "26.07",
+    "24.24",
+    "26.13"
+   ],
+   "after": [
+    "24.57",
+    "26.04",
+    "24.42",
+    "26.19",
+    "24.36",
+    "26.25"
+   ],
+   "status": "new",
+   "title_before": "IndusInd Bank Interest Rates | FCNR / RFC Deposits Rates | Recurring Deposits Rates",
+   "title_after": "IndusInd Bank Interest Rates | FCNR / RFC Deposits Rates | Recurring Deposits Rates"
+  },
   {
    "id": "6aa4af57deec8139",
    "company_id": "idfc-first",
@@ -90,26 +292,6 @@
    "status": "new",
    "title_before": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank",
    "title_after": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank"
-  },
-  {
-   "id": "fd82ccedd1e2f6bf",
-   "company_id": "icici",
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "page_type": "FD / Deposits",
-   "url": "https://www.icici.bank.in/corporate/generalbanking/fixeddeposit/ways-to-book-fd",
-   "detected_at": "2026-12-22T22:23:28.212187Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "1200 PEOPLE ARE INTERESTED"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Corporate Fixed Deposit",
-   "title_after": "Corporate Fixed Deposit"
   },
   {
    "id": "6eacc96ffe70ad9b",
