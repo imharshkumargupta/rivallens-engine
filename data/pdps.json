@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T22:07:30.046460Z",
+ "generated_at": "2026-12-24T22:10:17.691099Z",
  "companies": {
   "idfc-first": {
    "company": "IDFC FIRST Bank",
@@ -14,7 +14,7 @@
      "category": "Homepage",
      "title": "IDFC FIRST Bank - Personal Banking, Loans, Accounts, Cards, Investment | IDFC FIRST Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-23T22:07:30.046460Z",
      "change_count_30d": 3
     },
@@ -23,7 +23,7 @@
      "category": "Credit Cards",
      "title": "Credit Card - Apply for Credit Card Online & Get Instant Approval | IDFC FIRST Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-21T23:47:29.379054Z",
      "change_count_30d": 1
     },
@@ -32,7 +32,7 @@
      "category": "Personal Loan",
      "title": "Apply for Personal Loan up to \u20b91Cr* at 10.50%* | IDFC FIRST Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -41,7 +41,7 @@
      "category": "Credit Cards",
      "title": "Rupay Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -50,7 +50,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST WOW! - Zero Forex Markup Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -59,7 +59,7 @@
      "category": "Credit Cards",
      "title": "Apply Now for RuPay Credit Cards | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -68,7 +68,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST Select Credit Card - Lifetime Free with Travel Benefits | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-21T23:47:29.379054Z",
      "change_count_30d": 1
     },
@@ -77,7 +77,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST Wealth Credit Card - Zero Forex Markup | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-22T22:23:28.212187Z",
      "change_count_30d": 1
     },
@@ -86,7 +86,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST Classic Credit Card - Lifetime Free Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-21T23:47:29.379054Z",
      "change_count_30d": 1
     },
@@ -95,7 +95,7 @@
      "category": "Credit Cards",
      "title": "Explore the Best Credit Card Benefits: Rewards, Perks, and More | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -104,7 +104,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST Millennia Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -113,7 +113,7 @@
      "category": "Credit Cards",
      "title": "Quick Cash- Loan on Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -122,7 +122,7 @@
      "category": "Credit Cards",
      "title": "Apply for Zero Forex Markup Credit Cards for International Travel | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -131,7 +131,7 @@
      "category": "Credit Cards",
      "title": "Credit Cards - Apply for Best Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -140,7 +140,7 @@
      "category": "Credit Cards",
      "title": "Apply for LIC Select Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -149,7 +149,7 @@
      "category": "Credit Cards",
      "title": "Set Up Payment Passkey for Credit Card Payments | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-19T06:48:55.549869Z",
      "change_count_30d": 1
     },
@@ -158,7 +158,7 @@
      "category": "Credit Cards",
      "title": "Apply for Fuel Credit Card in India | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -167,7 +167,7 @@
      "category": "Credit Cards",
      "title": "Apply for Metal Credit Card - Premium Travel Perks | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -185,16 +185,16 @@
      "category": "Credit Cards",
      "title": "Apply for Add on Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/credit-card/indigo-credit-card",
      "category": "Credit Cards",
      "title": "Apply for IndiGo IDFC FIRST Dual Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-19T06:48:55.549869Z",
      "change_count_30d": 1
     },
@@ -203,7 +203,7 @@
      "category": "Credit Cards",
      "title": "Apply for Rewards Credit Card - Rewards on Every Spend | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -212,7 +212,7 @@
      "category": "Credit Cards",
      "title": "Buy Apple Products with IDFC FIRST Bank Credit Card with no cost EMI & Instant Discount | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -221,7 +221,7 @@
      "category": "Credit Cards",
      "title": "Apply for Airport Lounge Access Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -230,7 +230,7 @@
      "category": "Credit Cards",
      "title": "Apply for Premium Credit Cards - Luxury Travel Perks | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -239,7 +239,7 @@
      "category": "Credit Cards",
      "title": "Apply for Club Vistara IDFC FIRST Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -248,7 +248,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Activation - How to activate Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -257,7 +257,7 @@
      "category": "Credit Cards",
      "title": "Apply for Cashback Credit Card in India | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -266,7 +266,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST Purchases Card - Manage Business Spends | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-19T06:48:55.549869Z",
      "change_count_30d": 1
     },
@@ -275,7 +275,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST SWYP Credit Card - Instant EMI & Rewards | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-21T23:47:29.379054Z",
      "change_count_30d": 2
     },
@@ -284,7 +284,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Dining Offers | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -293,7 +293,7 @@
      "category": "Credit Cards",
      "title": "Apply for Corporate Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-19T06:48:55.549869Z",
      "change_count_30d": 1
     },
@@ -302,7 +302,7 @@
      "category": "Credit Cards",
      "title": "Apply for Lifestyle Credit Cards Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -311,7 +311,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST WOW! Black - FD Backed Premium Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -320,7 +320,7 @@
      "category": "Credit Cards",
      "title": "FIRST Private Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -329,7 +329,7 @@
      "category": "Credit Cards",
      "title": "Enjoy Exclusive Offers on Popular Brands with IDFC FIRST Bank Credit Card Merchant Offers | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -338,7 +338,7 @@
      "category": "Credit Cards",
      "title": "Apply for LIC Classic Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -347,7 +347,7 @@
      "category": "Credit Cards",
      "title": "Apply for SME Business Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -356,7 +356,7 @@
      "category": "Credit Cards",
      "title": "Apply for the Business Max Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -365,7 +365,7 @@
      "category": "Credit Cards",
      "title": "Apply for Quantum+ Credit Card - Lifetime Free, FD Backed | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-19T06:48:55.549869Z",
      "change_count_30d": 1
     },
@@ -374,7 +374,7 @@
      "category": "Credit Cards",
      "title": "Lifetime Free Credit Card with No Joining & Annual Fees | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -383,7 +383,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST EARN Credit Card - FD Backed Virtual Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -392,7 +392,7 @@
      "category": "Credit Cards",
      "title": "Hello Cashback Credit Card - Earn Up to 5% Cashback | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -401,7 +401,7 @@
      "category": "Credit Cards",
      "title": "Diamond Reserve Credit Card - Premium Travel & Lifestyle Benefits | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -410,7 +410,7 @@
      "category": "Credit Cards",
      "title": "Apply for HPCL Fuel Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -419,7 +419,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Balance Transfer | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -428,7 +428,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Referral Program - Refer & Earn Rewards | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -437,7 +437,7 @@
      "category": "Credit Cards",
      "title": "Micro Enterprise Credit Card for Business Owners | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-19T06:48:55.549869Z",
      "change_count_30d": 1
     },
@@ -446,7 +446,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Balance to EMI Conversion | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -455,7 +455,7 @@
      "category": "Credit Cards",
      "title": "Apply for Business Multiplier Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -464,7 +464,7 @@
      "category": "Credit Cards",
      "title": "Merchant EMI T&C Page | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -473,7 +473,7 @@
      "category": "Credit Cards",
      "title": "FD Credit Card - Apply for Credit card against FD Instantly | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -482,7 +482,7 @@
      "category": "Credit Cards",
      "title": "Step Up Credit Card - Apply for Startup Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -491,7 +491,7 @@
      "category": "Credit Cards",
      "title": "Apply for Student Credit Card with No Income Proof | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -500,7 +500,7 @@
      "category": "Credit Cards",
      "title": "Apply for Credit card for salaried person Online Instantly | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -509,7 +509,7 @@
      "category": "Credit Cards",
      "title": "Exclusive Golf Benefits with Credit Card Golf Privileges | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -518,7 +518,7 @@
      "category": "Credit Cards",
      "title": "Credit Card for travellers with Zero Forex | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -527,7 +527,7 @@
      "category": "Credit Cards",
      "title": "Apply for Credit Card for Homemakers | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -536,7 +536,7 @@
      "category": "Credit Cards",
      "title": "Apply for Credit Card for Self-Employed - No ITR Required | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -545,7 +545,7 @@
      "category": "Credit Cards",
      "title": "Apply for NRI Credit Card in India - Zero Forex & FD Backed | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -653,7 +653,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Insurance & Travel Protection Benefits | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -716,7 +716,7 @@
      "category": "Personal Loan",
      "title": "Rural Personal Loan Fees and Charges - Rural Banking Loans - IDFC FIRST Bank | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -815,9 +815,9 @@
      "category": "Personal Loan",
      "title": "Know Personal Loan Fees & Foreclosure Charges | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/instant-cash-loan",
@@ -842,9 +842,9 @@
      "category": "Personal Loan",
      "title": "\u20b950000 personal loan Online - Apply for 50K Personal Loan | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/60000-personal-loan",
@@ -887,18 +887,18 @@
      "category": "Personal Loan",
      "title": "\u20b93 Lakh Loan - Apply for \u20b93 Lakh Personal Loan Online at 9.99% in 2026 | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/4-lakh-personal-loan",
      "category": "Personal Loan",
      "title": "\u20b94 Lakh Loan - Apply for a \u20b94 Lakh Personal Loan Online in 2026 | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/12-lakh-personal-loan",
@@ -950,9 +950,9 @@
      "category": "Personal Loan",
      "title": "Personal Loan for Bike - Instant Bike Loan Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-in-delhi",
@@ -1022,9 +1022,9 @@
      "category": "Personal Loan",
      "title": "Personal Loans in Indore at 9.99% upto Rs. \u20b915 Lakhs | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-in-jaipur",
@@ -1094,25 +1094,25 @@
      "category": "Personal Loan",
      "title": "Personal Loan in Lucknow - Apply Online up to \u20b915 Lakh | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/home-renovation-financing",
      "category": "Personal Loan",
      "title": "Home Renovation Loan - Personal Loan for Home Improvement | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-for-doctors",
      "category": "Personal Loan",
      "title": "Personal Loan for Doctors up to \u20b915 Lakhs | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1220,9 +1220,9 @@
      "category": "Personal Loan",
      "title": "Personal Loan Interest Rate (Dec'26) - Starts @ 9.99% | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-balance-transfer",
@@ -1418,7 +1418,7 @@
      "category": "Savings Account",
      "title": "NRI Account for Indians in UAE | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1454,7 +1454,7 @@
      "category": "Savings Account",
      "title": "NRI Savings Account Fees & Charges | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1535,9 +1535,9 @@
      "category": "Savings Account",
      "title": "Savings Account Interest Rates - Up to 7% p.a. Returns | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/medibuddy-tnc",
@@ -1625,7 +1625,7 @@
      "category": "Savings Account",
      "title": "Get A Savings Account in Pune | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1688,7 +1688,7 @@
      "category": "Savings Account",
      "title": "Types of Minor Savings Accounts in India | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1724,7 +1724,7 @@
      "category": "Savings Account",
      "title": "Capital Gains Savings Account - Open CGAS Account | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1778,9 +1778,9 @@
      "category": "Savings Account",
      "title": "Vishesh Savings Account Fees And Charges | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/quantum-plus-savings-account/fees-and-charges",
@@ -1805,7 +1805,7 @@
      "category": "Savings Account",
      "title": "Exclusion | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1922,7 +1922,7 @@
      "category": "Current Account",
      "title": "Silver Current Account Online for everyday Business Banking | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1949,7 +1949,7 @@
      "category": "Current Account",
      "title": "Dynamic Current Account | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1994,7 +1994,7 @@
      "category": "Current Account",
      "title": "Merchant Multiplier Account | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2084,7 +2084,7 @@
      "category": "FD / Deposits",
      "title": "Bank Deposit Accounts - Types of Bank Deposit in India | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2138,7 +2138,7 @@
      "category": "FD / Deposits",
      "title": "NRE Fixed Deposit: Tax-Free Returns & Full Repatriability | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2336,7 +2336,7 @@
      "category": "Car / Auto Loan",
      "title": "Two Wheeler Loan \u2013 Apply Online, Low EMI | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2489,7 +2489,7 @@
      "category": "Car / Auto Loan",
      "title": "Used Car Loan in Delhi - Affordable EMIs & Low Rates | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2534,7 +2534,7 @@
      "category": "Car / Auto Loan",
      "title": "Used Car Loan in Nashik - Low Rates & Quick Disbursal | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2561,7 +2561,7 @@
      "category": "Car / Auto Loan",
      "title": "Used Car Loan in Ludhiana- Lowest Interest Rates | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2588,7 +2588,7 @@
      "category": "Car / Auto Loan",
      "title": "Bike Loan Interest Rates 2026 Starting at 9% p.a. | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2660,9 +2660,9 @@
      "category": "Gold Loan",
      "title": "Gold Loan Interest Rates & Charges - Starting 0.9% p.m. | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/micro-business-loan",
@@ -2678,7 +2678,7 @@
      "category": "Business / MSME Loan",
      "title": "Business Loan up to \u20b91 Cr - Collateral-Free | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2696,16 +2696,16 @@
      "category": "Business / MSME Loan",
      "title": "Apply for Small Business Loan Online Upto \u20b915 Lakh at 10% p.a. | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/business-banking/loans/business-loan/documentation",
      "category": "Business / MSME Loan",
      "title": "Business Loan Eligibility & Documents Required | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     }
@@ -2714,66 +2714,30 @@
   "hdfc": {
    "company": "HDFC Bank",
    "is_my_company": false,
-   "coverage_status": "partial",
-   "total_pdp_count": 2,
-   "truncated": false,
+   "coverage_status": "covered",
+   "total_pdp_count": 1465,
+   "truncated": true,
    "pdps": [
     {
      "url": "https://www.hdfc.bank.in/",
      "category": "Homepage",
      "title": "Personal Banking & Netbanking Services | HDFC Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-23T22:07:30.046460Z",
      "change_count_30d": 1
     },
     {
      "url": "https://www.hdfc.bank.in/interest-rates",
-     "category": "FD Rates",
+     "category": "Rates & Charges",
      "title": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
-     "last_change_at": "2026-12-23T22:07:30.046460Z",
-     "change_count_30d": 5
-    }
-   ]
-  },
-  "icici": {
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "coverage_status": "covered",
-   "total_pdp_count": 3111,
-   "truncated": true,
-   "pdps": [
-    {
-     "url": "https://www.icici.bank.in/",
-     "category": "Homepage",
-     "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online",
-     "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 6
     },
     {
-     "url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
-     "category": "FD / Deposits",
-     "title": "FD Interest Rates - Check Latest Fixed Deposit Rates | ICICI Bank",
-     "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
-     "last_change_at": null,
-     "change_count_30d": 0
-    },
-    {
-     "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-interest-rates",
-     "category": "Personal Loan",
-     "title": "Personal Loan Interest Rate (Dec'26) - Starts @ 10.25% | ICICI Bank",
-     "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
-     "last_change_at": null,
-     "change_count_30d": 0
-    },
-    {
-     "url": "https://www.icici.bank.in/offers/yatra-credit-card-offer",
+     "url": "https://www.hdfc.bank.in/credit-cards",
      "category": "Credit Cards",
      "title": null,
      "is_priority": false,
@@ -2782,11 +2746,2729 @@
      "change_count_30d": 0
     },
     {
+     "url": "https://www.hdfc.bank.in/loan-on-credit-card",
+     "category": "Credit Cards",
+     "title": "Loan on Credit Card - Instant Loan Against Credit Card Online | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/explore-credit-cards",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/offers",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/easyemi/credit-card",
+     "category": "Credit Cards",
+     "title": "Avail EMI on Credit Card on Consumer Durables \u2013 EasyEMI | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/add-on-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/compare-page",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/membership-kit",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/rupay-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/bharat-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/travel-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/payments/other-credit-card-bill",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/credit-card-reviews",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/regalia-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/rewards-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/superia-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/cashback-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/pixel-go-credit-card",
+     "category": "Credit Cards",
+     "title": "PIXEL Go Credit Card - Get Customised Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/retailio-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/compare-page",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/all-miles-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/block-loststolen-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/lifestyle-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/pine-labs-credit-card",
+     "category": "Credit Cards",
+     "title": "Pine Labs HDFC Bank Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/solitaire-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/credit-card-against-fd",
+     "category": "Credit Cards",
+     "title": "Apply Credit Card Against Fixed Deposit Online | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/money-back-credit-card",
+     "category": "Credit Cards",
+     "title": "Enjoy Cashback with Spends on MoneyBack Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/pixel-play-credit-card",
+     "category": "Credit Cards",
+     "title": "PIXEL Play Credit Card - Get Customised Offers | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/pixel-times-credit-card",
+     "category": "Credit Cards",
+     "title": "PIXEL TIMES Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-mobile-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-select-credit-card",
+     "category": "Credit Cards",
+     "title": "Apply for Paytm Select Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/membership-kit",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/international-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/lifetime-free-credit-card",
+     "category": "Credit Cards",
+     "title": "Apply for Lifetime Free Credit Cards with no Annual Fee | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-digital-credit-card",
+     "category": "Credit Cards",
+     "title": "Paytm HDFC Bank Digital Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/pine-labs-pro-credit-card",
+     "category": "Credit Cards",
+     "title": "Pine Labs HDFC Bank Pro Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/platinum-edge-credit-card",
+     "category": "Credit Cards",
+     "title": "Platinum Edge Credit Card - Best Cashback Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/platinum-plus-credit-card",
+     "category": "Credit Cards",
+     "title": "Platinum Plus Credit Card Rewards and Benefits | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/regalia-activ-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/regalia-first-credit-card",
+     "category": "Credit Cards",
+     "title": "Regalia First Credit Card - Apply for Luxury Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/titanium-edge-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/payments/hdfc-credit-card-bill-payment",
+     "category": "Credit Cards",
+     "title": "HDFC Bank Credit Card Bill Payment Online Using BillDesk & App| HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/tmc-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card",
+     "category": "Credit Cards",
+     "title": "Apply for MoneyBack Plus Credit Card Online | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-business-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/doctors-regalia-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/doctors-superia-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/hog-diners-club-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/campaign/how-to-check-credit-card-summary",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/fleet-credit-card",
+     "category": "Credit Cards",
+     "title": "Fleet Card: Enroll in Fleet Program & Get credit period Options | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-privilege-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/freedom-card-credit-card-old",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card",
+     "category": "Credit Cards",
+     "title": "Swiggy Credit Card - Get Cashbacks on Swiggy App | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/world-mastercard-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/biz-grow-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/dealer-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-black-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-miles-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/biz-black-credit-card",
+     "category": "Credit Cards",
+     "title": "Apply for Biz Black Metal Edition Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/biz-first-credit-card",
+     "category": "Credit Cards",
+     "title": "Apply for Biz First Credit Card - Get Cashpoints on Spends | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/biz-power-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/auto-insurance-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-money-back",
+     "category": "Credit Cards",
+     "title": "Business MoneyBack Credit Card - Get 3 X Reward Points | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-first",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/campaign/how-to-check-credit-card-summary-nb",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-premium-credit-card",
+     "category": "Credit Cards",
+     "title": "Diners Club Premium Credit Card - Best Lifestyle Card in India | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-rewardz-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/indianoil-hdfc-bank-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/intermiles-platinum-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/titanium-times-card-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/payments/standing-instruction-on-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-xl-indigo-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/business-money-back-reward-point",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/intermiles-signature-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/jetprivilege-titanium-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-uno-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/swiggy-blck-hdfc-bank-credit-card",
+     "category": "Credit Cards",
+     "title": "Swiggy BLCK HDFC Bank Credit Card",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/business-gold-credit-card",
+     "category": "Credit Cards",
+     "title": "Business Gold Credit Card for Expense Management | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/giga-business-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/platforms-and-solutions",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/intermiles-diners-club-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+     "category": "Credit Cards",
+     "title": "Swiggy Ornge HDFC Bank Credit Card",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/bill-payments/hdfc-bank-credit-card-bill-payment",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/accounts-payable-program",
+     "category": "Credit Cards",
+     "title": "Accounts Payable Program | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/tata-neu-plus-hdfc-bank-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-gold-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-ultimo-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/business-regalia-credit-card",
+     "category": "Credit Cards",
+     "title": "Business Regalia Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-17T03:22:38.284562Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/micro-enterprise-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/business-platinum-credit-card",
+     "category": "Credit Cards",
+     "title": "Business Platinum Credit Card for Business Rewards | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/campaign/how-to-view-credit-card-unbilled-statement",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/accounts-receivable-program",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-bharat-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-reward-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/premium-and-super-premium-credit-cards",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/sap-concur-black-corporate-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/sap-concur-prime-corporate-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/flipkart-wholesale-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": "2026-12-17T03:22:38.284562Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/campaign/how-to-check-credit-card-unbilled-statement",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-freedom-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-premium-credit-card",
+     "category": "Credit Cards",
+     "title": "Purchase Premium Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/harley-davidson-diners-club-credit-card",
+     "category": "Credit Cards",
+     "title": "Harley Davidson Diners Club Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/maruti-suzuki-nexa-allmiles-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/best-price-save-max-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/accounts-receivables-solution",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-platinum-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-credit-card-rewards",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-premium-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/business-money-back-annual-spend-benefit",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-platinum-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-moneyback-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/best-price-save-smart-credit-card",
+     "category": "Credit Cards",
+     "title": "Apply for Best Price Save Smart Credit Card & Enjoy Offers | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/paytm-select-business-credit-card",
+     "category": "Credit Cards",
+     "title": "Paytm Select Business Credit Card Benefits | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-money-back-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-mega-saver-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/hdfc-bank-upi-rupay-biz-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/paytm-hdfc-bank-business-credit-card",
+     "category": "Credit Cards",
+     "title": "Paytm HDFC Bank Business Credit Card for Business Spends | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/central-travel-account-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-world-master-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/corporate-visa-signature-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-black-metal-edition-credit-card-test",
+     "category": "Credit Cards",
+     "title": "Diners Club Black Metal Edition Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/csc-small-business-moneyback-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-corporate-regalia-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-regalia-annual-spends-benefit",
+     "category": "Credit Cards",
+     "title": "Annual Spends benefit Terms and Conditions",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/commercial-credit-cards-service-portal",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-corporate-moneyback-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-regalia-comprehensive-protection",
+     "category": "Credit Cards",
+     "title": "Business Corporate Regalia Credit Card - Comprehensive Protection Terms and Conditions | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-regalia-priority-pass-membership",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-regalia-first-annual-spends-benefit",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/business-regalia-best-in-class-rewards-programme",
+     "category": "Credit Cards",
+     "title": "BEST IN CLASS REWARDS PROGRAMME Terms and Conditions",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/hdfc-bank-sap-concur-black-corporate-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/hdfc-bank-sap-concur-prime-corporate-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/best-price-save-max-credit-card-comprehensive-protection",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/hdfc-bank-sap-concur-black-corporate-credit-card-mastercard-lounge-key",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/claim-rewards",
+     "category": "Credit Cards",
+     "title": "Credit Card Rewards: How to Redeem Points Easily | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/personal-mitc",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/purchase-mitc",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/reward-points",
+     "category": "Credit Cards",
+     "title": "Check Credit Card Reward Points Online | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/corporate-mitc",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/set-card-control",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/activation-offers",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/card-tokenisation",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/limit-enhancement",
+     "category": "Credit Cards",
+     "title": "Credit Card Limit Enhancement - Increase Credit Card Limit | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card/redemption",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/credit-card-upgrade",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/biz-grow/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": "Check IRCTC Credit Card Eligibility Criteria Online | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card/value-chart",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-credit-card/value-chart",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/chip-pin-credit-card",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/fee-waiver-condition",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/biz-power/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/bharat-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/activation-guidelines",
+     "category": "Credit Cards",
+     "title": "Credit Card Activation - How to activate Credit Card | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/regalia-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/important-notification",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/simple-rewards-program",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/superia-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/retailio-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": "Eligibility Criteria of Retalio Credit Card Online| HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/retailio-credit-card/value-chart",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/cards/services/emandate-for-debit-credit-cards",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/all-miles-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/track-credit-card-status",
+     "category": "Credit Cards",
+     "title": "Track your Credit Card Application Status Online | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/solitaire-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/biz-grow/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": "2026-12-17T03:22:38.284562Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/irctc-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/money-back-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/credit-cards-bill-payment",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/bharat-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/freedom-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-mobile-credit-card/value-chart",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/regalia-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/superia-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": "Superia Credit Card Fees & Charges | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/pixel-go-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/platinum-plus-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/regalia-first-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/retailio-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/credit-card-activation-offer",
+     "category": "Credit Cards",
+     "title": "Credit Card Activation Offer | Benefits in first 4 months",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/credit-card-referral-program",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": "Shoppers Stop Credit Card Eligibility Requirement |HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-credit-card/value-chart",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/titanium-edge-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": "Titanium Edge Credit Card Eligibility Criteria - HDFC Bank Eligibility",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/all-miles-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card/redemption",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": "Moneyback Plus Eligibility Criteria - HDFC Bank Eligibility",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-business-credit-card/value-chart",
+     "category": "Credit Cards",
+     "title": "Paytm HDFC Business Credit Card Benefits & Value Chart | HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/pine-labs-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/solitaire-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": "Visa Credit Card Eligibility Criteria - HDFC Bank",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/doctors-superia-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/hog-diners-club-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/money-back-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/pixel-play-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/platinum-plus-credit-card/documentation",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/365-days-activation-guidelines",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-privilege-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/freedom-card-credit-card-old/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card/value-chart",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/world-mastercard-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/biz-black-credit-card/onboarding",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/biz-first-credit-card/onboarding",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card/value-chart",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-black-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-miles-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-mobile-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-select-credit-card/activation-steps",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-select-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/xpressway/insta-services/track-your-credit-card-status",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/biz-black-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/flipkart-wholesale-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-digital-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/pine-labs-pro-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/platinum-edge-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/platinum-plus-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/regalia-activ-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/regalia-first-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/key-fact-statement-purchase-cards",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/titanium-edge-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/tmc-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-premium-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-rewardz-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/hdfc-bank-upi-rupay-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/indianoil-hdfc-bank-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/indianoil-hdfc-bank-credit-card/value-chart",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/intermiles-platinum-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/moneyback-plus-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/paytm-business-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/platinum-times-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/key-fact-statement-corporate-cards",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/paytm-credit-card-activation-steps",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/shoppers-stop-black-credit-card/value-chart",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/titanium-times-card-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/visa-signature-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-xl-indigo-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-xl-indigo-credit-card/value-chart",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-privilege-old-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/doctors-regalia-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/doctors-superia-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/hog-diners-club-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/intermiles-signature-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/marriott-bonvoy-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/services/regalia-gold-credit-card-activation",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/giga-business-credit-card/onboarding",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": "2026-12-17T03:22:38.284562Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/fleet-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-privilege-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/freedom-card-credit-card-old/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/jetprivilege-titanium-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/world-mastercard-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/xpressway/insta-services/credit-card-activation-guidelines",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/dealer-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/6e-rewards-indigo-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-black-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-miles-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/intermiles-diners-club-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/teachers-platinum-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/biz-black-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/business-credit-cards/biz-power-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/tata-neu-plus-hdfc-bank-credit-card/eligibility",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/tata-neu-plus-hdfc-bank-credit-card/value-chart",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/commercial-credit-cards/purchase-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.hdfc.bank.in/credit-cards/diners-club-premium-credit-card/fees-and-charges",
+     "category": "Credit Cards",
+     "title": null,
+     "is_priority": false,
+     "last_checked_at": null,
+     "last_change_at": null,
+     "change_count_30d": 0
+    }
+   ]
+  },
+  "icici": {
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "coverage_status": "covered",
+   "total_pdp_count": 3113,
+   "truncated": true,
+   "pdps": [
+    {
+     "url": "https://www.icici.bank.in/",
+     "category": "Homepage",
+     "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online",
+     "is_priority": true,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
+     "category": "FD / Deposits",
+     "title": "FD Interest Rates - Check Latest Fixed Deposit Rates | ICICI Bank",
+     "is_priority": true,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-interest-rates",
+     "category": "Personal Loan",
+     "title": "Personal Loan Interest Rate (Dec'26) - Starts @ 10.25% | ICICI Bank",
+     "is_priority": true,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
+     "url": "https://www.icici.bank.in/offers/yatra-credit-card-offer",
+     "category": "Credit Cards",
+     "title": "Yatra Offer",
+     "is_priority": false,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": null,
+     "change_count_30d": 0
+    },
+    {
      "url": "https://www.icici.bank.in/offers/iphone-credit-card-offer",
      "category": "Credit Cards",
      "title": "iPhone Credit Card Offer \u2013 ICICI Bank No-Cost EMI Deal",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2939,7 +5621,7 @@
      "category": "Credit Cards",
      "title": "MakeMyTrip Offer - Get up to 30% off",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3045,9 +5727,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/phonepe-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "PhonePe offer - Get Rs.50 off on Electricity bill",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3162,9 +5844,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Credit Card - Apply Credit Card Online & Get Instant Approval",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3227,16 +5909,16 @@
      "category": "Credit Cards",
      "title": "Airbnb Offer - Get Rs. 2500 off on First Booking",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
     {
      "url": "https://www.icici.bank.in/offers/credit-card/apple-watch-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Apple Watch Series 3 Offers - Get Rs. 5000 Cashback on Apple Watch",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3297,9 +5979,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/vijay-sales-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Save up to 7.5% at Vijay Sales",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3486,9 +6168,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/apple-iphone-x-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Apple iPhone X Offer - Get cashback Rs.10,000",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3497,7 +6179,7 @@
      "category": "Credit Cards",
      "title": "Flipkart Apple Week offer",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3630,9 +6312,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/spar-hypermarket-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Get 10% cashback on SPAR Hypermarket",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3684,9 +6366,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/no-extra-cost-emi-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "No Extra Cost EMI offer",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3774,9 +6456,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/rh-mastercard-icici-bank",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Get an opportunity to experience an engaging session Rajkumar Hirani: A Priceless Connect by ICICI Bank & Mastercard",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3821,7 +6503,7 @@
      "category": "Credit Cards",
      "title": "Hertz Car Rental",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4233,9 +6915,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/cancellation",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Request ICICI Bank Credit Card Cancellation Online",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4260,18 +6942,18 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "ICICI Bank Sapphiro Credit Card: Travel and Lifestyle Rewards",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/culinary-treat",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Culinary Treats Program With Exclusive Credit Card Offers - ICICI Bank",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4332,9 +7014,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "ICICI Bank Coral Credit Card \u2013 Your First Step to Financial Freedom",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4352,9 +7034,9 @@
      "category": "Credit Cards",
      "title": "ICICI Bank Rubyx Credit Card | Lounge Access Benefits and Reward",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/rupay-credit-card",
@@ -4424,9 +7106,9 @@
      "category": "Credit Cards",
      "title": "ICICI Bank Emeralde Credit Card - Experience Premium Privileges",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/airport-lounge-access",
@@ -4476,9 +7158,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Amazon Pay ICICI Bank Credit Card \u2013 Apply Online",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4494,9 +7176,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/adani-icici-credit-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Apply for Adani One ICICI Bank Credit Card Online",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4584,9 +7266,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/pm-svanidhi-rupay-credit-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "PM SVANidhi RuPay Credit Card",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4602,9 +7284,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Times Black ICICI Bank Credit Card | Perks and Rewards",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4631,7 +7313,7 @@
      "category": "Credit Cards",
      "title": "ICICI Bank Platinum Business Card",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4730,16 +7412,16 @@
      "category": "Credit Cards",
      "title": "Instant EMI, EMI on Request on ICICI Credit Card - ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/experience/insurance-tnc",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Credit Card Insurance Terms & Conditions | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4755,9 +7437,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/experience/dreamfolks-tnc",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Dreamfolks Lounge Access Terms & Conditions | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4791,9 +7473,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products/balance-transfer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Balance Transfer on ICICI Bank Credit Cards \u2013 Quick and Hassle-Free Transfer",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4836,9 +7518,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/platinum-credit-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "MakeMyTrip ICICI Bank Platinum Card: Travel Perks & Lounge Access",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4883,16 +7565,16 @@
      "category": "Credit Cards",
      "title": "Emirates Skywards ICICI Bank Emeralde Credit Card \u2013 Apply Online",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-20T06:08:43.897229Z",
      "change_count_30d": 1
     },
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-sapphiro",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Emirates Sapphiro credit Cards - Apply Online | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4991,7 +7673,7 @@
      "category": "Credit Cards",
      "title": "MakeMyTrip ICICI Bank Platinum Credit Card Terms & Conditions",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5000,16 +7682,16 @@
      "category": "Personal Loan",
      "title": "NRI Personal Loan in India \u2013 Apply for NRI Loan Online | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan",
      "category": "Personal Loan",
-     "title": null,
+     "title": "Personal Loan - Apply for Personal Loan Online Starting @ 10.25% p.a*",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5090,7 +7772,7 @@
      "category": "Personal Loan",
      "title": "Personal Loan in surat",
      "is_priority": false,
-     "last_checked_at": "2026-12-22T22:23:28.212187Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5144,9 +7826,9 @@
      "category": "Personal Loan",
      "title": "Apply for a Instant Personal Loan in Vadodara | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/ahmedabad",
@@ -5180,7 +7862,7 @@
      "category": "Personal Loan",
      "title": "Apply for a Instant Personal Loan in Coimbatore | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5205,9 +7887,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/top-up-loan",
      "category": "Personal Loan",
-     "title": null,
+     "title": "Top up Loan - Apply for Top up on your Personal Loan - ICICI Bank",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5252,7 +7934,7 @@
      "category": "Personal Loan",
      "title": "ICICI Bank Personal Loan for Online Courses",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5261,7 +7943,7 @@
      "category": "Personal Loan",
      "title": "Personal Loans Processing Fee and Services Charges | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5324,9 +8006,9 @@
      "category": "Personal Loan",
      "title": "Personal Loan Application Process: Apply Online | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-22T22:23:28.212187Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/1-lakh-personal-loan",
@@ -5459,7 +8141,7 @@
      "category": "Homepage",
      "title": "Request Rejected",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     }
@@ -5477,25 +8159,25 @@
      "category": "Homepage",
      "title": "Personal Banking | Internet Banking | Corporate, NRI Banking Services Online - Axis Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/deposits/fixed-deposits/fd-interest-rates",
      "category": "FD / Deposits",
      "title": "FD Interest Rates - Check Fixed Deposit Interest Rates (Dec 2026) | Axis Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
-     "last_change_at": "2026-12-21T23:47:29.379054Z",
-     "change_count_30d": 1
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 2
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card",
      "category": "Credit Cards",
      "title": "Credit Card - Apply for Credit Card Online & Get Instant Approval | Axis Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-23T22:07:30.046460Z",
      "change_count_30d": 1
     },
@@ -5531,16 +8213,16 @@
      "category": "Credit Cards",
      "title": "Avail Credit Card Offers | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/important-links/credit-card",
      "category": "Credit Cards",
      "title": "Useful Links - Credit Card | Authentication, ATM Pin | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5720,9 +8402,9 @@
      "category": "Credit Cards",
      "title": "Best Credit Cards for Shopping Online (2026) | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/payments/pay/credit-card-bill-payments",
@@ -5738,9 +8420,9 @@
      "category": "Credit Cards",
      "title": "Apply for Lifestyle Credit Cards Online in India | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/miles-more-credit-card",
@@ -5756,9 +8438,9 @@
      "category": "Credit Cards",
      "title": "SUPERMONEY RuPay Credit Card - UPI Cashback, No Fees & More | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/important-links/credit-card/card-benefits",
@@ -5837,9 +8519,9 @@
      "category": "Credit Cards",
      "title": "Apply Credit Card for Housewives Online in India | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/lifetime-free-credit-card",
@@ -5927,9 +8609,9 @@
      "category": "Credit Cards",
      "title": "Apply for a Instant Loan on Credit Card | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/pride-signature-credit-card",
@@ -5954,7 +8636,7 @@
      "category": "Credit Cards",
      "title": "Apply for Magnus Credit Card Online in India | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5981,7 +8663,7 @@
      "category": "Credit Cards",
      "title": "IndiGo Axis Bank Credit Card \u2013 Apply & Get \u20b91200 Voucher & Travel Benefits",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6116,7 +8798,7 @@
      "category": "Credit Cards",
      "title": "Test Your Knowledge of Credit Cards | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6314,7 +8996,7 @@
      "category": "Credit Cards",
      "title": "Useful Links \u2013 Commercial Credit Card | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6341,9 +9023,9 @@
      "category": "Credit Cards",
      "title": "Check Corporate Card with Individual Liability | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/offers/tupperware-offers/20-percent-off-sitewide-on-rupay-credit-card",
@@ -6386,7 +9068,7 @@
      "category": "Credit Cards",
      "title": "Total Control on Your Credit Card Functionalities | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6449,7 +9131,7 @@
      "category": "Credit Cards",
      "title": "Tiered Benefits - ATLAS Credit Card - Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6611,9 +9293,9 @@
      "category": "Personal Loan",
      "title": "\u20b93 Lakh Loan - Avail \u20b93 Lakh Personal Loan in India | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/loans/personal-loan/5-lakh-personal-loan",
@@ -6936,8 +9618,8 @@
      "title": "Compare Savings Accounts & Choose the Best Option | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-23T22:07:30.046460Z",
-     "last_change_at": "2026-12-23T22:07:30.046460Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/accounts/savings-account/insurance-agent-account",
@@ -6953,9 +9635,9 @@
      "category": "Savings Account",
      "title": "Open Liberty Savings Account with Higher Transaction Limits | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/accounts/savings-account/pension-savings-account",
@@ -6998,7 +9680,7 @@
      "category": "Savings Account",
      "title": "Open ARISE Women\u2019s Savings Account Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7034,9 +9716,9 @@
      "category": "Savings Account",
      "title": "Savings Account Interest Rates in India (Dec 2026) | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/accounts/savings-account/liberty-digital-savings-account",
@@ -7052,7 +9734,7 @@
      "category": "Savings Account",
      "title": "Open Burgundy Digital Savings Account Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7098,8 +9780,8 @@
      "title": "BSBDA Account - Open Basic Savings Bank Deposit Account | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-23T22:07:30.046460Z",
-     "last_change_at": "2026-12-23T22:07:30.046460Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/accounts/savings-account/easy-access-digital-savings-account",
@@ -7178,9 +9860,9 @@
      "category": "Current Account",
      "title": "Open a Retail Current Account Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/business-banking/digital-current-account",
@@ -7322,7 +10004,7 @@
      "category": "Current Account",
      "title": "Open Channel One Current Account | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7340,9 +10022,9 @@
      "category": "Current Account",
      "title": "Open Current Account for Jewellers Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/business-banking/current-account/current-account-gem-pool-account",
@@ -7412,7 +10094,7 @@
      "category": "Current Account",
      "title": "Current Account Global Business 2.0 - Throughput Linked Concession | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7475,18 +10157,18 @@
      "category": "FD / Deposits",
      "title": "Tax Saver Fixed Deposit - Open Tax Saver FD Online in India | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/loans/loan-against-fixed-deposit",
      "category": "FD / Deposits",
      "title": "Loan Against Fixed Deposit - Apply for Loan Against FD Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/ibu-gift-city/retail-term-deposit",
@@ -7574,7 +10256,7 @@
      "category": "FD / Deposits",
      "title": "Change in Interest Calculation Methodology",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7628,9 +10310,9 @@
      "category": "Home Loan",
      "title": "Top-Up Loan for NRI - Apply For NRI Home Loan Top Up Online - Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/loans/home-loan/asha-home-loan",
@@ -7664,9 +10346,9 @@
      "category": "Home Loan",
      "title": "Apply for a Home Loan in Pune Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/loans/home-loan/saakaar-home-loan",
@@ -7745,9 +10427,9 @@
      "category": "Home Loan",
      "title": "Apply for \u20b95 lakh Home Loan EMI Tenure upto 10 Years | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/loans/home-loan/1-crore-home-loan-emis",
@@ -7826,9 +10508,9 @@
      "category": "Home Loan",
      "title": "Apply for \u20b945 lakh Home Loan EMI Tenure upto 10 Years | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/loans/home-loan/50-lakh-home-loan-emis",
@@ -7853,9 +10535,9 @@
      "category": "Home Loan",
      "title": "Fast Forward Home Loan Online - Get 12 EMIs OFF | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/loans/home-loan/home-loan-in-ahmedabad",
@@ -7898,9 +10580,9 @@
      "category": "Home Loan",
      "title": "Super Saver Home Loans - Apply for Super Saver Home Loans | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/loans/home-loan/shubh-aarambh-home-loan",
@@ -8033,9 +10715,9 @@
      "category": "Car / Auto Loan",
      "title": "Apply for Car Loan Online - Up to 100% On-Road Price | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/loans/two-wheeler-loans",
@@ -8060,18 +10742,18 @@
      "category": "Car / Auto Loan",
      "title": "Car Loan Eligibility - Check Eligibility Criteria for Car Loan | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/loans/car-loan/used-car-loan",
      "category": "Car / Auto Loan",
      "title": "Used Car Loan - Apply for Second Hand Car Loan Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/loans/car-loan/loan-against-car",
@@ -8222,7 +10904,7 @@
      "category": "Savings Account",
      "title": "Savings Account - Open Savings Bank Account Online | IndusInd Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-22T22:23:28.212187Z",
      "change_count_30d": 1
     },
@@ -8231,7 +10913,7 @@
      "category": "Credit Cards",
      "title": "Credit Card - Apply for a Credit Card Online & Get Instant Approval",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-23T22:07:30.046460Z",
      "change_count_30d": 1
     },
@@ -8240,16 +10922,16 @@
      "category": "FD Rates",
      "title": "IndusInd Bank Interest Rates | FCNR / RFC Deposits Rates | Recurring Deposits Rates",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
-     "last_change_at": "2026-12-23T22:07:30.046460Z",
-     "change_count_30d": 5
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_change_at": "2026-12-24T22:10:17.691099Z",
+     "change_count_30d": 6
     },
     {
      "url": "https://www.indusind.bank.in/in/en/personal/loans/personal-loan-interest-rate.html",
      "category": "Personal Loan",
      "title": "Personal Loan Interest Rates Starting @10.49 p.a. | IndusInd Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     }
@@ -8293,7 +10975,7 @@
      "category": "Personal Loan",
      "title": "Radware Page",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": "2026-12-22T22:23:28.212187Z",
      "change_count_30d": 1
     },
@@ -8302,7 +10984,7 @@
      "category": "FD Rates",
      "title": "Radware Page",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8311,7 +10993,7 @@
      "category": "Savings Account",
      "title": "Radware Page",
      "is_priority": true,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8320,7 +11002,7 @@
      "category": "Credit Cards",
      "title": "Radware Page",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8347,7 +11029,7 @@
      "category": "Credit Cards",
      "title": "Credit card offers",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8419,7 +11101,7 @@
      "category": "Credit Cards",
      "title": "RuPay Credit Card UPI",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -9074,9 +11756,9 @@
     {
      "url": "https://www.federal.bank.in/personal-loans",
      "category": "Personal Loan",
-     "title": "Radware Block Page",
+     "title": "Radware Page",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -9443,9 +12125,9 @@
     {
      "url": "https://www.federal.bank.in/savings-accounts-products",
      "category": "Savings Account",
-     "title": "Radware Block Page",
+     "title": "Radware Page",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
+     "last_checked_at": "2026-12-24T22:10:17.691099Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
