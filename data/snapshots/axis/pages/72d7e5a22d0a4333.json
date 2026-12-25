@@ -2,7 +2,7 @@
  "ctas": [
   "Apply Now"
  ],
- "hash": "ed78652c59c0bd89",
+ "hash": "018aede099e87de9",
  "headings": [
   "Credit Card Services - Useful Links"
  ],
@@ -219,6 +219,9 @@
   "GST and other taxes, cess, etc. as mandated by the Govt. from time to time will be applicable on Processing Fee, Foreclosure fee and interest amount and will be billed in the same statement in which the above charges are levied.",
   "Bank reserves its absolute right at any time without previous notice to add, alter, modify, change or vary all or any of these Terms and Conditions or to replace, wholly or in part, this program/ scheme by another scheme, whether similar to this scheme or not, or to withdraw it altogether and the same shall be binding on the Card-holder at all times and the Card-holder shall abide by the same. If, this program/ scheme is withdrawn, those who have opted for this program/ scheme shall continue to avail the benefit to pay outstanding balance through EMIs in respect already approved conversion under this program/ scheme. The Card-holder opting to this program/ scheme shall not hold the Bank responsible or liable for any actions, claims, demands, losses, damages, costs, charges, and expenses that Card-holder may suffer, sustain or incur by way of or under this program/ scheme. The Card-holder shall also indemnify the Bank from any actions, claims, demands, losses, damages, costs, charges, and expenses which if, suffer, sustain or incur. All and any disputes arising from the EMI facility granted under the \u201cBalance on EMI Program\u201d shall be subject to the exclusive jurisdiction of the courts of Mumbai. All these terms and conditions including those mentioned on the Bank\u2019s website shall be subject to applicable RBI guidelines issued from time to time and prevailing law and regulations.",
   "No foreclosure charges will be levied if EMI is cancelled within 7 days of booking but processing fees charged will not be reversed.",
+  "Fraudulent Electronic Banking Transactions",
+  "The Customer availing Electronic Banking Transaction (EBT) facilities, other than ATM cash withdrawals, shall mandatorily provide a valid registered mobile number and wherever available, an email address with the Bank.",
+  "The customer shall report any fraudulent Electronic Banking Transaction to the Bank and lodge a complaint through National Cyber Crime Reporting Portal or National Cyber Crime Helpline (1930) at the earliest but not later than five calendar (5) days from the date of occurrence of the transaction. The longer the time taken to notify the Bank, the higher will be the risk of loss to customer and to the Bank.",
   "Worried about revealing your credit card details on the Internet? Axis Bank presents the eShop Card. A virtual credit card that allows you to shop online securely without divulging your credit card details. All you need is your Axis Bank Credit Card and an Internet connection!",
   "How?",
   "Register",
@@ -350,7 +353,10 @@
   "If full/partial refund is received against the same authorisation id before EMI conversion, then transaction may not get converted into EMI",
   "Transactions on cards under Mobile Lost (ML Block) status may be eligible for Merchant EMI conversion, subject to Bank policies and eligibility criteria.",
   "Details of the applicable charges on transactions undertaken using select RuPay credit cards are available in the communication issued by the Bank and as amended from time to time.",
-  "The TAT for Merchant EMI conversion is 10 working days",
+  "The TAT for Merchant EMI conversion is 6 working days.",
+  "Under No-Cost EMI, the Bank charges interest on EMI transactions at the rate applicable to the tenure selected by the customer. No-Cost EMI does not mean that the Bank does not charge interest.",
+  "The No-Cost benefit comes from an upfront discount given on the transaction by the merchant or the brand, as shown to the customer at the time of purchase. This discount is not a waiver of interest by the Bank.",
+  "The customer is liable to pay the interest, any applicable fees and charges, and GST on them, as shown in the EMI repayment schedule.",
   "In the event of EMI transaction through merchant websites, customer will have to call the Axis Bank customer service 1800 4030 / 1800 4080 / 1800 8911 (Toll Free) and request for cancellation, if the full refund amount is received by Bank from online merchant or aggregator towards the original transaction.",
   "Merchant EMI transactions will not be cancelled in case of partial refund from the merchant or the aggregator.",
   "EMI will be closed within 5 working days of receipt of information from the merchant or the aggregator.",
@@ -371,6 +377,7 @@
   "A one-time processing fee of 2 % of loan amount or \u20b9 500 whichever is higher will be applicable + GST",
   "ROI applicable is Up to 21%",
   "GST will be applicable on all fees, interest charges and foreclosure charges",
+  "The TAT for Merchant EMI conversion is 10 working days",
   "In the event of EMI/ILCC cancellation, the cardholder must contact the Axis Bank Phone Banking team to initiate the cancellation process as mentioned under Customer Redressal.",
   "In case a customer opts to cancel the Merchant EMI for which instant cashback was availed at the time of booking, then this EMI cancellation will be treated as a foreclosure. In such cases, applicable foreclosure charges of 3% of Principal outstanding at the time of cancellation + GST and other applicable taxes, cess, etc. (as mandated by Govt. from time to time) will be levied as a Foreclosure charge, within the next 120 days of EMI cancellation/foreclosure. Additionally, the processing fees which were waived during the initial stage shall be levied to the customer along with GST. This will be levied within the next 120 days of EMI cancellation/foreclosure.",
   "Any EMI / loan availed from the bank will imply all charges applicable such as Processing Fee, Interest, Foreclosure charge & GST wherever applicable.",

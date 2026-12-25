@@ -165,13 +165,13 @@
   "title": "Radware Block Page"
  },
  "https://www.federal.bank.in/banking-bytes/savings-accounts": {
-  "baseline": false,
+  "baseline": true,
   "consecutive_failures": 0,
   "file": "f9967c32499d046f.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=d045af09-b8b4-429d-9566-01c3e346e681&ssb=64785303592&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fbanking-bytes%2Fsavings-accounts&ssi=762789e6-e42i-417b-b1a2-3b1e8ceabf88&ssk=botmanager_support@radware.com&ssm=16146600943355321107028966808810&ssn=78ecdbf96759da68ee813faf1ce833aba181c4727afc-f15f-4bf7-bf238b&sso=672521a8-e94485687deb29cc09676b36703ea490a128c5c76edcb88e&ssp=19424335021797695578179763285638846&ssq=45854316410349185433964103883572454768789&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjNDcyN2FmYy1mMTVmLTRiZjctYjFhOC1lOTQ0ODU2ODdkZWIxLTE3OTc2NjQxMDMxMTIwLTAwMWM1NmZjOTFiNjM2MDkzNWUxMCIsInV6bXgiOiI3ZmMwMDA1ZmMxYjczNC0zYjc4LTQ1ZDUtOTBlNS00N2I5ZDc4NmYxYTMxLTE3OTc2NjQxMDMxMTIwLTAxMmRiMDlmYjlhMzNkMTIwNzYxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/banking-bytes/savings-accounts",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Savings Account",
-  "title": "Radware Block Page"
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/benefits-of-taking-an-education-loan": {
   "baseline": true,
@@ -411,13 +411,13 @@
   "title": "Radware Block Page"
  },
  "https://www.federal.bank.in/credit-card-emi": {
-  "baseline": false,
+  "baseline": true,
   "consecutive_failures": 0,
   "file": "9747bce6770a143c.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=fffc89da-1b86-4686-ace4-6de22045be24&ssb=74679377372&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcredit-card-emi&ssi=26e9f78b-e42i-4960-971d-0f24288a1d4a&ssk=botmanager_support@radware.com&ssm=91000645118927108108846394914815&ssn=b589a906723d746f3cc00905e690d4ad97d6ca9717a9-0f3f-4fb3-845247&sso=3064bdbb-3dcce1d4c18910acf7bffbce5413d3be29af22591cedc9e5&ssp=30572661311797611749179768526044978&ssq=27173076406191673353364061707141759528435&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDBjYTk3MTdhOS0wZjNmLTRmYjMtOGRiYi0zZGNjZTFkNGMxODkxLTE3OTc2NjQwNjExMTIwLTAwMWU3NGU3YjdjOTkxNWI0N2YxMCIsInV6bXgiOiI3ZmMwMDBiYWQ0NTQ5Yi01ZGRjLTQ0MzctODg4NS01YjkwZTA4NzFmN2IxLTE3OTc2NjQwNjExMTIwLTAxMjgxOGM0MTE4NTUxYmIxZTMxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/credit-card-emi",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Credit Cards",
-  "title": "Radware Block Page"
+  "title": "Credit Card EMI \u2013 Flexible Tenure & Cashback Offers | Federal Bank"
  },
  "https://www.federal.bank.in/credit-card-emi-availed": {
   "baseline": false,
@@ -483,10 +483,10 @@
  },
  "https://www.federal.bank.in/credit-card-offers": {
   "baseline": true,
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "file": "3b2ef0b0110f9ac5.json",
   "final_url": "https://www.federal.bank.in/credit-card-offers",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Credit Cards",
   "title": "Credit card offers"
  },
@@ -540,7 +540,7 @@
   "consecutive_failures": 0,
   "file": "a599f7524bc04232.json",
   "final_url": "https://www.federal.bank.in/credit-cards",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Credit Cards",
   "title": "Radware Page"
  },
@@ -671,7 +671,7 @@
   "consecutive_failures": 0,
   "file": "c9a746475e659c85.json",
   "final_url": "https://www.federal.bank.in/deposit-rate",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "FD Rates",
   "title": "Radware Page"
  },
@@ -679,10 +679,10 @@
   "baseline": true,
   "consecutive_failures": 0,
   "file": "419436fed4cdd452.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=0ff3b9ce-167b-4ce5-b28e-3ed090d6971d&ssb=02332399800&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fdeposits&ssi=eff5e8b9-e42i-4e2d-a932-7da16a7d7aed&ssk=botmanager_support@radware.com&ssm=26219811140849223103066717775204&ssn=f605f0e758d3e2478069bccfa9e8fb84ded96f7f5abd-0732-4aa3-9e7afd&sso=068de33f-2d08582b7deaa0c8bffb1aa698435edc924f36046fe7cacf&ssp=47313128671797675245179767664722660&ssq=35201186410777365357364107746256051977251&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA2ZjdmNWFiZC0wNzMyLTRhYTMtOTMzZi0yZDA4NTgyYjdkZWExLTE3OTc2NjQxMDcxMzEwLTAwMTFkYjNjNmY4N2Y0MzRmYWIxMCIsInV6bXgiOiI3ZmMwMDA3ZDliZWRhOC1lMGRlLTRkZGYtOWYwOC0wOTg5N2E1NThmMmUxLTE3OTc2NjQxMDcxMzEwLTAxMjJiMDk2MDhlMjFiNWY1ZjAxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/deposits",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "FD / Deposits",
-  "title": "Radware Block Page"
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/difference-between-debit-cards-and-credit-cards": {
   "baseline": false,
@@ -707,7 +707,7 @@
   "consecutive_failures": 0,
   "file": "7935b36a7aab1cd1.json",
   "final_url": "https://www.federal.bank.in/digital-personal-loans",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Personal Loan",
   "title": "Radware Page"
  },
@@ -840,10 +840,10 @@
   "baseline": true,
   "consecutive_failures": 0,
   "file": "570931765e601dfc.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=b456d09c-08fd-4ffe-9a99-967893dae22d&ssb=21727311301&ssc=https%3A%2F%2Fwww.federal.bank.in%2Ffcnr-b-deposits&ssi=4e169f5e-e42i-4368-8a2d-b381b34e58d5&ssk=botmanager_support@radware.com&ssm=45318287007768401106598603847431&ssn=05c1487f7188d1d04c3fdf641926a83b34de87a84373-fb06-484e-aff59d&sso=6aad335a-32162de6aa714658fd583440899cf8473605beb41b3fcb28&ssp=30554100461797625091179763026165540&ssq=40117926417343103322164173842436525767160&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwZjkyZmZlZmUtMWNhMS00NWQ2LWJkYmYtZjMzODdhODM3NzMxMS0xNzk3NjY0MTczMTA4MC0wMTIxZmMzYTUwMmY5MmRhMjgzMTAiLCJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDg3YTg0MzczLWZiMDYtNDg0ZS1hMzVhLTMyMTYyZGU2YWE3MTEtMTc5NzY2NDE3MzEwODAtMDAxMDE1MDZiMGIyNjIwYWFlMTEwIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/fcnr-b-deposits",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "NRI Accounts",
-  "title": "Radware Block Page"
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/fcnr-cash-certificate": {
   "baseline": true,
@@ -1627,19 +1627,19 @@
   "baseline": true,
   "consecutive_failures": 0,
   "file": "c14279829c9d9a53.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=4dedd7c9-6b54-4eb8-8def-48650f8a1d14&ssb=71385366825&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fnre-prospera-savings-account&ssi=1ccf5d27-e42i-475a-91ce-22f41fb83803&ssk=botmanager_support@radware.com&ssm=35865493106580747105884119161752&ssn=8d46709b9c5f4cac047a0563079f1aeb72f3720d386d-99b6-4f4b-9a0830&sso=2d16f1b1-a2cf370b5d89a4547c7026f310d510b0fdf30d8b2364220c&ssp=02256377821797603915179764165505366&ssq=21610836409941439717464099532952317797607&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA3MjBkMzg2ZC05OWI2LTRmNGItOTFiMS1hMmNmMzcwYjVkODkxLTE3OTc2NjQwOTkwOTkwLTAwMTE3ZjgwMjc0NWE2ZDhjZmQxMCIsInV6bXgiOiI3ZmMwMDA3NTQ1NmM3Yy0zOWJiLTQwNWEtOWU1OS01Y2E1ZTg2MGQ5ODcxLTE3OTc2NjQwOTkwOTkwLTAxMmIyMWUzN2ZlYzRiMzc1NTAxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/nre-prospera-savings-account",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Savings Account",
-  "title": "Radware Block Page"
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/nre-savings-accounts": {
   "baseline": true,
   "consecutive_failures": 0,
   "file": "b5b01a6de04efb0e.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=b0815008-3970-41f7-945e-53d4bb2aa67b&ssb=64940371571&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fnre-savings-accounts&ssi=1f571837-e42i-45f8-b46d-95b6abcbaedb&ssk=botmanager_support@radware.com&ssm=27886043447083575108260848083440&ssn=71b38758aea677ff3db7e2143bcc2753603609d250fe-85bd-4207-b29836&sso=5fba36e1-38a997930427aa7346c6129ad886f766426e28b34c0e9f53&ssp=12795200581797641848179766753219171&ssq=53039506409362543874064093327730887956419&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsIl9fdXptZiI6IjdmOTAwMDA5ZDI1MGZlLTg1YmQtNDIwNy1iNmUxLTM4YTk5NzkzMDQyNzEtMTc5NzY2NDA5MzI1MTAtMDAxNzY4YzYwNjhlNWMzNDVhMTEwIiwidXpteCI6IjdmYzAwMDA4NjFmODc4LWE4ODctNDg5MS04OTFjLTQ5MzBkOGFlODgwNDEtMTc5NzY2NDA5MzI1MTAtMDEyZTdiMGIwZDc1ODg5OGM2OTEwIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/nre-savings-accounts",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Savings Account",
-  "title": "Radware Block Page"
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/nri-car-loans": {
   "baseline": true,
@@ -1681,10 +1681,10 @@
   "baseline": true,
   "consecutive_failures": 0,
   "file": "5092a48b082baee3.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=fa904550-185f-4eb3-913e-abcfac5efd0b&ssb=75728373079&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fnro-savings-accounts&ssi=d9243e84-e42i-40ce-8e69-cc26b701fa53&ssk=botmanager_support@radware.com&ssm=05376530055593131109193765028612&ssn=16bbe912bd5c81b0b49e877875d94b7311d94414f543-1f78-4ca2-b22b88&sso=f9b3f669-6efd02758f6db8692e5fb17b19bfb089467ebb3456fe0721&ssp=94310132051797678430179769398085270&ssq=22828036409579324341764095948406845385803&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA0NDE0ZjU0My0xZjc4LTRjYTItYjY2OS02ZWZkMDI3NThmNmQxLTE3OTc2NjQwOTUxMTIwLTAwMTUyNzQ5NzhkMTVkYzU4MjcxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIiwidXpteCI6IjdmYzAwMGY1MjI2OTFiLWI2YmYtNDQwMy1hYTAzLTU5NmI2MTY0NGI4ZjEtMTc5NzY2NDA5NTExMjAtMDEyMmFlYjNiMTg2MmQ3NTBhOTEwIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/nro-savings-accounts",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Savings Account",
-  "title": "Radware Block Page"
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/onecard": {
   "baseline": true,
@@ -1950,10 +1950,10 @@
  },
  "https://www.federal.bank.in/rupay-credit-card-upi": {
   "baseline": true,
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "file": "34883e5489d26ad7.json",
   "final_url": "https://www.federal.bank.in/rupay-credit-card-upi",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Credit Cards",
   "title": "RuPay Credit Card UPI"
  },
@@ -2102,7 +2102,7 @@
   "consecutive_failures": 0,
   "file": "641820b12a95acee.json",
   "final_url": "https://www.federal.bank.in/savings-rate",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Savings Account",
   "title": "Radware Page"
  },
@@ -2199,10 +2199,10 @@
   "baseline": true,
   "consecutive_failures": 0,
   "file": "2b978b55a9bd5854.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=33580d55-d14e-4ca7-8ec0-ca5ff8b0af01&ssb=92782368206&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fstellar-savings-account&ssi=ba96a065-e42i-4255-ad77-b9eff580fb65&ssk=botmanager_support@radware.com&ssm=77009408669363942106726857954528&ssn=6088edc348fc3a07564095cc7375cce2adb0c33a7863-32ed-4a9a-a903d6&sso=8a56896d-a4b0a77af5b2f36befabaece60fe645bd8d293e638c49944&ssp=30898135681797624106179766280392219&ssq=95990516409703185870764097310093435537595&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMmVjYzJiMWQtNmZiNi00MzI3LTg3ZDgtNzhhZTg3MzdmNTk3MS0xNzk3NjY0MDk3MTIxMC0wMTJjMzQzODAyZjVmMTBkYWM3MTAiLCJfX3V6bWYiOiI3ZjkwMDBjMzNhNzg2My0zMmVkLTRhOWEtYTk2ZC1hNGIwYTc3YWY1YjIxLTE3OTc2NjQwOTcxMjEwLTAwMTFhMjA2YTMwZWI3YjQwMzQxMCIsInJkIjoiZmVkZXJhbC5iYW5rLmluIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/stellar-savings-account",
+  "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Savings Account",
-  "title": "Radware Block Page"
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/steps-for-credit-card-tokenization": {
   "baseline": false,
