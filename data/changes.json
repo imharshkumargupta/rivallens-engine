@@ -1,9 +1,957 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T22:09:07.642662Z",
+ "generated_at": "2026-12-26T21:03:20.884235Z",
  "history_days": 90,
  "change_count": 173,
  "changes": [
+  {
+   "id": "d9f2ae79dd293ea2",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/instant-cash-loan",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Instant Cash Loan - Apply for Cash Loan up to \u20b915 Lakh | IDFC FIRST Bank",
+   "title_after": "Instant Cash Loan - Apply for Cash Loan up to \u20b915 Lakh | IDFC FIRST Bank"
+  },
+  {
+   "id": "da5d2eeddfdc5b1f",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/70000-personal-loan",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Apply for 70000 Personal Loan Online at 9.99% | IDFC FIRST Bank",
+   "title_after": "Apply for 70000 Personal Loan Online at 9.99% | IDFC FIRST Bank"
+  },
+  {
+   "id": "b4bb4631e9955710",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/80000-personal-loan",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "\u20b980,000 Personal Loan Online at 9.99% | IDFC FIRST Bank",
+   "title_after": "\u20b980,000 Personal Loan Online at 9.99% | IDFC FIRST Bank"
+  },
+  {
+   "id": "2b3bfc7ec31c3b52",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/12-lakh-personal-loan",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "12 Lakh Loan - Apply for a \u20b912 Lakh Personal Loan Online @9.99% | IDFC FIRST Bank",
+   "title_after": "12 Lakh Loan - Apply for a \u20b912 Lakh Personal Loan Online @9.99% | IDFC FIRST Bank"
+  },
+  {
+   "id": "dd9cd34fdd3156fb",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/digital-personal-loan",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Digital Personal Loan Online - Instant Approval & Quick Disbursal | IDFC FIRST Bank",
+   "title_after": "Digital Personal Loan Online - Instant Approval & Quick Disbursal | IDFC FIRST Bank"
+  },
+  {
+   "id": "c2b88a1e947ab25a",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-in-bhopal",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?"
+   ],
+   "after": [
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Personal Loan In Bhopal Up To \u20b915 Lakh | IDFC FIRST Bank",
+   "title_after": "Personal Loan In Bhopal Up To \u20b915 Lakh | IDFC FIRST Bank"
+  },
+  {
+   "id": "10aea9afd74ce803",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-for-rs-35000-salary",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Personal Loan For \u20b935000 Salary - Rate @9.99% | IDFC FIRST Bank",
+   "title_after": "Personal Loan For \u20b935000 Salary - Rate @9.99% | IDFC FIRST Bank"
+  },
+  {
+   "id": "56726b6f9755e411",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-for-contractual-employees",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?"
+   ],
+   "after": [
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Personal Loan for Contractual Employees Up to \u20b915 Lakh | IDFC FIRST Bank",
+   "title_after": "Personal Loan for Contractual Employees Up to \u20b915 Lakh | IDFC FIRST Bank"
+  },
+  {
+   "id": "6e3b7562cb453fb6",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Savings Account",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Open IDFC FIRST Bank Savings Account in just 5 minutes",
+    "Bank smarter with India\u2019s #1 rated app",
+    "Exclusive Debit Card offers on top brands"
+   ],
+   "after": [
+    "Open Quantum+ Savings Account in just 5 minutes",
+    "Zero balance account with no minimum balance",
+    "Interest credited monthly",
+    "Instant digital account opening"
+   ],
+   "status": "new",
+   "title_before": "Savings Account - Open Bank Account Online in 5 Minutes | IDFC FIRST Bank",
+   "title_after": "Savings Account - Open Bank Account Online in 5 Minutes | IDFC FIRST Bank"
+  },
+  {
+   "id": "54a997956f91d9b1",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Savings Account",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/quantum-plus-savings-account/fees-and-charges",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Schedule of Charges for Quantum+ Savings Account",
+    "Account Closure",
+    "Average Balance (AMB)\u200b"
+   ],
+   "after": [
+    "Schedule of Charges for Quantum+",
+    "Schedule of Charges:",
+    "Account Closure Charges",
+    "NACH Mandate Registration charges",
+    "NACH return charges",
+    "Charges on Quantum+"
+   ],
+   "status": "new",
+   "title_before": "Quantum+ Savings Account Fees and Charges | IDFC FIRST Bank",
+   "title_after": "Quantum+ Savings Account Fees and Charges | IDFC FIRST Bank"
+  },
+  {
+   "id": "18869279360e48c0",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Car / Auto Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/car-loan",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "A new car loan is availed to help your purchase your dream car at affordable monthly EMIs."
+   ],
+   "after": [
+    "A new car loan is availed to help you purchase your dream car at affordable monthly EMIs."
+   ],
+   "status": "new",
+   "title_before": "Get Car Loan online - 50% Lower EMI and Interest Rate from 8.99% | IDFC FIRST Bank",
+   "title_after": "Get Car Loan online - 50% Lower EMI and Interest Rate from 8.99% | IDFC FIRST Bank"
+  },
+  {
+   "id": "dfbfce95b83efd00",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Rates & Charges",
+   "url": "https://www.idfcfirst.bank.in/gift-city/fees-and-charges",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Getting the Most from Your GIFT City Account: Features Customers Miss",
+    "Common Myths About GIFT City Banking Explained",
+    "Understanding Key Differences Between GIFT City, NRE & NRO Accounts",
+    "Investing in Global Markets? Discover How GIFT City Banking Benefits NRIs",
+    "Living in the UK? Avoid These NRI Banking Mistakes",
+    "Got Paid in Foreign Currency? How to Choose the Right NRI Account in India"
+   ],
+   "after": [
+    "Residing in the US? Here's How NRIs Can Use UPI for Payments in India",
+    "Sold Property in India? Here's How NRE and NRO Accounts Differ",
+    "Have \u20b950 Lakhs+ to Park in India? Here's How NRIs Can Choose the Right Accounts",
+    "Managing Money from Abroad? How Mobile Banking Helps NRIs Save and Invest",
+    "Juggling NRE, NRO and FCNR Accounts? Here's How to Manage Them with Ease",
+    "Moving a Lump Sum Between NRE Accounts? Here's How It Works"
+   ],
+   "status": "new",
+   "title_before": "GIFT City Fees and Charges | IDFC FIRST Bank",
+   "title_after": "GIFT City Fees and Charges | IDFC FIRST Bank"
+  },
+  {
+   "id": "005e1857bd5aedfe",
+   "company_id": "hdfc",
+   "company": "HDFC Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://www.hdfc.bank.in/interest-rates",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: ['7.65%'] -> ['7.60%']",
+   "before": [
+    "7.65%"
+   ],
+   "after": [
+    "7.60%"
+   ],
+   "status": "new",
+   "title_before": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank",
+   "title_after": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank"
+  },
+  {
+   "id": "3f04218e2cb3d132",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Savings Account",
+   "url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/basic-savings-bank-deposit-account",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "sitemap-deep",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "Account Sourced by Bank Employee: Maximum credit limit of \u20b95 lacs per financial year"
+   ],
+   "after": [
+    "Account Souced by Bank Employee: Maximum credit limit of \u20b95 lacs per financial year"
+   ],
+   "status": "new",
+   "title_before": "Basic Savings Bank Deposit Account | ICICI Bank",
+   "title_after": "Basic Savings Bank Deposit Account | ICICI Bank"
+  },
+  {
+   "id": "8cde65e4a24190e6",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Forex / Remittance",
+   "url": "https://www.icici.bank.in/corporate/forex-treasury-ser/remittances/fxretail",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1200 PEOPLE ARE INTERESTED"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Forex",
+   "title_after": "Forex"
+  },
+  {
+   "id": "413f5cbc962df238",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.icici.bank.in/personal-banking/loans/kisan-credit-card",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "2,454"
+   ],
+   "after": [
+    "2,202"
+   ],
+   "status": "new",
+   "title_before": "Kisan Credit Card - Agri & Rural banking",
+   "title_after": "Kisan Credit Card - Agri & Rural banking"
+  },
+  {
+   "id": "d10c5d27996029c5",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/fuel",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1,995 PEOPLE ARE INTERESTED"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Fuel Credit Card - Apply for HPCL Fuel Credit Card Online | ICICI Bank",
+   "title_after": "Fuel Credit Card - Apply for HPCL Fuel Credit Card Online | ICICI Bank"
+  },
+  {
+   "id": "6df15587643631fc",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/plus-cards",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "36,747 PEOPLE ARE INTERESTED"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "ICICI Bank Plus (Add-on) Card - Add-on Credit Card for your Family",
+   "title_after": "ICICI Bank Plus (Add-on) Card - Add-on Credit Card for your Family"
+  },
+  {
+   "id": "1f05786851755d8d",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-emeralde",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "CTA / journey change",
+   "importance": "Medium",
+   "summary": "CTA changed: ['Apply now'] -> ['APPLY NOW', 'Apply now']",
+   "before": [],
+   "after": [],
+   "status": "new",
+   "title_before": "Emirates Skywards ICICI Bank Emeralde Credit Card \u2013 Apply Online",
+   "title_after": "Emirates Skywards ICICI Bank Emeralde Credit Card \u2013 Apply Online"
+  },
+  {
+   "id": "4031f4cc32426e16",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Home Loan",
+   "url": "https://www.icici.bank.in/knowledge-hub/infographics/icici-convenient-repayment-options-for-home-loans",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "6 mins Read | 5 Months Ago",
+    "8 mins Read | 9 Months Ago"
+   ],
+   "after": [
+    "6 mins Read | 4 Days Ago",
+    "6 mins Read | 5 Days Ago",
+    "5 mins Read | 5 Months Ago",
+    "6 mins Read | 6 Months Ago",
+    "8 mins Read | 10 Months Ago",
+    "Volume 67"
+   ],
+   "status": "new",
+   "title_before": "Banking Blogs | Guide to Loans, Credit Cards, Insurance and Investments | ICICI Blog",
+   "title_after": "Banking Blogs | Guide to Loans, Credit Cards, Insurance and Investments | ICICI Blog"
+  },
+  {
+   "id": "cb53c0d833d4c613",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Home Loan",
+   "url": "https://www.icici.bank.in/personal-banking/loans/home-loan/pre-approved-home-loan",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1,099 PEOPLE ARE INTERESTED"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Get Pre-approved Home Loan Approval Online | ICICI Bank",
+   "title_after": "Get Pre-approved Home Loan Approval Online | ICICI Bank"
+  },
+  {
+   "id": "2afad60eb0876295",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Car / Auto Loan",
+   "url": "https://www.icici.bank.in/personal-banking/loans/two-wheeler-loan/ev-bike-loan",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "282 PEOPLE ARE INTERESTED"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Electric Bike Loan: Apply for Electric Two Wheeler Loan",
+   "title_after": "Electric Bike Loan: Apply for Electric Two Wheeler Loan"
+  },
+  {
+   "id": "f4e4bcd1ac230178",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Loan Against Property / Securities",
+   "url": "https://www.icici.bank.in/personal-banking/loans/loan-against-securities/mutual-funds",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "5,144 People are interested"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Loan Against Mutual Funds \u2013 LAMF Interest Rates and Eligibility",
+   "title_after": "Loan Against Mutual Funds \u2013 LAMF Interest Rates and Eligibility"
+  },
+  {
+   "id": "daf7519d90d2c093",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Current Account",
+   "url": "https://www.axis.bank.in/business-banking/current-account/advantage-current-account",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1.3k Views"
+   ],
+   "after": [
+    "1.4k Views"
+   ],
+   "status": "new",
+   "title_before": "Apply for Advantage Current Account Online | Axis Bank",
+   "title_after": "Apply for Advantage Current Account Online | Axis Bank"
+  },
+  {
+   "id": "2b1d0068cdd10f5c",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.axis.bank.in/nri/nri-deposits/nri-fixed-deposit-plus",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "2.6k Views",
+    "17.3k Views"
+   ],
+   "after": [
+    "2.7k Views",
+    "17.4k Views"
+   ],
+   "status": "new",
+   "title_before": "NRI Fixed Deposit Plus - Open NRI Fixed Deposits Account | Axis Bank",
+   "title_after": "NRI Fixed Deposit Plus - Open NRI Fixed Deposits Account | Axis Bank"
+  },
+  {
+   "id": "fc3f1c3bd6bf44bf",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.axis.bank.in/nri/nri-deposits/gift-city-fixed-deposit",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [],
+   "after": [
+    "View the Terms & Conditions for Digital GIFT City Term Deposits in your preferred language by selecting from the options below.",
+    "Languages"
+   ],
+   "status": "new",
+   "title_before": "GIFT City Fixed Deposit for NRI Customers | Axis Bank",
+   "title_after": "GIFT City Fixed Deposit for NRI Customers | Axis Bank"
+  },
+  {
+   "id": "6bb1bfb8c81474c9",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Home Loan",
+   "url": "https://www.axis.bank.in/nri/nri-home-loan/loan-against-property-for-nri-salaried",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "2.6k Views",
+    "17.3k Views"
+   ],
+   "after": [
+    "3k Views",
+    "17.6k Views"
+   ],
+   "status": "new",
+   "title_before": "Apply For Loan Against Property Online For NRI Salaried - Axis Bank",
+   "title_after": "Apply For Loan Against Property Online For NRI Salaried - Axis Bank"
+  },
+  {
+   "id": "011d272bcd93b0b1",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Car / Auto Loan",
+   "url": "https://www.axis.bank.in/loans/two-wheeler-loans/eligibility",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1.6k Views",
+    "5.3k Views",
+    "4.2k Views"
+   ],
+   "after": [
+    "1.5k Views",
+    "5.2k Views",
+    "4.1k Views"
+   ],
+   "status": "new",
+   "title_before": "Check Two Wheeler Loans Eligibility Criteria Online | Axis Bank",
+   "title_after": "Check Two Wheeler Loans Eligibility Criteria Online | Axis Bank"
+  },
+  {
+   "id": "146c756f4b9e82ae",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Loan Against Property / Securities",
+   "url": "https://www.axis.bank.in/loans/loan-against-securities/interest-rates-charges",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1.2k Views"
+   ],
+   "after": [
+    "1.3k Views"
+   ],
+   "status": "new",
+   "title_before": "Loan Against Securities Interest Rates & Charges (Dec 2026) | Axis Bank",
+   "title_after": "Loan Against Securities Interest Rates & Charges (Dec 2026) | Axis Bank"
+  },
+  {
+   "id": "caa3312b106d5810",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Loan Against Property / Securities",
+   "url": "https://www.axis.bank.in/loans/loan-against-property/lease-rental-discounting/eligibility",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "3.5k Views",
+    "8k Views"
+   ],
+   "after": [
+    "3.1k Views",
+    "8.3k Views"
+   ],
+   "status": "new",
+   "title_before": "Lease Rental Discounting - Eligibility and Documentation | Axis Bank",
+   "title_after": "Lease Rental Discounting - Eligibility and Documentation | Axis Bank"
+  },
+  {
+   "id": "bd2b73519c08b7e7",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Offers",
+   "url": "https://www.axis.bank.in/offers/shopping-offers",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: [] -> ['10%', '5%']",
+   "before": [
+    "Valid Till: 26th December 2026",
+    "Credit Card EMI | Electronics | Credit Card | Shopping",
+    "Get instant discount up to \u20b915,000* at Apple authorised reseller stores"
+   ],
+   "after": [
+    "10% instant discount up to \u20b91,000 on Flipkart",
+    "Instant discount up to \u20b95,000 on Reliance Digital",
+    "5% off up to \u20b94,000 on Zepto"
+   ],
+   "status": "new",
+   "title_before": "Shopping Offers and Discounts Across Brands | Axis Bank",
+   "title_after": "Shopping Offers and Discounts Across Brands | Axis Bank"
+  },
+  {
+   "id": "7cf4852d935a98b5",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Offers",
+   "url": "https://www.axis.bank.in/offers/apple-reseller-offers",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Valid Till: 26th December 2026",
+    "Credit Card EMI | Electronics | Credit Card | Shopping",
+    "Get instant discount up to \u20b915,000* at Apple authorised reseller stores",
+    "Not Available"
+   ],
+   "after": [
+    "Offer Expired"
+   ],
+   "status": "new",
+   "title_before": "Apple Reseller Offers | Axis Bank",
+   "title_after": "Apple Reseller Offers | Axis Bank"
+  },
+  {
+   "id": "fac9f1d418210856",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Offers",
+   "url": "https://www.axis.bank.in/offers/search-offers-by-brand",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "Apple Reseller"
+   ],
+   "after": [
+    "Zepto",
+    "Flipkart",
+    "Reliance Digital"
+   ],
+   "status": "new",
+   "title_before": "Search Exclusive Offers by Brand \u2013 Discounts & Deals Online | Axis Bank",
+   "title_after": "Search Exclusive Offers by Brand \u2013 Discounts & Deals Online | Axis Bank"
+  },
+  {
+   "id": "6e87a4a6e16a8e42",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Offers",
+   "url": "https://www.axis.bank.in/offers/forex-and-remittances-offers",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: [] -> ['10%', '5%']",
+   "before": [
+    "Valid Till: 26th December 2026",
+    "Credit Card EMI | Electronics | Credit Card | Shopping",
+    "Get instant discount up to \u20b915,000* at Apple authorised reseller stores"
+   ],
+   "after": [
+    "10% instant discount up to \u20b91,000 on Flipkart",
+    "Instant discount up to \u20b95,000 on Reliance Digital",
+    "5% off up to \u20b94,000 on Zepto"
+   ],
+   "status": "new",
+   "title_before": "Forex and Remittance Special Offers Online | Axis Bank",
+   "title_after": "Forex and Remittance Special Offers Online | Axis Bank"
+  },
+  {
+   "id": "8d1d848ec2d8e31d",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Insurance",
+   "url": "https://www.axis.bank.in/insurance/pradhan-mantri-jeevan-jyoti-bima-yojana",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "SMS enrolment",
+    "Send 'PMJJBY (last four digits of the account number) Y' to 8422009988. Required documents include:",
+    "Complete enrolment form with nomination details.",
+    "KYC (Know Your Customer) documents as per bank requirements.",
+    "Active Savings Bank Account with sufficient balance for premium deduction."
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Max Life Pradhan Mantri Jeevan Jyoti Bima Yojana Online | Axis Bank",
+   "title_after": "Max Life Pradhan Mantri Jeevan Jyoti Bima Yojana Online | Axis Bank"
+  },
+  {
+   "id": "60d22eab96187c0c",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Insurance",
+   "url": "https://www.axis.bank.in/insurance/general-insurance/two-wheeler-insurance",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "2.8k Views"
+   ],
+   "after": [
+    "2.9k Views"
+   ],
+   "status": "new",
+   "title_before": "Two Wheeler Insurance - Apply for Bike Insurance Online | Axis Bank",
+   "title_after": "Two Wheeler Insurance - Apply for Bike Insurance Online | Axis Bank"
+  },
+  {
+   "id": "70fd32da6622ebd0",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Investments / Mutual Funds",
+   "url": "https://www.axis.bank.in/investment/government-products/savings-bonds",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [],
+   "after": [
+    "1k Views"
+   ],
+   "status": "new",
+   "title_before": "RBI Bond - Buy RBI Floating Rate Savings Bonds Online | Axis Bank",
+   "title_after": "RBI Bond - Buy RBI Floating Rate Savings Bonds Online | Axis Bank"
+  },
+  {
+   "id": "beb16e1e090c0115",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Forex / Remittance",
+   "url": "https://www.axis.bank.in/forex/foreign-currency-cash",
+   "detected_at": "2026-12-26T21:03:20.884235Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "2.1k Views",
+    "2.4k Views"
+   ],
+   "after": [
+    "2.2k Views",
+    "2.5k Views"
+   ],
+   "status": "new",
+   "title_before": "Foreign Currency Cash Exchange - Get Cash In 14 currencies | Axis Bank",
+   "title_after": "Foreign Currency Cash Exchange - Get Cash In 14 currencies | Axis Bank"
+  },
   {
    "id": "8bb0428c34969f57",
    "company_id": "idfc-first",
@@ -344,46 +1292,6 @@
    "title_after": "Deals & Offers, Discount Coupons & Vouchers - ICICI Internet Banking"
   },
   {
-   "id": "c1a78b4f2e2132c3",
-   "company_id": "icici",
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "page_type": "Forex / Remittance",
-   "url": "https://www.icici.bank.in/corporate/forex-treasury-ser/remittances/itreasury",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "1200 PEOPLE ARE INTERESTED"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Forex",
-   "title_after": "Forex"
-  },
-  {
-   "id": "ac26ba5ed2bbe463",
-   "company_id": "icici",
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "page_type": "Forex / Remittance",
-   "url": "https://www.icici.bank.in/corporate/forex-treasury-ser/remittances/fx-markets",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "1200 PEOPLE ARE INTERESTED"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Forex",
-   "title_after": "Forex"
-  },
-  {
    "id": "f0b8205a63fe9628",
    "company_id": "icici",
    "company": "ICICI Bank",
@@ -470,28 +1378,6 @@
    "title_after": "Banking Blogs | Guide to Loans, Credit Cards, Insurance and Investments | ICICI Blog"
   },
   {
-   "id": "3e0dc3c14c584729",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.axis.bank.in/cards/credit-card/platinum-credit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views",
-    "123 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Apply for Platinum Credit Card Online | Axis Bank",
-   "title_after": "Apply for Platinum Credit Card Online | Axis Bank"
-  },
-  {
    "id": "699ef4827ef6deab",
    "company_id": "axis",
    "company": "Axis Bank",
@@ -515,370 +1401,6 @@
    "status": "new",
    "title_before": "Credit Card Services: Credit Card Add-on Services | Axis Bank",
    "title_after": "Credit Card Services: Credit Card Add-on Services | Axis Bank"
-  },
-  {
-   "id": "6a5a19ba998c9bf5",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.axis.bank.in/cards/credit-card/my-zone-easy-credit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views",
-    "123 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Apply for My Zone Easy Credit Card Online | Axis Bank",
-   "title_after": "Apply for My Zone Easy Credit Card Online | Axis Bank"
-  },
-  {
-   "id": "2e2a3b53ad8c7305",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views",
-    "123 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "ACE Credit Card: 5% Cashback on Bills, Lounge Access & Dining Offers | Axis Bank",
-   "title_after": "ACE Credit Card: 5% Cashback on Bills, Lounge Access & Dining Offers | Axis Bank"
-  },
-  {
-   "id": "6cf4c2e4ff72fff8",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.axis.bank.in/payments/payment-methods/credit-card-on-upi",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "177 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Credit Card on UPI | Axis Bank",
-   "title_after": "Credit Card on UPI | Axis Bank"
-  },
-  {
-   "id": "eb76259d22beb646",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.axis.bank.in/cards/credit-card/fibe-axis-bank-credit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views",
-    "123 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Apply for Fibe Axis Bank Credit Card Online | Axis Bank",
-   "title_after": "Apply for Fibe Axis Bank Credit Card Online | Axis Bank"
-  },
-  {
-   "id": "5726e3357ac3251b",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.axis.bank.in/cards/credit-card/pride-signature-credit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views",
-    "123 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Apply for PRIDE SIGNATURE Credit Card Online | Axis Bank",
-   "title_after": "Apply for PRIDE SIGNATURE Credit Card Online | Axis Bank"
-  },
-  {
-   "id": "8ab62d858a4297b3",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-shoppers-stop-credit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views",
-    "123 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Axis Bank Shoppers Stop Credit Card - Apply for Credit Card Online | Axis Bank",
-   "title_after": "Axis Bank Shoppers Stop Credit Card - Apply for Credit Card Online | Axis Bank"
-  },
-  {
-   "id": "44bd8711dba3fc3d",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.axis.bank.in/cards/credit-card/lic-axis-bank-signature-credit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views",
-    "123 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "LIC Axis Bank Signature Credit Card - Apply Online | Axis Bank",
-   "title_after": "LIC Axis Bank Signature Credit Card - Apply Online | Axis Bank"
-  },
-  {
-   "id": "30ed311a8716fe29",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.axis.bank.in/cards/credit-card/titanium-smart-traveler-credit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "126 Views",
-    "120 Views",
-    "124 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Apply for Titanium Smart Traveller Credit Card Online | Axis Bank",
-   "title_after": "Apply for Titanium Smart Traveller Credit Card Online | Axis Bank"
-  },
-  {
-   "id": "8f37df38a5ad4d15",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.axis.bank.in/cards/credit-card/spicejet-axis-bank-voyage-credit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "126 Views",
-    "120 Views",
-    "124 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Apply for SpiceJet Axis Bank Voyage Credit Card | Axis Bank",
-   "title_after": "Apply for SpiceJet Axis Bank Voyage Credit Card | Axis Bank"
-  },
-  {
-   "id": "c191febbee0727e7",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-vistara-infinite-credit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views",
-    "123 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Axis Bank Vistara Infinite Credit Card | Axis Bank",
-   "title_after": "Axis Bank Vistara Infinite Credit Card | Axis Bank"
-  },
-  {
-   "id": "1356a791b1cbf5e9",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Personal Loan",
-   "url": "https://www.axis.bank.in/loans/personal-loan/60000-personal-loan",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "120 Views",
-    "117 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "\u20b960,000 Loan - Apply for Instant 60,000 Personal Loan | Axis Bank",
-   "title_after": "\u20b960,000 Loan - Apply for Instant 60,000 Personal Loan | Axis Bank"
-  },
-  {
-   "id": "29ca4ce690681eef",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Personal Loan",
-   "url": "https://www.axis.bank.in/loans/personal-loan/top-up-personal-loan",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "120 Views",
-    "117 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Top Up Loan - Avail Top Up Personal Loan in India | Axis Bank",
-   "title_after": "Top Up Loan - Avail Top Up Personal Loan in India | Axis Bank"
-  },
-  {
-   "id": "3274a0ada5a5fa45",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Personal Loan",
-   "url": "https://www.axis.bank.in/loans/personal-loan/personal-loan-for-women",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "120 Views",
-    "117 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Women Loan - Apply for Personal Loan for Women Online | Axis Bank",
-   "title_after": "Women Loan - Apply for Personal Loan for Women Online | Axis Bank"
-  },
-  {
-   "id": "947631387ee1ba02",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Personal Loan",
-   "url": "https://www.axis.bank.in/loans/personal-loan/personal-loan-in-mumbai",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "120 Views",
-    "117 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Get Personal Loan In Mumbai upto \u20b950 Lakhs @ Low interest Rate | Axis Bank",
-   "title_after": "Get Personal Loan In Mumbai upto \u20b950 Lakhs @ Low interest Rate | Axis Bank"
-  },
-  {
-   "id": "60ae867151a3b304",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Personal Loan",
-   "url": "https://www.axis.bank.in/loans/personal-loan/personal-loan-in-bangalore",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "120 Views",
-    "117 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Personal Loan In Bangalore upto \u20b950 Lakhs @ Low interest Rate | Axis Bank",
-   "title_after": "Personal Loan In Bangalore upto \u20b950 Lakhs @ Low interest Rate | Axis Bank"
-  },
-  {
-   "id": "1ed1e0edfc1936ad",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Personal Loan",
-   "url": "https://www.axis.bank.in/loans/personal-loan/personal-loan-for-rs-60000-salary",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "120 Views",
-    "117 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "60,000 Salary Personal Loan Online \u2013 Get Instant Approval | Axis Bank",
-   "title_after": "60,000 Salary Personal Loan Online \u2013 Get Instant Approval | Axis Bank"
-  },
-  {
-   "id": "fbdceaf58f0d335d",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Savings Account",
-   "url": "https://www.axis.bank.in/accounts/savings-account/prestige-savings-account",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Prestige Savings Account: Premium Banking Benefits | Axis Bank",
-   "title_after": "Prestige Savings Account: Premium Banking Benefits | Axis Bank"
   },
   {
    "id": "b5d13dd0d3c7868d",
@@ -952,48 +1474,6 @@
    "title_after": "Liberty Digital Current Account - Current Account for Sol Prop | Axis Bank"
   },
   {
-   "id": "b3f319b75e3f7afc",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "FD / Deposits",
-   "url": "https://www.axis.bank.in/deposits/digital-fixed-deposit",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "294 Views",
-    "130 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Digital FD - Open Digital Fixed Deposit Account Online | Axis Bank",
-   "title_after": "Digital FD - Open Digital Fixed Deposit Account Online | Axis Bank"
-  },
-  {
-   "id": "4c7f43343d4dd3d5",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "FD / Deposits",
-   "url": "https://www.axis.bank.in/deposits/fixed-deposits/fd-for-senior-citizen",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "260 Views",
-    "130 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Invest in Senior Citizen Fixed Deposit (FD) @ 7.65% | Axis Bank",
-   "title_after": "Invest in Senior Citizen Fixed Deposit (FD) @ 7.65% | Axis Bank"
-  },
-  {
    "id": "b13f6111dc365a35",
    "company_id": "axis",
    "company": "Axis Bank",
@@ -1018,69 +1498,6 @@
    "status": "new",
    "title_before": "RFC - Resident Foreign Currency Term Deposit | Axis Bank",
    "title_after": "RFC - Resident Foreign Currency Term Deposit | Axis Bank"
-  },
-  {
-   "id": "c70a19b1b3f45974",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Home Loan",
-   "url": "https://www.axis.bank.in/loans/home-loan/home-loan-in-delhi",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "120 Views",
-    "1 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Home Loan in Delhi @ Attractive Interest Rates: Apply Now | Axis Bank",
-   "title_after": "Home Loan in Delhi @ Attractive Interest Rates: Apply Now | Axis Bank"
-  },
-  {
-   "id": "ddbe7b2e73c06570",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Home Loan",
-   "url": "https://www.axis.bank.in/loans/home-loan/home-loan-in-mumbai",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "120 Views",
-    "1 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Home Loan in Mumbai @ Attractive Interest Rates: Apply Now | Axis Bank",
-   "title_after": "Home Loan in Mumbai @ Attractive Interest Rates: Apply Now | Axis Bank"
-  },
-  {
-   "id": "2b94e19959e6bdcc",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Home Loan",
-   "url": "https://www.axis.bank.in/loans/home-loan/25-lakh-home-loan-emis",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "120 Views",
-    "1 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "25 Lakh Home Loan EMI Guide and Calculator | Axis Bank",
-   "title_after": "25 Lakh Home Loan EMI Guide and Calculator | Axis Bank"
   },
   {
    "id": "e3930f2edf4e6493",
@@ -1161,69 +1578,6 @@
    "title_after": "Overdraft Facility on Property - Eligibility & Documents | Axis Bank"
   },
   {
-   "id": "9ef8b696bbc36a88",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Debit Cards",
-   "url": "https://www.axis.bank.in/cards/debit-card/arise-debit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Arise Debit Card \u2013 Exclusive Benefits for Women | Axis Bank",
-   "title_after": "Arise Debit Card \u2013 Exclusive Benefits for Women | Axis Bank"
-  },
-  {
-   "id": "43a14d736a8f3852",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Debit Cards",
-   "url": "https://www.axis.bank.in/cards/debit-card/secure-debit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Secure+ Debit Card- Get Security From Financial Fraud I Axis Bank",
-   "title_after": "Secure+ Debit Card- Get Security From Financial Fraud I Axis Bank"
-  },
-  {
-   "id": "947dc0f4bfa8165b",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Debit Cards",
-   "url": "https://www.axis.bank.in/cards/debit-card/delight-debit-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Delight Debit Card - A Debit Card with Double Rewards | Axis Bank",
-   "title_after": "Delight Debit Card - A Debit Card with Double Rewards | Axis Bank"
-  },
-  {
    "id": "388da1371fffa503",
    "company_id": "axis",
    "company": "Axis Bank",
@@ -1297,28 +1651,6 @@
    "title_after": "Gift Card - Apply for Prepaid Gift Cards Online | Axis Bank"
   },
   {
-   "id": "2ab62fe54dbdc48c",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Prepaid / Forex Cards",
-   "url": "https://www.axis.bank.in/cards/prepaid-card/meal-card",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views",
-    "123 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Prepaid Meal Card - Meal Debit Cards Online | Axis Bank",
-   "title_after": "Prepaid Meal Card - Meal Debit Cards Online | Axis Bank"
-  },
-  {
    "id": "696f6ed44843c176",
    "company_id": "axis",
    "company": "Axis Bank",
@@ -1383,52 +1715,6 @@
    "status": "new",
    "title_before": "Get Exclusive Food & Dining Offers | Axis Bank",
    "title_after": "Get Exclusive Food & Dining Offers | Axis Bank"
-  },
-  {
-   "id": "287f50401002004b",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Insurance",
-   "url": "https://www.axis.bank.in/insurance/life-insurance/max-life-insurance/axis-max-life-online-term-plan-plus",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "243 Views",
-    "220 Views",
-    "320 Views",
-    "217 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Axis Max Life Online Term Plan Plus - Features & Benefits | Axis Bank",
-   "title_after": "Axis Max Life Online Term Plan Plus - Features & Benefits | Axis Bank"
-  },
-  {
-   "id": "a00e6353893870b5",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Insurance",
-   "url": "https://www.axis.bank.in/insurance/life-insurance/bajaj-life-insurance-limited/bajaj-life-flexi-income-goal",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "243 Views",
-    "220 Views",
-    "320 Views",
-    "217 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Bajaj Life Flexi Income Goal - Get Guaranteed Income Insurance Online | Axis Bank",
-   "title_after": "Bajaj Life Flexi Income Goal - Get Guaranteed Income Insurance Online | Axis Bank"
   },
   {
    "id": "b1bcca8a3d65af6a",
@@ -1530,26 +1816,6 @@
    "title_after": "NRI-Pro Foreign Currency Deposit - NRI Banking Services | Axis Bank"
   },
   {
-   "id": "4ab7f297095b94db",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "NRI Accounts",
-   "url": "https://www.axis.bank.in/nri/nri-investments/4-in-1-nri-investment-account",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "4 In 1 NRI Investment Account- Open 4 In 1 NRI Account - Axis Bank",
-   "title_after": "4 In 1 NRI Investment Account- Open 4 In 1 NRI Account - Axis Bank"
-  },
-  {
    "id": "bc871a8fc9873eca",
    "company_id": "axis",
    "company": "Axis Bank",
@@ -1573,128 +1839,6 @@
    "status": "new",
    "title_before": "Online Fund Transfer for Axis Bank Customers | Axis Bank",
    "title_after": "Online Fund Transfer for Axis Bank Customers | Axis Bank"
-  },
-  {
-   "id": "d2b0098756ca2ba1",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Forex / Remittance",
-   "url": "https://www.axis.bank.in/forex/send-money-abroad/send-money-to-uk",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "120 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Send Money to the United Kingdom From India Online | Axis Bank",
-   "title_after": "Send Money to the United Kingdom From India Online | Axis Bank"
-  },
-  {
-   "id": "43f66cc015ec7898",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Forex / Remittance",
-   "url": "https://www.axis.bank.in/forex/send-money-abroad/send-money-to-australia",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "120 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Send Money to Australia From India Online | Axis Bank",
-   "title_after": "Send Money to Australia From India Online | Axis Bank"
-  },
-  {
-   "id": "52efc2ff5b42ca93",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Forex / Remittance",
-   "url": "https://www.axis.bank.in/forex/send-money-abroad/send-money-to-middle-east",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "120 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Send Money to the Middle East From India Online | Axis Bank",
-   "title_after": "Send Money to the Middle East From India Online | Axis Bank"
-  },
-  {
-   "id": "6048a7789ac012d8",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Cards (other)",
-   "url": "https://www.axis.bank.in/cards",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views",
-    "120 Views",
-    "123 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Check Out Types of Bank Cards Online in India | Axis Bank",
-   "title_after": "Check Out Types of Bank Cards Online in India | Axis Bank"
-  },
-  {
-   "id": "d4a66bef14d5cc5d",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Accounts (other)",
-   "url": "https://www.axis.bank.in/accounts/salary-account/defence-salary-account",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Defence Salary Account - Open Defence Salary Account Online | Axis Bank",
-   "title_after": "Defence Salary Account - Open Defence Salary Account Online | Axis Bank"
-  },
-  {
-   "id": "4170d74b80acb13f",
-   "company_id": "axis",
-   "company": "Axis Bank",
-   "is_my_company": false,
-   "page_type": "Accounts (other)",
-   "url": "https://www.axis.bank.in/accounts/salary-account/prestige-salary-account",
-   "detected_at": "2026-12-25T22:09:07.642662Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "130 Views"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Prestige Salary Account - Corporate Salary Account | Axis Bank",
-   "title_after": "Prestige Salary Account - Corporate Salary Account | Axis Bank"
   },
   {
    "id": "37fc0c0b0341146e",

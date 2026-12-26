@@ -251,13 +251,13 @@
   "title": "Radware Page"
  },
  "https://www.federal.bank.in/celesta-credit-card": {
-  "baseline": false,
+  "baseline": true,
   "consecutive_failures": 0,
   "file": "147333ae5a007837.json",
-  "final_url": "https://validate.perfdrive.com/?ssa=0c899837-0b61-4df3-b13c-e9fefea661db&ssb=57073396681&ssc=https%3A%2F%2Fwww.federal.bank.in%2Fcelesta-credit-card&ssi=9e21bbb2-e42i-46a4-87b0-51b2925e2c9e&ssk=botmanager_support@radware.com&ssm=62151225429454612108902891684718&ssn=2c3f59f7771ab17246f8099cb03fb037bd52e78f0c2f-c38e-4764-8894c0&sso=061392d7-8e4f52793ba8db89c2ac879d2aa682b9ad7f510d3706b63e&ssp=63717771361797662660179767885249795&ssq=70374016421972418422464219469211195673126&ssr=NDAuMTI0LjIzMy4zOQ==&sst=RivalLensBot/1.0%20(+competitor%20page%20change%20monitoring;%20public%20pages%20only)&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImZlZGVyYWwuYmFuay5pbiIsInV6bXgiOiI3ZmMwMDA1YzA2MmI1Yy1mMmU0LTQwNzctOTc1ZC01Y2YxYmZjMThiMmIxLTE3OTc2NjQyMTk1NzYwLTAxMjdjNjA3MjU4YTYzNDkyOGExMCIsIl9fdXptZiI6IjdmOTAwMGU3OGYwYzJmLWMzOGUtNDc2NC04MmQ3LThlNGY1Mjc5M2JhODEtMTc5NzY2NDIxOTU3NjAtMDAxMGViNzNmNTBjOTYxYjkzYTEwIn0=",
-  "last_checked_at": "2026-12-19T06:48:55.549869Z",
+  "final_url": "https://www.federal.bank.in/celesta-credit-card",
+  "last_checked_at": "2026-12-26T21:03:20.884235Z",
   "page_type": "Credit Cards",
-  "title": "Radware Block Page"
+  "title": "Federal Bank Celesta Credit Card"
  },
  "https://www.federal.bank.in/celesta-insurance": {
   "baseline": true,
@@ -412,10 +412,10 @@
  },
  "https://www.federal.bank.in/credit-card-emi": {
   "baseline": true,
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "file": "9747bce6770a143c.json",
   "final_url": "https://www.federal.bank.in/credit-card-emi",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2026-12-26T21:03:20.884235Z",
   "page_type": "Credit Cards",
   "title": "Credit Card EMI \u2013 Flexible Tenure & Cashback Offers | Federal Bank"
  },
@@ -483,10 +483,10 @@
  },
  "https://www.federal.bank.in/credit-card-offers": {
   "baseline": true,
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "file": "3b2ef0b0110f9ac5.json",
   "final_url": "https://www.federal.bank.in/credit-card-offers",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2026-12-26T21:03:20.884235Z",
   "page_type": "Credit Cards",
   "title": "Credit card offers"
  },
@@ -540,7 +540,7 @@
   "consecutive_failures": 0,
   "file": "a599f7524bc04232.json",
   "final_url": "https://www.federal.bank.in/credit-cards",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2026-12-26T21:03:20.884235Z",
   "page_type": "Credit Cards",
   "title": "Radware Page"
  },
@@ -649,6 +649,15 @@
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Offers"
  },
+ "https://www.federal.bank.in/delite-savings-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6399c6412bf958d2.json",
+  "final_url": "https://www.federal.bank.in/delite-savings-account",
+  "last_checked_at": "2026-12-26T21:03:20.884235Z",
+  "page_type": "Savings Account",
+  "title": "Radware Page"
+ },
  "https://www.federal.bank.in/dematerialization-information-on-demat-accounts": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -671,7 +680,7 @@
   "consecutive_failures": 0,
   "file": "c9a746475e659c85.json",
   "final_url": "https://www.federal.bank.in/deposit-rate",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2026-12-26T21:03:20.884235Z",
   "page_type": "FD Rates",
   "title": "Radware Page"
  },
@@ -707,7 +716,7 @@
   "consecutive_failures": 0,
   "file": "7935b36a7aab1cd1.json",
   "final_url": "https://www.federal.bank.in/digital-personal-loans",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2026-12-26T21:03:20.884235Z",
   "page_type": "Personal Loan",
   "title": "Radware Page"
  },
@@ -1641,6 +1650,15 @@
   "page_type": "Savings Account",
   "title": "Radware Page"
  },
+ "https://www.federal.bank.in/nri-banking": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cae977d042ea97e7.json",
+  "final_url": "https://www.federal.bank.in/nri-banking",
+  "last_checked_at": "2026-12-26T21:03:20.884235Z",
+  "page_type": "NRI Accounts",
+  "title": "Radware Page"
+ },
  "https://www.federal.bank.in/nri-car-loans": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1649,6 +1667,15 @@
   "last_checked_at": "2026-12-19T06:48:55.549869Z",
   "page_type": "Car / Auto Loan",
   "title": "Radware Block Page"
+ },
+ "https://www.federal.bank.in/nri-division": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "06a84a8f5c901e54.json",
+  "final_url": "https://www.federal.bank.in/nri-division",
+  "last_checked_at": "2026-12-26T21:03:20.884235Z",
+  "page_type": "NRI Accounts",
+  "title": "Radware Page"
  },
  "https://www.federal.bank.in/nri-housing-loan": {
   "baseline": true,
@@ -1950,10 +1977,10 @@
  },
  "https://www.federal.bank.in/rupay-credit-card-upi": {
   "baseline": true,
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "file": "34883e5489d26ad7.json",
   "final_url": "https://www.federal.bank.in/rupay-credit-card-upi",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2026-12-26T21:03:20.884235Z",
   "page_type": "Credit Cards",
   "title": "RuPay Credit Card UPI"
  },
@@ -2055,10 +2082,10 @@
  },
  "https://www.federal.bank.in/safe-zindagi-learning-center/deposits/tds-on-recurring-deposits": {
   "baseline": false,
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "file": "95425321349291fb.json",
   "final_url": "https://www.federal.bank.in/safe-zindagi-learning-center/deposits/tds-on-recurring-deposits",
-  "last_checked_at": "2026-12-20T06:08:43.897229Z",
+  "last_checked_at": "2026-12-26T21:03:20.884235Z",
   "page_type": "FD / Deposits",
   "title": "Radware Page"
  },
@@ -2102,7 +2129,7 @@
   "consecutive_failures": 0,
   "file": "641820b12a95acee.json",
   "final_url": "https://www.federal.bank.in/savings-rate",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2026-12-26T21:03:20.884235Z",
   "page_type": "Savings Account",
   "title": "Radware Page"
  },

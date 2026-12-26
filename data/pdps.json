@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T22:09:07.642662Z",
+ "generated_at": "2026-12-26T21:03:20.884235Z",
  "companies": {
   "idfc-first": {
    "company": "IDFC FIRST Bank",
@@ -14,7 +14,7 @@
      "category": "Homepage",
      "title": "IDFC FIRST Bank - Personal Banking, Loans, Accounts, Cards, Investment | IDFC FIRST Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-23T22:07:30.046460Z",
      "change_count_30d": 3
     },
@@ -23,7 +23,7 @@
      "category": "Credit Cards",
      "title": "Credit Card - Apply for Credit Card Online & Get Instant Approval | IDFC FIRST Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-21T23:47:29.379054Z",
      "change_count_30d": 1
     },
@@ -32,7 +32,7 @@
      "category": "Personal Loan",
      "title": "Apply for Personal Loan up to \u20b91Cr* at 10.50%* | IDFC FIRST Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -41,7 +41,7 @@
      "category": "Credit Cards",
      "title": "Rupay Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -50,7 +50,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST WOW! - Zero Forex Markup Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -59,7 +59,7 @@
      "category": "Credit Cards",
      "title": "Apply Now for RuPay Credit Cards | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -68,7 +68,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST Select Credit Card - Lifetime Free with Travel Benefits | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-21T23:47:29.379054Z",
      "change_count_30d": 1
     },
@@ -77,7 +77,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST Wealth Credit Card - Zero Forex Markup | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-22T22:23:28.212187Z",
      "change_count_30d": 1
     },
@@ -86,7 +86,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST Classic Credit Card - Lifetime Free Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-21T23:47:29.379054Z",
      "change_count_30d": 1
     },
@@ -95,7 +95,7 @@
      "category": "Credit Cards",
      "title": "Explore the Best Credit Card Benefits: Rewards, Perks, and More | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -104,7 +104,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST Millennia Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -113,7 +113,7 @@
      "category": "Credit Cards",
      "title": "Quick Cash- Loan on Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -122,7 +122,7 @@
      "category": "Credit Cards",
      "title": "Apply for Zero Forex Markup Credit Cards for International Travel | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -131,7 +131,7 @@
      "category": "Credit Cards",
      "title": "Credit Cards - Apply for Best Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -140,7 +140,7 @@
      "category": "Credit Cards",
      "title": "Apply for LIC Select Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -149,7 +149,7 @@
      "category": "Credit Cards",
      "title": "Set Up Payment Passkey for Credit Card Payments | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-19T06:48:55.549869Z",
      "change_count_30d": 1
     },
@@ -158,7 +158,7 @@
      "category": "Credit Cards",
      "title": "Apply for Fuel Credit Card in India | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -167,7 +167,7 @@
      "category": "Credit Cards",
      "title": "Apply for Metal Credit Card - Premium Travel Perks | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -185,7 +185,7 @@
      "category": "Credit Cards",
      "title": "Apply for Add on Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-24T22:10:17.691099Z",
      "change_count_30d": 1
     },
@@ -194,7 +194,7 @@
      "category": "Credit Cards",
      "title": "Apply for IndiGo IDFC FIRST Dual Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-19T06:48:55.549869Z",
      "change_count_30d": 1
     },
@@ -203,7 +203,7 @@
      "category": "Credit Cards",
      "title": "Apply for Rewards Credit Card - Rewards on Every Spend | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -212,7 +212,7 @@
      "category": "Credit Cards",
      "title": "Buy Apple Products with IDFC FIRST Bank Credit Card with no cost EMI & Instant Discount | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -221,7 +221,7 @@
      "category": "Credit Cards",
      "title": "Apply for Airport Lounge Access Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -230,7 +230,7 @@
      "category": "Credit Cards",
      "title": "Apply for Premium Credit Cards - Luxury Travel Perks | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -239,7 +239,7 @@
      "category": "Credit Cards",
      "title": "Apply for Club Vistara IDFC FIRST Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -248,7 +248,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Activation - How to activate Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -257,7 +257,7 @@
      "category": "Credit Cards",
      "title": "Apply for Cashback Credit Card in India | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -266,7 +266,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST Purchases Card - Manage Business Spends | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-19T06:48:55.549869Z",
      "change_count_30d": 1
     },
@@ -275,7 +275,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST SWYP Credit Card - Instant EMI & Rewards | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-21T23:47:29.379054Z",
      "change_count_30d": 2
     },
@@ -284,7 +284,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Dining Offers | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -293,7 +293,7 @@
      "category": "Credit Cards",
      "title": "Apply for Corporate Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-19T06:48:55.549869Z",
      "change_count_30d": 1
     },
@@ -302,7 +302,7 @@
      "category": "Credit Cards",
      "title": "Apply for Lifestyle Credit Cards Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -311,7 +311,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST WOW! Black - FD Backed Premium Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -320,7 +320,7 @@
      "category": "Credit Cards",
      "title": "FIRST Private Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -329,7 +329,7 @@
      "category": "Credit Cards",
      "title": "Enjoy Exclusive Offers on Popular Brands with IDFC FIRST Bank Credit Card Merchant Offers | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -338,7 +338,7 @@
      "category": "Credit Cards",
      "title": "Apply for LIC Classic Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -347,7 +347,7 @@
      "category": "Credit Cards",
      "title": "Apply for SME Business Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -356,7 +356,7 @@
      "category": "Credit Cards",
      "title": "Apply for the Business Max Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -365,7 +365,7 @@
      "category": "Credit Cards",
      "title": "Apply for Quantum+ Credit Card - Lifetime Free, FD Backed | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-19T06:48:55.549869Z",
      "change_count_30d": 1
     },
@@ -374,7 +374,7 @@
      "category": "Credit Cards",
      "title": "Lifetime Free Credit Card with No Joining & Annual Fees | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -383,7 +383,7 @@
      "category": "Credit Cards",
      "title": "Apply for FIRST EARN Credit Card - FD Backed Virtual Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -392,7 +392,7 @@
      "category": "Credit Cards",
      "title": "Hello Cashback Credit Card - Earn Up to 5% Cashback | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -401,7 +401,7 @@
      "category": "Credit Cards",
      "title": "Diamond Reserve Credit Card - Premium Travel & Lifestyle Benefits | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -410,7 +410,7 @@
      "category": "Credit Cards",
      "title": "Apply for HPCL Fuel Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -419,7 +419,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Balance Transfer | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -428,7 +428,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Referral Program - Refer & Earn Rewards | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -437,7 +437,7 @@
      "category": "Credit Cards",
      "title": "Micro Enterprise Credit Card for Business Owners | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-19T06:48:55.549869Z",
      "change_count_30d": 1
     },
@@ -446,7 +446,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Balance to EMI Conversion | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -455,7 +455,7 @@
      "category": "Credit Cards",
      "title": "Apply for Business Multiplier Credit Card Online | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -464,7 +464,7 @@
      "category": "Credit Cards",
      "title": "Merchant EMI T&C Page | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -473,7 +473,7 @@
      "category": "Credit Cards",
      "title": "FD Credit Card - Apply for Credit card against FD Instantly | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -482,7 +482,7 @@
      "category": "Credit Cards",
      "title": "Step Up Credit Card - Apply for Startup Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -491,7 +491,7 @@
      "category": "Credit Cards",
      "title": "Apply for Student Credit Card with No Income Proof | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -500,7 +500,7 @@
      "category": "Credit Cards",
      "title": "Apply for Credit card for salaried person Online Instantly | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -509,7 +509,7 @@
      "category": "Credit Cards",
      "title": "Exclusive Golf Benefits with Credit Card Golf Privileges | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -518,7 +518,7 @@
      "category": "Credit Cards",
      "title": "Credit Card for travellers with Zero Forex | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -527,7 +527,7 @@
      "category": "Credit Cards",
      "title": "Apply for Credit Card for Homemakers | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -536,7 +536,7 @@
      "category": "Credit Cards",
      "title": "Apply for Credit Card for Self-Employed - No ITR Required | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -545,7 +545,7 @@
      "category": "Credit Cards",
      "title": "Apply for NRI Credit Card in India - Zero Forex & FD Backed | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -554,7 +554,7 @@
      "category": "Credit Cards",
      "title": "Apply for Credit Card for Senior Citizens - Easy Approval | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -563,7 +563,7 @@
      "category": "Credit Cards",
      "title": "Gaj Credit Card - Premium Metal, Invite Only Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -572,7 +572,7 @@
      "category": "Credit Cards",
      "title": "Exclusive Entertainment & Movie Ticket Offers on Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -581,7 +581,7 @@
      "category": "Credit Cards",
      "title": "Unlock the Advantages of Forex for Smooth International Trips | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -590,7 +590,7 @@
      "category": "Credit Cards",
      "title": "Enjoy Airport Lounge Access Benefits with Your Credit Card | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -599,7 +599,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Reward Points & Program | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -608,7 +608,7 @@
      "category": "Credit Cards",
      "title": "Apply for Ashva Credit Card - Zero Forex & Lounge Access | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-23T22:07:30.046460Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -689,7 +689,7 @@
      "category": "Personal Loan",
      "title": "Personal Loan Eligibility by CIBIL Score | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -824,9 +824,9 @@
      "category": "Personal Loan",
      "title": "Instant Cash Loan - Apply for Cash Loan up to \u20b915 Lakh | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/pre-approved-loan",
@@ -860,18 +860,18 @@
      "category": "Personal Loan",
      "title": "Apply for 70000 Personal Loan Online at 9.99% | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/80000-personal-loan",
      "category": "Personal Loan",
      "title": "\u20b980,000 Personal Loan Online at 9.99% | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/rental-deposit-loan",
@@ -905,9 +905,9 @@
      "category": "Personal Loan",
      "title": "12 Lakh Loan - Apply for a \u20b912 Lakh Personal Loan Online @9.99% | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/15-lakh-personal-loan",
@@ -923,9 +923,9 @@
      "category": "Personal Loan",
      "title": "Digital Personal Loan Online - Instant Approval & Quick Disbursal | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-in-agra",
@@ -1013,9 +1013,9 @@
      "category": "Personal Loan",
      "title": "Personal Loan In Bhopal Up To \u20b915 Lakh | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-in-indore",
@@ -1292,9 +1292,9 @@
      "category": "Personal Loan",
      "title": "Personal Loan For \u20b935000 Salary - Rate @9.99% | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-for-rs-40000-salary",
@@ -1364,9 +1364,9 @@
      "category": "Personal Loan",
      "title": "Personal Loan for Contractual Employees Up to \u20b915 Lakh | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/adlp/digital-lending-partners/idfc-first-bank-firstmoney-smart-personal-loan",
@@ -1409,7 +1409,7 @@
      "category": "Savings Account",
      "title": "NRI Account for Indians in UK | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1436,9 +1436,9 @@
      "category": "Savings Account",
      "title": "Savings Account - Open Bank Account Online in 5 Minutes | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/nri-banking/nri-savings-account/interest-rate",
@@ -1526,7 +1526,7 @@
      "category": "Savings Account",
      "title": "Earn and Redeem Reward Points on Flights, Hotels, and Shopping with FIRST Rewards Gallery | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1544,7 +1544,7 @@
      "category": "Savings Account",
      "title": "MediBuddy - Terms and Conditions - IDFC FIRST Bank | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1562,7 +1562,7 @@
      "category": "Savings Account",
      "title": "NRI PIS Account Fees & Charges - IDFC FIRST Bank | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1787,9 +1787,9 @@
      "category": "Savings Account",
      "title": "Quantum+ Savings Account Fees and Charges | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/diamond-reserve-savings-account/fees-and-charges",
@@ -1814,7 +1814,7 @@
      "category": "Savings Account",
      "title": "Correspondent Bank Details | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1859,7 +1859,7 @@
      "category": "Current Account",
      "title": "Zero Charges on Banking Services - Platinum Current Account | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -1931,7 +1931,7 @@
      "category": "Current Account",
      "title": "World Business Account - Current Account for Business | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2183,7 +2183,7 @@
      "category": "FD / Deposits",
      "title": "FCNR Deposit Rates 2026 | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2327,9 +2327,9 @@
      "category": "Car / Auto Loan",
      "title": "Get Car Loan online - 50% Lower EMI and Interest Rate from 8.99% | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.idfcfirst.bank.in/personal-banking/loans/two-wheeler-loan",
@@ -2372,7 +2372,7 @@
      "category": "Car / Auto Loan",
      "title": "Commercial Vehicle Loan Fees and Charges - Rural Banking Loans - IDFC FIRST bank | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2381,7 +2381,7 @@
      "category": "Car / Auto Loan",
      "title": "Car Loan Fees & Charges | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2471,7 +2471,7 @@
      "category": "Car / Auto Loan",
      "title": "Commercial Vehicle Loan Fees and Charges - Business Banking Loans - IDFC FIRST Bank | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2498,7 +2498,7 @@
      "category": "Car / Auto Loan",
      "title": "Used Car Loan in Kochi - Low EMI & Fast Approval | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2507,7 +2507,7 @@
      "category": "Car / Auto Loan",
      "title": "Used Car Loan in Jaipur - Lowest Interest Rates | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2597,7 +2597,7 @@
      "category": "Car / Auto Loan",
      "title": "Minimum CIBIL Score Required for Two Wheeler Loan | IDFC FIRST Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2723,7 +2723,7 @@
      "category": "Homepage",
      "title": "Personal Banking & Netbanking Services | HDFC Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-23T22:07:30.046460Z",
      "change_count_30d": 1
     },
@@ -2732,9 +2732,9 @@
      "category": "FD Rates",
      "title": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 7
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 8
     }
    ]
   },
@@ -2750,7 +2750,7 @@
      "category": "Homepage",
      "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2759,7 +2759,7 @@
      "category": "FD / Deposits",
      "title": "FD Interest Rates - Check Latest Fixed Deposit Rates | ICICI Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2768,7 +2768,7 @@
      "category": "Personal Loan",
      "title": "Personal Loan Interest Rate (Dec'26) - Starts @ 10.25% | ICICI Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2777,7 +2777,7 @@
      "category": "Credit Cards",
      "title": "Yatra Offer",
      "is_priority": false,
-     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2793,9 +2793,9 @@
     {
      "url": "https://www.icici.bank.in/offers/pc-jewel-credit-card-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "PC Jewel Offer",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2820,9 +2820,9 @@
     {
      "url": "https://www.icici.bank.in/offers/amazon-pay-icici-bank-credit-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Amazon Pay ICICI Bank Credit Card",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2847,9 +2847,9 @@
     {
      "url": "https://www.icici.bank.in/offers/categories/credit-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Best Credit Card Offers and Online Deals 2026 | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -2912,7 +2912,7 @@
      "category": "Credit Cards",
      "title": "10% instant discount on ixigo",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T04:15:21.127708Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3036,9 +3036,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/mmt-emi-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "MMT International Flight Bookings offer",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3099,9 +3099,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/motorola-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Motorola G9 Offer - Get instant discount Rs 500",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3126,9 +3126,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/furniture-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Furniture Offer - Get 5% Cashback",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3180,9 +3180,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/blackberry-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Blackberry Phone Offer - Get 5% Instant Discount",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3261,9 +3261,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/lg-cashback-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Get 10% cashback on LG products",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3369,9 +3369,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/samsung-shop-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Samsung Shop offer - Get 5% cashback",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3488,7 +3488,7 @@
      "category": "Credit Cards",
      "title": "Apple iPhone X Offer - Get cashback Rs.10,000",
      "is_priority": false,
-     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3497,7 +3497,7 @@
      "category": "Credit Cards",
      "title": "Flipkart Apple Week offer",
      "is_priority": false,
-     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3522,9 +3522,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/samsung-galaxy-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Samsung Galaxy smartphone: - Save up to Rs 1000 offer",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3605,9 +3605,9 @@
      "category": "Credit Cards",
      "title": "Kisan Credit Card - Agri & Rural banking",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T04:15:21.127708Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.icici.bank.in/offers/credit-card/amex-taj-festive-offer",
@@ -3632,7 +3632,7 @@
      "category": "Credit Cards",
      "title": "Get 10% cashback on SPAR Hypermarket",
      "is_priority": false,
-     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3648,18 +3648,18 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/auto-bill-payment-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Auto Bill Payment Offer - Get Rs. 50 cashback",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
     {
      "url": "https://www.icici.bank.in/offers/credit-card/big-bazar-payback-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Get 10X rewards powered by PAYBACK",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3686,7 +3686,7 @@
      "category": "Credit Cards",
      "title": "No Extra Cost EMI offer",
      "is_priority": false,
-     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3821,7 +3821,7 @@
      "category": "Credit Cards",
      "title": "Hertz Car Rental",
      "is_priority": false,
-     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -3936,9 +3936,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-card/paytm-mall-emi-cashback-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Get 5% cashback at Paytm Mall",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4017,9 +4017,9 @@
     {
      "url": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/amex-credit-card-offer",
      "category": "Credit Cards",
-     "title": null,
+     "title": "BookMyShow offer",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4145,7 +4145,7 @@
      "category": "Credit Cards",
      "title": "How to upgrade your ICICI Bank Credit Card | Credit Card Upgrade",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T04:15:21.127708Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4172,9 +4172,9 @@
      "category": "Credit Cards",
      "title": "Fuel Credit Card - Apply for HPCL Fuel Credit Card Online | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-18T07:01:38.067691Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/csk-card",
@@ -4190,7 +4190,7 @@
      "category": "Credit Cards",
      "title": "ICICI Bank Credit Card Documents",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T04:15:21.127708Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4217,9 +4217,9 @@
      "category": "Credit Cards",
      "title": "ICICI Bank Plus (Add-on) Card - Add-on Credit Card for your Family",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T04:15:21.127708Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.icici.bank.in/offers/categories/category-listing/credit-card",
@@ -4289,7 +4289,7 @@
      "category": "Credit Cards",
      "title": "ICICI Bank Business Credit Card Offers | Save & Earn Rewards",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T04:15:21.127708Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4305,9 +4305,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/expressions-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Expressions Credit Card - Personalise Your Card",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4325,7 +4325,7 @@
      "category": "Credit Cards",
      "title": "How to Deactivate Your Credit Card | Block Credit Card Online - ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T04:15:21.127708Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4557,9 +4557,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/link-credit-card-to-account",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Link Credit Card to User ID",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4611,9 +4611,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/1838-reserve-icici-credit-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "1838 Reserve ICICI Bank Credit Card | Benefits & Charges",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4730,7 +4730,7 @@
      "category": "Credit Cards",
      "title": "Instant EMI, EMI on Request on ICICI Credit Card - ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4748,7 +4748,7 @@
      "category": "Credit Cards",
      "title": "ICICI Bank BookMyShow Credit Card Offer Terms & Conditions",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4757,7 +4757,7 @@
      "category": "Credit Cards",
      "title": "Dreamfolks Lounge Access Terms & Conditions | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4782,9 +4782,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/experience/priority-pass-tnc",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Priority Pass Lounge Access Terms & Conditions | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4809,9 +4809,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/expressions-card/designmy-card",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Personalized Photo Credit Cards - Design your Credit Card | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4827,9 +4827,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/experience/concierge-travel-tnc",
      "category": "Credit Cards",
-     "title": null,
+     "title": "ICICI Bank Credit Card Concierge Travel Terms & Conditions",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4883,9 +4883,9 @@
      "category": "Credit Cards",
      "title": "Emirates Skywards ICICI Bank Emeralde Credit Card \u2013 Apply Online",
      "is_priority": false,
-     "last_checked_at": "2026-12-24T22:10:17.691099Z",
-     "last_change_at": "2026-12-20T06:08:43.897229Z",
-     "change_count_30d": 1
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 2
     },
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-sapphiro",
@@ -4926,9 +4926,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/credit-builder-programme/credit-dictionary",
      "category": "Credit Cards",
-     "title": null,
+     "title": "ICICI Bank Credit Dictionary: A-Z of Credit Card Terms",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -4971,9 +4971,9 @@
     {
      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/credit-card-services/rewards/queries",
      "category": "Credit Cards",
-     "title": null,
+     "title": "Credit Card Reward Points Related Queries",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5000,7 +5000,7 @@
      "category": "Personal Loan",
      "title": "NRI Personal Loan in India \u2013 Apply for NRI Loan Online | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-24T22:10:17.691099Z",
      "change_count_30d": 1
     },
@@ -5016,9 +5016,9 @@
     {
      "url": "https://www.icici.bank.in/offers/personal-loan/provogue-offer-pl",
      "category": "Personal Loan",
-     "title": null,
+     "title": "Free Provogue Accessories on ICICI Bank Personal Loans",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5072,7 +5072,7 @@
      "category": "Personal Loan",
      "title": "Apply for a Instant Personal Loan in Delhi | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-22T22:23:28.212187Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5198,7 +5198,7 @@
      "category": "Personal Loan",
      "title": "Personal Loan Eligibility Calculator: Check Eligibility Online | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-22T22:23:28.212187Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5261,7 +5261,7 @@
      "category": "Personal Loan",
      "title": "Personal Loans Processing Fee and Services Charges | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5288,7 +5288,7 @@
      "category": "Personal Loan",
      "title": "\u20b960,000 Loan - Apply for \u20b960,000 Personal Loan Online | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-22T22:23:28.212187Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5324,7 +5324,7 @@
      "category": "Personal Loan",
      "title": "Personal Loan Application Process: Apply Online | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-24T22:10:17.691099Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-24T22:10:17.691099Z",
      "change_count_30d": 1
     },
@@ -5441,7 +5441,7 @@
      "category": "Personal Loan",
      "title": "\u20b950Lakh Loan - Apply for \u20b950 Lakh Personal Loan Online | ICICI Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T04:15:21.127708Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     }
@@ -5459,7 +5459,7 @@
      "category": "Homepage",
      "title": "Request Rejected",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     }
@@ -5477,7 +5477,7 @@
      "category": "Homepage",
      "title": "Personal Banking | Internet Banking | Corporate, NRI Banking Services Online - Axis Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-24T22:10:17.691099Z",
      "change_count_30d": 1
     },
@@ -5486,7 +5486,7 @@
      "category": "FD / Deposits",
      "title": "FD Interest Rates - Check Fixed Deposit Interest Rates (Dec 2026) | Axis Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-24T22:10:17.691099Z",
      "change_count_30d": 2
     },
@@ -5495,7 +5495,7 @@
      "category": "Credit Cards",
      "title": "Credit Card - Apply for Credit Card Online & Get Instant Approval | Axis Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-23T22:07:30.046460Z",
      "change_count_30d": 1
     },
@@ -5504,7 +5504,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Quiz - Tips and Advice on Credit Card | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T20:41:44.632321Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5522,7 +5522,7 @@
      "category": "Credit Cards",
      "title": "Credit Card VKYC",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5567,7 +5567,7 @@
      "category": "Credit Cards",
      "title": "Useful Links \u2013 Commercial Credit Card | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5585,7 +5585,7 @@
      "category": "Credit Cards",
      "title": "Understand how to manage Credit Cards effectively",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5594,7 +5594,7 @@
      "category": "Credit Cards",
      "title": "5 things to ask before applying for a Credit Card",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5648,7 +5648,7 @@
      "category": "Credit Cards",
      "title": "Dining Credit Card - Apply for Restaurant & Food Offers | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5657,7 +5657,7 @@
      "category": "Credit Cards",
      "title": "Travel Credit Card - Compare, Apply & Get Travel Benefits | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5712,8 +5712,8 @@
      "title": "Apply for Platinum Credit Card Online | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/shopping-credit-card",
@@ -5802,8 +5802,8 @@
      "title": "Apply for My Zone Easy Credit Card Online | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/pre-approved-credit-card",
@@ -5820,8 +5820,8 @@
      "title": "ACE Credit Card: 5% Cashback on Bills, Lounge Access & Dining Offers | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
@@ -5855,7 +5855,7 @@
      "category": "Credit Cards",
      "title": "Credit Card Protection Plan for Safety & Security | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5865,8 +5865,8 @@
      "title": "Credit Card on UPI | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/axis-bank-aura-credit-card",
@@ -5892,8 +5892,8 @@
      "title": "Apply for Fibe Axis Bank Credit Card Online | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/pride-platinum-credit-card",
@@ -5937,8 +5937,8 @@
      "title": "Apply for PRIDE SIGNATURE Credit Card Online | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
@@ -5990,7 +5990,7 @@
      "category": "Credit Cards",
      "title": "Secure Your Recurring Payments Via Cards | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -5999,7 +5999,7 @@
      "category": "Credit Cards",
      "title": "My Zone Credit Card - Apply Online for Rewards & Shopping Offers | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6044,7 +6044,7 @@
      "category": "Credit Cards",
      "title": "Apply for Commercial Purchase Reward Card | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6080,7 +6080,7 @@
      "category": "Credit Cards",
      "title": "FD Credit Card - Apply for Credit Card Against FD Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6098,7 +6098,7 @@
      "category": "Credit Cards",
      "title": "Commercial Credit Card Benefits | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6126,8 +6126,8 @@
      "title": "Axis Bank Shoppers Stop Credit Card - Apply for Credit Card Online | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/lic-axis-bank-signature-credit-card",
@@ -6135,8 +6135,8 @@
      "title": "LIC Axis Bank Signature Credit Card - Apply Online | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/titanium-smart-traveler-credit-card",
@@ -6144,8 +6144,8 @@
      "title": "Apply for Titanium Smart Traveller Credit Card Online | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/indigo-axis-bank-premium-credit-card",
@@ -6170,7 +6170,7 @@
      "category": "Credit Cards",
      "title": "Useful Links - Credit Card | Authentication, ATM Pin | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6188,7 +6188,7 @@
      "category": "Credit Cards",
      "title": "Apply for Google Pay Flex Axis Bank Credit Card - Spend, Earn & Save Big | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6198,8 +6198,8 @@
      "title": "Apply for SpiceJet Axis Bank Voyage Credit Card | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/cards/commercial-credit-card/central-travel-account-card",
@@ -6216,8 +6216,8 @@
      "title": "Axis Bank Vistara Infinite Credit Card | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/cards/credit-card/samsung-axis-bank-infinite-credit-card",
@@ -6242,7 +6242,7 @@
      "category": "Credit Cards",
      "title": "Apply for Samsung Axis Bank Signature Credit Card Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6296,7 +6296,7 @@
      "category": "Credit Cards",
      "title": "Apply for Signature Credit Card with lifetime benefits | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6440,7 +6440,7 @@
      "category": "Credit Cards",
      "title": "Magnus Credit Card - More Benefits | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6567,8 +6567,8 @@
      "title": "\u20b960,000 Loan - Apply for Instant 60,000 Personal Loan | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/loans/personal-loan/70000-personal-loan",
@@ -6593,7 +6593,7 @@
      "category": "Personal Loan",
      "title": "\u20b91 Lakh Personal Loan: Quick Approval & Easy EMI | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6630,8 +6630,8 @@
      "title": "Top Up Loan - Avail Top Up Personal Loan in India | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/loans/personal-loan/interest-rates-charges",
@@ -6647,7 +6647,7 @@
      "category": "Personal Loan",
      "title": "Get Personal Loan In Delhi upto \u20b950 Lakhs | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6657,8 +6657,8 @@
      "title": "Women Loan - Apply for Personal Loan for Women Online | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/loans/personal-loan/personal-loan-in-mumbai",
@@ -6666,8 +6666,8 @@
      "title": "Get Personal Loan In Mumbai upto \u20b950 Lakhs @ Low interest Rate | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/loans/personal-loan/types-of-personal-loans",
@@ -6701,7 +6701,7 @@
      "category": "Personal Loan",
      "title": "Marriage Loan - Get Personal Loan for Wedding | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6729,8 +6729,8 @@
      "title": "Personal Loan In Bangalore upto \u20b950 Lakhs @ Low interest Rate | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/loans/personal-loan/pre-approved-personal-loan",
@@ -6755,7 +6755,7 @@
      "category": "Personal Loan",
      "title": "25,000 Salary Personal Loan Online \u2013 Get Instant Approval | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6792,8 +6792,8 @@
      "title": "60,000 Salary Personal Loan Online \u2013 Get Instant Approval | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/quiz/personal-loan/decode-the-world-of-personal-loans",
@@ -6809,7 +6809,7 @@
      "category": "Personal Loan",
      "title": "Personal Loan for Higher Education-Features and Benefits | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6962,7 +6962,7 @@
      "category": "Savings Account",
      "title": "Pension Savings Account - Secure Your Retirement | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6971,7 +6971,7 @@
      "category": "Savings Account",
      "title": "Apply for Sampann Savings Account Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -6981,8 +6981,8 @@
      "title": "Prestige Savings Account: Premium Banking Benefits | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/accounts/savings-account/advantage-savings-account",
@@ -7061,7 +7061,7 @@
      "category": "Savings Account",
      "title": "Open Prestige Digital Savings Account Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7070,7 +7070,7 @@
      "category": "Savings Account",
      "title": "Open Priority Digital Savings Account Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7295,9 +7295,9 @@
      "category": "Current Account",
      "title": "Apply for Advantage Current Account Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/business-banking/current-account/current-account-for-trust",
@@ -7457,7 +7457,7 @@
      "category": "FD / Deposits",
      "title": "Recurring Deposits - Open RD Account Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7467,8 +7467,8 @@
      "title": "Digital FD - Open Digital Fixed Deposit Account Online | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/deposits/tax-saver-fixed-deposit",
@@ -7493,7 +7493,7 @@
      "category": "FD / Deposits",
      "title": "Retail Term Deposits Safe & Profitable Savings | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7502,7 +7502,7 @@
      "category": "FD / Deposits",
      "title": "Open NRE Recurring Deposits & NRE Account Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7520,18 +7520,18 @@
      "category": "FD / Deposits",
      "title": "NRI Fixed Deposit Plus - Open NRI Fixed Deposits Account | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/nri/nri-deposits/gift-city-fixed-deposit",
      "category": "FD / Deposits",
      "title": "GIFT City Fixed Deposit for NRI Customers | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/deposits/recurring-deposits/interest-rates",
@@ -7557,8 +7557,8 @@
      "title": "Invest in Senior Citizen Fixed Deposit (FD) @ 7.65% | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/nri/nri-deposits/resident-foreign-currency-term-deposit",
@@ -7646,7 +7646,7 @@
      "category": "Home Loan",
      "title": "Home Loan Balance Transfer - Transfer Your Existing Home Loan | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7701,8 +7701,8 @@
      "title": "Home Loan in Delhi @ Attractive Interest Rates: Apply Now | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/loans/home-loan/quikpay-home-loans",
@@ -7718,7 +7718,7 @@
      "category": "Home Loan",
      "title": "Apply for a Home Loan in Jaipur Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7728,8 +7728,8 @@
      "title": "Home Loan in Mumbai @ Attractive Interest Rates: Apply Now | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/loans/home-loan/home-loan-in-chennai",
@@ -7754,7 +7754,7 @@
      "category": "Home Loan",
      "title": "\u20b91 Crore Home Loan Emi for 10 to 25 Years @ 8.75 p.a. | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7791,8 +7791,8 @@
      "title": "25 Lakh Home Loan EMI Guide and Calculator | Axis Bank",
      "is_priority": false,
      "last_checked_at": "2026-12-25T22:09:07.642662Z",
-     "last_change_at": "2026-12-25T22:09:07.642662Z",
-     "change_count_30d": 1
+     "last_change_at": null,
+     "change_count_30d": 0
     },
     {
      "url": "https://www.axis.bank.in/loans/home-loan/30-lakh-home-loan-emis",
@@ -7916,7 +7916,7 @@
      "category": "Home Loan",
      "title": "List of Documents Required for Home Loan in 2026 | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7925,7 +7925,7 @@
      "category": "Home Loan",
      "title": "Home Loan on 30000-50000 Salary | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7943,7 +7943,7 @@
      "category": "Home Loan",
      "title": "Axis Bank Home Loan: \u20b976,000 - \u20b91 Lakh Salary Range",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -7979,9 +7979,9 @@
      "category": "Home Loan",
      "title": "Apply For Loan Against Property Online For NRI Salaried - Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/quiz/home-loan/unlock-the-secrets-of-home-loan-financing",
@@ -7997,7 +7997,7 @@
      "category": "Home Loan",
      "title": "Check your Eligibility for Home Loan Top-Up - Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8078,7 +8078,7 @@
      "category": "Car / Auto Loan",
      "title": "Loan Against Car - Apply for Pre-Approved Loan Against Car | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8096,9 +8096,9 @@
      "category": "Car / Auto Loan",
      "title": "Check Two Wheeler Loans Eligibility Criteria Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
-     "last_change_at": null,
-     "change_count_30d": 0
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
+     "last_change_at": "2026-12-26T21:03:20.884235Z",
+     "change_count_30d": 1
     },
     {
      "url": "https://www.axis.bank.in/loans/car-loan/interest-rates-charges",
@@ -8150,7 +8150,7 @@
      "category": "Car / Auto Loan",
      "title": "Top Up Car Loan Apply for Top Up Car Loan Online | Axis Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8222,7 +8222,7 @@
      "category": "Savings Account",
      "title": "Savings Account - Open Savings Bank Account Online | IndusInd Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-22T22:23:28.212187Z",
      "change_count_30d": 1
     },
@@ -8231,7 +8231,7 @@
      "category": "Credit Cards",
      "title": "Credit Card - Apply for a Credit Card Online & Get Instant Approval",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-23T22:07:30.046460Z",
      "change_count_30d": 1
     },
@@ -8240,7 +8240,7 @@
      "category": "FD Rates",
      "title": "IndusInd Bank Interest Rates | FCNR / RFC Deposits Rates | Recurring Deposits Rates",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-24T22:10:17.691099Z",
      "change_count_30d": 6
     },
@@ -8249,7 +8249,7 @@
      "category": "Personal Loan",
      "title": "Personal Loan Interest Rates Starting @10.49 p.a. | IndusInd Bank",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     }
@@ -8293,7 +8293,7 @@
      "category": "Personal Loan",
      "title": "Radware Page",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": "2026-12-22T22:23:28.212187Z",
      "change_count_30d": 1
     },
@@ -8302,7 +8302,7 @@
      "category": "FD Rates",
      "title": "Radware Page",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8311,7 +8311,7 @@
      "category": "Savings Account",
      "title": "Radware Page",
      "is_priority": true,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8320,7 +8320,7 @@
      "category": "Credit Cards",
      "title": "Radware Page",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8329,7 +8329,7 @@
      "category": "Credit Cards",
      "title": "Credit Card EMI \u2013 Flexible Tenure & Cashback Offers | Federal Bank",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8347,7 +8347,7 @@
      "category": "Credit Cards",
      "title": "Credit card offers",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8363,9 +8363,9 @@
     {
      "url": "https://www.federal.bank.in/celesta-credit-card",
      "category": "Credit Cards",
-     "title": "Radware Block Page",
+     "title": "Federal Bank Celesta Credit Card",
      "is_priority": false,
-     "last_checked_at": "2026-12-19T06:48:55.549869Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -8419,7 +8419,7 @@
      "category": "Credit Cards",
      "title": "RuPay Credit Card UPI",
      "is_priority": false,
-     "last_checked_at": "2026-12-25T22:09:07.642662Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -9389,9 +9389,9 @@
     {
      "url": "https://www.federal.bank.in/delite-savings-account",
      "category": "Savings Account",
-     "title": null,
+     "title": "Radware Page",
      "is_priority": false,
-     "last_checked_at": null,
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
@@ -10039,7 +10039,7 @@
      "category": "FD / Deposits",
      "title": "Radware Page",
      "is_priority": false,
-     "last_checked_at": "2026-12-20T06:08:43.897229Z",
+     "last_checked_at": "2026-12-26T21:03:20.884235Z",
      "last_change_at": null,
      "change_count_30d": 0
     },
