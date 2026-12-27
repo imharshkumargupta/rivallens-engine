@@ -1,9 +1,551 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T21:03:20.884235Z",
+ "generated_at": "2026-12-27T21:34:36.873423Z",
  "history_days": 90,
- "change_count": 173,
+ "change_count": 189,
  "changes": [
+  {
+   "id": "497492603d67402d",
+   "company_id": "hdfc",
+   "company": "HDFC Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://www.hdfc.bank.in/interest-rates",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: ['7.05%', '7.60%', '7.75%'] -> ['7.65%']",
+   "before": [
+    "7.60%",
+    "7.05%",
+    "7.75%"
+   ],
+   "after": [
+    "7.65%"
+   ],
+   "status": "new",
+   "title_before": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank",
+   "title_after": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank"
+  },
+  {
+   "id": "780e0eca7118c9ca",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Savings Account",
+   "url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/basic-savings-bank-deposit-account",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "sitemap-deep",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "Account Souced by Bank Employee: Maximum credit limit of \u20b95 lacs per financial year"
+   ],
+   "after": [
+    "Account Sourced by Bank Employee: Maximum credit limit of \u20b95 lacs per financial year"
+   ],
+   "status": "new",
+   "title_before": "Basic Savings Bank Deposit Account | ICICI Bank",
+   "title_after": "Basic Savings Bank Deposit Account | ICICI Bank"
+  },
+  {
+   "id": "3ab55ee77cc68e4f",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Home Loan",
+   "url": "https://www.icici.bank.in/knowledge-hub/infographics/how-does-my-cibil-score-affect-my-home-loan-application",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "6 mins Read | 5 Months Ago",
+    "8 mins Read | 9 Months Ago"
+   ],
+   "after": [
+    "6 mins Read | 4 Days Ago",
+    "6 mins Read | 5 Days Ago",
+    "5 mins Read | 5 Months Ago",
+    "6 mins Read | 6 Months Ago",
+    "8 mins Read | 10 Months Ago",
+    "Volume 67"
+   ],
+   "status": "new",
+   "title_before": "Banking Blogs | Guide to Loans, Credit Cards, Insurance and Investments | ICICI Blog",
+   "title_after": "Banking Blogs | Guide to Loans, Credit Cards, Insurance and Investments | ICICI Blog"
+  },
+  {
+   "id": "c88745b4cdc3b300",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.axis.bank.in/cards/commercial-credit-card/business-supreme-visa-credit-card",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "A commercial credit card which is",
+    "easy on your pocket"
+   ],
+   "after": [
+    "A Commercial credit card which is",
+    "easy on your pocket Tailored options basis your needs!"
+   ],
+   "status": "new",
+   "title_before": "Apply for Business Supreme Visa Credit Card | Axis Bank",
+   "title_after": "Apply for Business Supreme Visa Credit Card | Axis Bank"
+  },
+  {
+   "id": "26d3353dd23e2827",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Savings Account",
+   "url": "https://www.axis.bank.in/nri/nri-accounts/easy-savings-account",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "3k Views",
+    "17.5k Views"
+   ],
+   "after": [
+    "2.7k Views",
+    "17.4k Views"
+   ],
+   "status": "new",
+   "title_before": "Apply for NRI Easy Savings Account Online | Axis Bank",
+   "title_after": "Apply for NRI Easy Savings Account Online | Axis Bank"
+  },
+  {
+   "id": "b2ae9e7eb53d8f37",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Current Account",
+   "url": "https://www.axis.bank.in/business-banking/current-account",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1.3k Views",
+    "3.8k Views"
+   ],
+   "after": [
+    "1.4k Views",
+    "3.9k Views"
+   ],
+   "status": "new",
+   "title_before": "Current Account - Open Current Account Online | Axis Bank",
+   "title_after": "Current Account - Open Current Account Online | Axis Bank"
+  },
+  {
+   "id": "47063c7bde1256dc",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Current Account",
+   "url": "https://www.axis.bank.in/business-banking/current-account/current-account-eefc",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1.3k Views",
+    "3.8k Views"
+   ],
+   "after": [
+    "1.4k Views",
+    "3.9k Views"
+   ],
+   "status": "new",
+   "title_before": "Open EEFC Current Account | Axis Bank",
+   "title_after": "Open EEFC Current Account | Axis Bank"
+  },
+  {
+   "id": "18ba75c7c9eb8967",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Current Account",
+   "url": "https://www.axis.bank.in/business-banking/current-account/current-account-for-arthiyas",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1.3k Views",
+    "3.8k Views"
+   ],
+   "after": [
+    "1.4k Views",
+    "3.9k Views"
+   ],
+   "status": "new",
+   "title_before": "Open Current Account for Arthiyas of Farm Mandis Online | Axis Bank",
+   "title_after": "Open Current Account for Arthiyas of Farm Mandis Online | Axis Bank"
+  },
+  {
+   "id": "95f6735d7891f844",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Current Account",
+   "url": "https://www.axis.bank.in/business-banking/current-account/current-account-government-organization",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1.3k Views"
+   ],
+   "after": [
+    "1.4k Views"
+   ],
+   "status": "new",
+   "title_before": "Current Account Government Organization | Axis Bank",
+   "title_after": "Current Account Government Organization | Axis Bank"
+  },
+  {
+   "id": "75cb3aaf16782dbc",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Home Loan",
+   "url": "https://www.axis.bank.in/loans/home-loan/50-lakh-home-loan-emis",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "50 Lakh Home Loan EMI"
+   ],
+   "after": [
+    "Enhance your lifestyle with a \u20b950 lakh Home Loan"
+   ],
+   "status": "new",
+   "title_before": "\u20b950 Lakh Home Loan Emi for 10 to 25 Years @ 8.75% p.a. | Axis Bank",
+   "title_after": "\u20b950 Lakh Home Loan Emi for 10 to 25 Years @ 8.75 p.a. | Axis Bank"
+  },
+  {
+   "id": "765d24274f598fb1",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Car / Auto Loan",
+   "url": "https://www.axis.bank.in/loans/two-wheeler-loans/interest-rates",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1.3k Views",
+    "1.5k Views",
+    "5.1k Views",
+    "4k Views"
+   ],
+   "after": [
+    "1.4k Views",
+    "1.6k Views",
+    "5.3k Views",
+    "4.3k Views"
+   ],
+   "status": "new",
+   "title_before": "Two Wheeler Loan Interest Rates Online (Dec 2026) | Axis Bank",
+   "title_after": "Two Wheeler Loan Interest Rates Online (Dec 2026) | Axis Bank"
+  },
+  {
+   "id": "1e823d7194e5c9ef",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Car / Auto Loan",
+   "url": "https://www.axis.bank.in/loans/two-wheeler-loans/two-wheeler-loan-in-mumbai",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1.3k Views",
+    "4.2k Views"
+   ],
+   "after": [
+    "1.4k Views",
+    "4.3k Views"
+   ],
+   "status": "new",
+   "title_before": "Bike Loan in Mumbai - Apply Instantly @ Low Interest Rates | Axis Bank",
+   "title_after": "Bike Loan in Mumbai - Apply Instantly @ Low Interest Rates | Axis Bank"
+  },
+  {
+   "id": "30b0e63f6606bf38",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Car / Auto Loan",
+   "url": "https://www.axis.bank.in/loans/two-wheeler-loans/two-wheeler-loan-in-bangalore",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1.3k Views",
+    "4.2k Views"
+   ],
+   "after": [
+    "1.4k Views",
+    "4.3k Views"
+   ],
+   "status": "new",
+   "title_before": "Bike Loan in Bangalore - Apply Instantly @ Low Interest Rates | Axis Bank",
+   "title_after": "Bike Loan in Bangalore - Apply Instantly @ Low Interest Rates | Axis Bank"
+  },
+  {
+   "id": "b13b29e07557597c",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Loan Against Property / Securities",
+   "url": "https://www.axis.bank.in/loans/loan-against-property/lease-rental-discounting",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "3.5k Views",
+    "8k Views"
+   ],
+   "after": [
+    "3.1k Views",
+    "8.3k Views"
+   ],
+   "status": "new",
+   "title_before": "Lease Rental Discounting \u2013 Loan Against Property | Axis Bank",
+   "title_after": "Lease Rental Discounting \u2013 Loan Against Property | Axis Bank"
+  },
+  {
+   "id": "144d365c0582109c",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Prepaid / Forex Cards",
+   "url": "https://www.axis.bank.in/cards/prepaid-card",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "There are a number of benefits of pre-paid cards which include being able to load any amount between \u20b9500 and \u20b91,00,000 in the Meal Card, being able to make purchases instantly with Gift Card! The Smart Pay Card offers daily POS transaction limit of \u20b91,00,000.",
+    "No requirement for a bank account",
+    "The perfect gifting manager",
+    "Zero cash loss risk"
+   ],
+   "after": [
+    "Axis Bank offers a range of prepaid card solutions for corporate requirements, including gifting, meal benefits and corporate disbursements. Corporates can choose from Gift Cards, Meal Cards and Smart Pay Cards based on their requirements.",
+    "Multiple card options",
+    "Flexible funding and usage",
+    "Security and card management features",
+    "Features & Benefits",
+    "Choose from Gift Cards, Meal Cards and Smart Pay Cards based on your corporate requirements."
+   ],
+   "status": "new",
+   "title_before": "Apply for Prepaid Cards Online in India | Axis Bank",
+   "title_after": "Apply for Prepaid Cards Online in India | Axis Bank"
+  },
+  {
+   "id": "43d9194640e1e621",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Prepaid / Forex Cards",
+   "url": "https://www.axis.bank.in/forex/forex-card/world-traveller-card",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1k Views"
+   ],
+   "after": [
+    "1.1k Views"
+   ],
+   "status": "new",
+   "title_before": "Apply for World Traveller Forex Card - Pay in 16 Currencies | Axis Bank",
+   "title_after": "Apply for World Traveller Forex Card - Pay in 16 Currencies | Axis Bank"
+  },
+  {
+   "id": "1b1ee051e63a8cc8",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Offers",
+   "url": "https://www.axis.bank.in/offers/mastercard-offers",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: [] -> ['10%', '5%']",
+   "before": [
+    "Valid Till: 26th December 2026",
+    "Credit Card EMI | Electronics | Credit Card | Shopping",
+    "Get instant discount up to \u20b915,000* at Apple authorised reseller stores"
+   ],
+   "after": [
+    "10% instant discount up to \u20b91,000 on Flipkart",
+    "Instant discount up to \u20b95,000 on Reliance Digital",
+    "5% off up to \u20b94,000 on Zepto"
+   ],
+   "status": "new",
+   "title_before": "Mastercard Exclusive Offers and Benefits | Axis Bank",
+   "title_after": "Mastercard Exclusive Offers and Benefits | Axis Bank"
+  },
+  {
+   "id": "6bdf51606274ab86",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Offers",
+   "url": "https://www.axis.bank.in/offers/reliance-digital-offers",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Offer Expired",
+    "Valid Till: 26th December 2026",
+    "Credit Card EMI | Electronics | Credit Card | Shopping",
+    "Get instant discount up to \u20b915,000* at Apple authorised reseller stores"
+   ],
+   "after": [
+    "Credit Card EMI | Electronics",
+    "Instant discount up to \u20b95,000 on Reliance Digital"
+   ],
+   "status": "new",
+   "title_before": "Reliance Digital Offers - Axis Bank",
+   "title_after": "Reliance Digital Offers - Axis Bank"
+  },
+  {
+   "id": "de9ee68de5bea41e",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Insurance",
+   "url": "https://www.axis.bank.in/insurance/life-insurance/bajaj-life-insurance-limited/bajaj-life-etouch",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "additional payout in case of accidental death 2"
+   ],
+   "after": [
+    "comprehensive protection with 3 different variant providing inbuilt benefits such as Waiver of Premium, additional payout in case of accidental death2",
+    "The premiums are calculated basis the number of premium holidays opted at inception.",
+    "In this option, customer can defer premium payments up to 12 months with all policy benefit intact.",
+    "Customer can avail this benefit multiple times during the policy term with a gap of at least 5 policy years from the expiry date of previous Auto Cover Continuance Benefit.",
+    "No additional premiums are required to maintain coverage during Auto Cover Continuance Benefit period.",
+    "Customers can exercise Early Exit1 and get back their premiums plus underwriting extra premiums paid as Early Exit Value1 as per terms & conditions of the policy."
+   ],
+   "status": "new",
+   "title_before": "Bajaj Life eTouch - Life Insurance Plans | Axis Bank",
+   "title_after": "Bajaj Life eTouch - Life Insurance Plans | Axis Bank"
+  },
+  {
+   "id": "5aaa201cdf58945e",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.axis.bank.in/nri/nri-accounts",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "2.6k Views",
+    "17.3k Views"
+   ],
+   "after": [
+    "2.7k Views",
+    "17.4k Views"
+   ],
+   "status": "new",
+   "title_before": "NRI Account: Open NRI Account Online in India | Axis Bank",
+   "title_after": "NRI Account: Open NRI Account Online in India | Axis Bank"
+  },
+  {
+   "id": "2043b02aefcd8666",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Forex / Remittance",
+   "url": "https://www.axis.bank.in/forex/send-money-abroad/send-money-to-canada",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "2.1k Views",
+    "2.4k Views"
+   ],
+   "after": [
+    "2.2k Views",
+    "2.5k Views"
+   ],
+   "status": "new",
+   "title_before": "Send Money to Canada From India Online | Axis Bank",
+   "title_after": "Send Money to Canada From India Online | Axis Bank"
+  },
+  {
+   "id": "d26803b15468632f",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Loans (other)",
+   "url": "https://www.axis.bank.in/loans/commercial-vehicle-construction-equipment-loan/new-commercial-vehicle-construction-equipment-loan",
+   "detected_at": "2026-12-27T21:34:36.873423Z",
+   "source_layer": "rotation",
+   "category": "Fee / eligibility change",
+   "importance": "High",
+   "summary": "Fee or eligibility language changed",
+   "before": [],
+   "after": [
+    "Loan sanction and disbursement are subject to meeting the Bank's eligibility criteria, credit assessment, and submission of required documents.",
+    "The applicant must provide accurate and complete information. Any misrepresentation may lead to rejection or recall of the loan.",
+    "The vehicle will remain hypothecated to the Bank until full repayment of the loan and closure of all dues.",
+    "EMI payments shall be made on the due dates through the approved repayment mode (NACH/Auto Debit/Standing Instruction).",
+    "Interest rate, processing fee, documentation charges, insurance premium, and applicable taxes shall be charged as per the sanction terms.",
+    "Delayed or missed EMI payments may attract penal charges and adverse reporting to credit bureaus."
+   ],
+   "status": "new",
+   "title_before": "New Commercial Vehicle & Construction Equipment Loan | Axis Bank",
+   "title_after": "New Commercial Vehicle & Construction Equipment Loan | Axis Bank"
+  },
   {
    "id": "d9f2ae79dd293ea2",
    "company_id": "idfc-first",
@@ -411,26 +953,6 @@
    "title_after": "Basic Savings Bank Deposit Account | ICICI Bank"
   },
   {
-   "id": "8cde65e4a24190e6",
-   "company_id": "icici",
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "page_type": "Forex / Remittance",
-   "url": "https://www.icici.bank.in/corporate/forex-treasury-ser/remittances/fxretail",
-   "detected_at": "2026-12-26T21:03:20.884235Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "1200 PEOPLE ARE INTERESTED"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Forex",
-   "title_after": "Forex"
-  },
-  {
    "id": "413f5cbc962df238",
    "company_id": "icici",
    "company": "ICICI Bank",
@@ -451,46 +973,6 @@
    "status": "new",
    "title_before": "Kisan Credit Card - Agri & Rural banking",
    "title_after": "Kisan Credit Card - Agri & Rural banking"
-  },
-  {
-   "id": "d10c5d27996029c5",
-   "company_id": "icici",
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/fuel",
-   "detected_at": "2026-12-26T21:03:20.884235Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "1,995 PEOPLE ARE INTERESTED"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Fuel Credit Card - Apply for HPCL Fuel Credit Card Online | ICICI Bank",
-   "title_after": "Fuel Credit Card - Apply for HPCL Fuel Credit Card Online | ICICI Bank"
-  },
-  {
-   "id": "6df15587643631fc",
-   "company_id": "icici",
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "page_type": "Credit Cards",
-   "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/plus-cards",
-   "detected_at": "2026-12-26T21:03:20.884235Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "36,747 PEOPLE ARE INTERESTED"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "ICICI Bank Plus (Add-on) Card - Add-on Credit Card for your Family",
-   "title_after": "ICICI Bank Plus (Add-on) Card - Add-on Credit Card for your Family"
   },
   {
    "id": "1f05786851755d8d",
@@ -537,66 +1019,6 @@
    "status": "new",
    "title_before": "Banking Blogs | Guide to Loans, Credit Cards, Insurance and Investments | ICICI Blog",
    "title_after": "Banking Blogs | Guide to Loans, Credit Cards, Insurance and Investments | ICICI Blog"
-  },
-  {
-   "id": "cb53c0d833d4c613",
-   "company_id": "icici",
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "page_type": "Home Loan",
-   "url": "https://www.icici.bank.in/personal-banking/loans/home-loan/pre-approved-home-loan",
-   "detected_at": "2026-12-26T21:03:20.884235Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "1,099 PEOPLE ARE INTERESTED"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Get Pre-approved Home Loan Approval Online | ICICI Bank",
-   "title_after": "Get Pre-approved Home Loan Approval Online | ICICI Bank"
-  },
-  {
-   "id": "2afad60eb0876295",
-   "company_id": "icici",
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "page_type": "Car / Auto Loan",
-   "url": "https://www.icici.bank.in/personal-banking/loans/two-wheeler-loan/ev-bike-loan",
-   "detected_at": "2026-12-26T21:03:20.884235Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "282 PEOPLE ARE INTERESTED"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Electric Bike Loan: Apply for Electric Two Wheeler Loan",
-   "title_after": "Electric Bike Loan: Apply for Electric Two Wheeler Loan"
-  },
-  {
-   "id": "f4e4bcd1ac230178",
-   "company_id": "icici",
-   "company": "ICICI Bank",
-   "is_my_company": false,
-   "page_type": "Loan Against Property / Securities",
-   "url": "https://www.icici.bank.in/personal-banking/loans/loan-against-securities/mutual-funds",
-   "detected_at": "2026-12-26T21:03:20.884235Z",
-   "source_layer": "rotation",
-   "category": "Content change",
-   "importance": "Low",
-   "summary": "Page content changed",
-   "before": [
-    "5,144 People are interested"
-   ],
-   "after": [],
-   "status": "new",
-   "title_before": "Loan Against Mutual Funds \u2013 LAMF Interest Rates and Eligibility",
-   "title_after": "Loan Against Mutual Funds \u2013 LAMF Interest Rates and Eligibility"
   },
   {
    "id": "daf7519d90d2c093",
