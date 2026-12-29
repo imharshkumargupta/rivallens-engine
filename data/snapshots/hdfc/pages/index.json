@@ -4,7 +4,7 @@
   "consecutive_failures": 0,
   "file": "41e9d7b8977dc034.json",
   "final_url": "https://www.hdfc.bank.in/",
-  "last_checked_at": "2026-12-27T21:34:36.873423Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Homepage",
   "title": "Personal Banking & Netbanking Services | HDFC Bank"
  },
@@ -15,6 +15,15 @@
   "final_url": "https://www.hdfc.bank.in/accounts/support/deposit-slip-tnc",
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "FD / Deposits"
+ },
+ "https://www.hdfc.bank.in/auction-notices/gold-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7adf545a25f66031.json",
+  "final_url": "https://www.hdfc.bank.in/auction-notices/gold-loan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Gold Loan",
+  "title": "Gold Loan Auction Notices | HDFC Bank"
  },
  "https://www.hdfc.bank.in/biz-testing/card-control-test": {
   "baseline": true,
@@ -721,49 +730,58 @@
   "page_type": "Loans (other)"
  },
  "https://www.hdfc.bank.in/campaign/car-loan-offers/mahindra-car-loan-offers": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "5026c82bec232e01.json",
   "final_url": "https://www.hdfc.bank.in/campaign/car-loan-offers/mahindra-car-loan-offers",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Car / Auto Loan",
   "title": "Exclusive offers on Mahindra with Car Loan Offers | HDFC Bank"
  },
  "https://www.hdfc.bank.in/campaign/car-loan-offers/renault-car-loan-offers": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "d7b38dac5c63c371.json",
   "final_url": "https://www.hdfc.bank.in/campaign/car-loan-offers/renault-car-loan-offers",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Car / Auto Loan",
   "title": "Exclusive offers on Renault with Car Loan Offers"
  },
  "https://www.hdfc.bank.in/campaign/car-loan-offers/tata-car-loan-offers": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "c4f7bec2572f516c.json",
   "final_url": "https://www.hdfc.bank.in/campaign/car-loan-offers/tata-car-loan-offers",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Car / Auto Loan",
   "title": "Exclusive offers on Tata with Car Loan Offers"
  },
  "https://www.hdfc.bank.in/campaign/car-loan-offers/tata-ev-car-loan-offers": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "24c9f0d2b639d55f.json",
   "final_url": "https://www.hdfc.bank.in/campaign/car-loan-offers/tata-ev-car-loan-offers",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Car / Auto Loan",
   "title": "Exclusive offers on Tata EV with Car Loan Offers"
  },
  "https://www.hdfc.bank.in/campaign/car-loan-offers/toyota-car-loan-offers": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "c8113848e34e4ae2.json",
   "final_url": "https://www.hdfc.bank.in/campaign/car-loan-offers/toyota-car-loan-offers",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Car / Auto Loan",
   "title": "Exclusive offers on Toyota with Car Loan Offers"
+ },
+ "https://www.hdfc.bank.in/campaign/how-to-set-up-upi-on-the-new-hdfc-bank-app": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "208f03593bdeb23e.json",
+  "final_url": "https://www.hdfc.bank.in/campaign/how-to-set-up-upi-on-the-new-hdfc-bank-app",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Offers",
+  "title": "How to Set Up UPI on the New HDFC Bank App"
  },
  "https://www.hdfc.bank.in/campaign/insurance-cross-sell-process-locc-term-and-conditions": {
   "baseline": true,
@@ -774,14 +792,68 @@
   "page_type": "Offers",
   "title": "Insurance Cross sell process LOCC | HDFC Bank"
  },
- "https://www.hdfc.bank.in/cards/services": {
+ "https://www.hdfc.bank.in/campaign/salary-account-onboarding-steps": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fdd9528ebf3f91d6.json",
+  "final_url": "https://www.hdfc.bank.in/campaign/salary-account-onboarding-steps",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Offers",
+  "title": "Salary Account Onboarding Steps"
+ },
+ "https://www.hdfc.bank.in/car-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "529a5a1d8b4c6e82.json",
+  "final_url": "https://www.hdfc.bank.in/car-loan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Car / Auto Loan",
+  "title": "Apply for Car Loan Online & Get up to 100% Funding | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/car-loan/tata-car-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "063149df05b5aa56.json",
+  "final_url": "https://www.hdfc.bank.in/car-loan/tata-car-loan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Car / Auto Loan",
+  "title": "Tata Car Loan: Apply Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/car-loan/toyota-car-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "dea3387c52b5a05f.json",
+  "final_url": "https://www.hdfc.bank.in/car-loan/toyota-car-loan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Car / Auto Loan",
+  "title": "Toyota Car Loan: Apply Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4ef431fc8950a17e.json",
+  "final_url": "https://www.hdfc.bank.in/cards",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Cards (other)",
+  "title": "Types of Cards - Check out Types of Bank Cards Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/cards/services": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "4f51a8ba37697728.json",
   "final_url": "https://www.hdfc.bank.in/cards/services",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Cards (other)",
   "title": "Card Services \u2013 Credit & Debit Card Management | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/cards/services/cards-tokenization/interest-rates-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7a671874eff1b7f6.json",
+  "final_url": "https://www.hdfc.bank.in/gold-loan/interest-rates-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": "Gold Loan Rate of Interest (December 2026) - Avail Best Rate of Interest | HDFC Bank"
  },
  "https://www.hdfc.bank.in/commercial-credit-cards/accounts-payable-program": {
   "baseline": true,
@@ -845,6 +917,15 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Credit Cards",
   "title": "Purchase Premium Credit Card | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d0e6e237bed1629e.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Credit Card - Apply for Credit Card Online & Get Instant Approval | HDFC Bank"
  },
  "https://www.hdfc.bank.in/credit-cards/credit-card-against-fd": {
   "baseline": true,
@@ -973,29 +1054,29 @@
   "title": "Pine Labs HDFC Bank Pro Credit Card | HDFC Bank"
  },
  "https://www.hdfc.bank.in/credit-cards/pixel-go-credit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "cd143994136f1f17.json",
   "final_url": "https://www.hdfc.bank.in/credit-cards/pixel-go-credit-card",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Credit Cards",
   "title": "PIXEL Go Credit Card - Get Customised Credit Card | HDFC Bank"
  },
  "https://www.hdfc.bank.in/credit-cards/pixel-play-credit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "9698acf9b50b6146.json",
   "final_url": "https://www.hdfc.bank.in/credit-cards/pixel-play-credit-card",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Credit Cards",
   "title": "PIXEL Play Credit Card - Get Customised Offers | HDFC Bank"
  },
  "https://www.hdfc.bank.in/credit-cards/pixel-times-credit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "a231558760176c8d.json",
   "final_url": "https://www.hdfc.bank.in/credit-cards/pixel-times-credit-card",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Credit Cards",
   "title": "PIXEL TIMES Credit Card | HDFC Bank"
  },
@@ -1035,6 +1116,15 @@
   "page_type": "Credit Cards",
   "title": "Eligibility Criteria of Retalio Credit Card Online| HDFC Bank"
  },
+ "https://www.hdfc.bank.in/credit-cards/services/365-days-activation-guidelines": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8eaf0c18b675cacb.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/365-days-activation-guidelines",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "HDFC Bank Credit Card 365 Days Activation Guidelines"
+ },
  "https://www.hdfc.bank.in/credit-cards/services/activation-guidelines": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1043,6 +1133,33 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Credit Cards",
   "title": "Credit Card Activation - How to activate Credit Card | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/activation-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bfd941ec400f51dc.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/activation-offers",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Activation Offers"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/auto-debit-instruction-for-credit-card-payments": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0f7c3e3def4a300c.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/auto-debit-instruction-for-credit-card-payments",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Auto Debit Instructions for Credit Card Payments | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/card-tokenisation": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a1e3377c7323a08f.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/card-tokenisation",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Card Tokenisation"
  },
  "https://www.hdfc.bank.in/credit-cards/services/claim-rewards": {
   "baseline": true,
@@ -1053,14 +1170,86 @@
   "page_type": "Credit Cards",
   "title": "Credit Card Rewards: How to Redeem Points Easily | HDFC Bank"
  },
- "https://www.hdfc.bank.in/credit-cards/services/credit-card-activation-offer": {
+ "https://www.hdfc.bank.in/credit-cards/services/corporate-mitc": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c4228219a45a680f.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/corporate-mitc",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Corporate MITC for Credit Card | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/credit-card-activation-offer": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "d5f0840cce635af3.json",
   "final_url": "https://www.hdfc.bank.in/credit-cards/services/credit-card-activation-offer",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Credit Cards",
   "title": "Credit Card Activation Offer | Benefits in first 4 months"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/credit-card-referral-program": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c43e9369b7b43e00.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/credit-card-referral-program",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Credit Card Referral Program - Refer and Earn | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/credit-card-upgrade": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "82025ddc2b95a286.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/credit-card-upgrade",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Upgrade Credit Card - Benefits of Upgrading Credit Card | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/credit-cards-bill-payment": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "913b0d6f188a7fc4.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/credit-cards-bill-payment",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Credit Card Bill Payment - Pay Credit Card Bills Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/enhanced-security-for-credit-cards-transactions": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "47720e6143b9fee0.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/enhanced-security-for-credit-cards-transactions",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Enhanced Security for Credit Card Transactions | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/fee-waiver-condition": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "dff1f6f167741b7e.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/fee-waiver-condition",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Credit Card Fee Waiver Condition Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/important-notification": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6bf98b1a3bfa5f40.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/important-notification",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Important Notification - Periodic updation of KYC | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/key-fact-statement-purchase-cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0d56fd50b3df4b6c.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/key-fact-statement-purchase-cards",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Key fact Statement - Purchase Card"
  },
  "https://www.hdfc.bank.in/credit-cards/services/limit-enhancement": {
   "baseline": true,
@@ -1071,6 +1260,51 @@
   "page_type": "Credit Cards",
   "title": "Credit Card Limit Enhancement - Increase Credit Card Limit | HDFC Bank"
  },
+ "https://www.hdfc.bank.in/credit-cards/services/limit-enhancement/eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b31bda5a9d9fd875.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/limit-enhancement/eligibility",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Eligibility For Credit Card Limit Enhancement | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/limit-enhancement/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9c075a7a25f0565f.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/limit-enhancement/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Fess & Charges To Increase Credit Card Limit | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/paytm-digital-credit-card-activation-steps": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4946226e93b287f2.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/paytm-digital-credit-card-activation-steps",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Check Paytm HDFC Bank Digital Credit Card Activation Steps | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/personal-mitc": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "025cfe5ced4f6771.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/personal-mitc",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Credit Card Personal MITC Terms & Conditions | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/regalia-gold-credit-card-activation": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c02efceb75250601.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/regalia-gold-credit-card-activation",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Regalia Gold Credit Card Activation Steps | HDFC Bank"
+ },
  "https://www.hdfc.bank.in/credit-cards/services/reward-points": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1079,6 +1313,33 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Credit Cards",
   "title": "Check Credit Card Reward Points Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/set-card-control": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bd091b5c869ba196.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/set-card-control",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Guidelines to Set Card Control on Transactions | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/shoppers-stop-black-credit-card-activation-steps": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1f8f09831572846a.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/shoppers-stop-black-credit-card-activation-steps",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Shoppers Stop Black Credit Card Activation Steps | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/credit-cards/services/simple-rewards-program": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3b559a06915f74ca.json",
+  "final_url": "https://www.hdfc.bank.in/credit-cards/services/simple-rewards-program",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Credit Cards",
+  "title": "Credit Card Rewards Program \u2013 Earn & Redeem Points | HDFC Bank"
  },
  "https://www.hdfc.bank.in/credit-cards/services/track-credit-card-status": {
   "baseline": true,
@@ -1179,6 +1440,159 @@
   "page_type": "Insurance",
   "title": "Bajaj Allianz Cyber Safe Insurance"
  },
+ "https://www.hdfc.bank.in/debit-cards/classic-platinum-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "55317465d0b1e7ea.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/classic-platinum-debit-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Classic Platinum Debit Card Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/debit-cards/easyshop-imperia-platinum-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "60acf31df99db97d.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/easyshop-imperia-platinum-debit-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Easyshop Platinum Debit Card | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/debit-cards/easyshop-womans-advantage-debit-card/documentation": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6f7f53f9f82aa659.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/easyshop-womans-advantage-debit-card/documentation",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "EasyShop Woman's Advantage Debit Card Documentation | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/debit-cards/giga-business-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a9599139b204dee4.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/giga-business-debit-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "GIGA Business Debit card"
+ },
+ "https://www.hdfc.bank.in/debit-cards/imperia-platinum-chip-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3dda567f9f93a475.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/imperia-platinum-chip-debit-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Apply for Imperia Platinum Chip Debit Card Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/debit-cards/millennia-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5d5a3d6e0e26bd9e.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Know Features & Benefits of Millennia Debit Card | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/debit-cards/moneyback-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "232fbe20956ffe46.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/moneyback-debit-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Apply for MoneyBack Debit Card Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/debit-cards/platinum-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "225afcf9e4f03c4b.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Platinum Debit Card - Ultimate Cash Back Card on Shopping | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/debit-cards/platinum-debit-card/documentation": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "878121dd799aaff5.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card/documentation",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Documents Required to Apply - EasyShop Platinum Debit Card | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/debit-cards/platinum-debit-card/eligible-merchant-category-codes-for-cashback-points": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cbe45238281160df.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/platinum-debit-card/eligible-merchant-category-codes-for-cashback-points",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Merchant Category Code"
+ },
+ "https://www.hdfc.bank.in/debit-cards/preferred-platinum-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "72a6701d3c77b54b.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/preferred-platinum-debit-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Apply for Preferred Platinum Debit Card Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/debit-cards/preferred-platinum-debit-card/eligible-merchant-category-codes-for-cashback-points": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "223e5072565d41a9.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/preferred-platinum-debit-card/eligible-merchant-category-codes-for-cashback-points",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Eligible Merchant Category Codes for Cashback Points"
+ },
+ "https://www.hdfc.bank.in/debit-cards/rewards-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "04b93ff3abb06a62.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/rewards-debit-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Rewards Debit Card - Spend & Earn up to 2000 Reward Points | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/debit-cards/rupay-nro-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4b2b4442958da83f.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/rupay-nro-debit-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Rupay NRO Debit Card"
+ },
+ "https://www.hdfc.bank.in/debit-cards/rupay-nro-debit-card/documentation": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bb03128280a2a1c9.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/rupay-nro-debit-card/documentation",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Rupay Nro Debit Card Documentation"
+ },
+ "https://www.hdfc.bank.in/debit-cards/rupay-nro-debit-card/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c86132dc357aa014.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/rupay-nro-debit-card/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Rupay NRO Debit Card"
+ },
+ "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a739692de049dd88.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/rupay-platinum-debit-cards",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Apply for RuPay Platinum Debit Card Online | HDFC Bank"
+ },
  "https://www.hdfc.bank.in/debit-cards/times-points-debit-card": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1187,6 +1601,33 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Debit Cards",
   "title": "Times Points Debit Card - Earn Times Point on Every Spends | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/debit-cards/times-points-debit-card/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0c3d5fc8fe766b11.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/times-points-debit-card/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Times Points Debit Card Fees & Charges - Annual Fees & Other Charges | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card/eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "47155e5791c13658.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/titanium-royale-debit-card/eligibility",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "EasyShop titanium Royale Debit Card Eligibility Criteria - HDFC Bank Eligibility"
+ },
+ "https://www.hdfc.bank.in/debit-cards/vishesh-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a5ca9e0ac0299e73.json",
+  "final_url": "https://www.hdfc.bank.in/debit-cards/vishesh-debit-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Debit Cards",
+  "title": "Vishesh Debit Card"
  },
  "https://www.hdfc.bank.in/demat-account/corporate-demat-accounts/types-of-corporate": {
   "baseline": true,
@@ -1197,23 +1638,104 @@
   "page_type": "Investments / Mutual Funds",
   "title": "Types Of Corporate Demat Accounts In India | HDFC Bank"
  },
- "https://www.hdfc.bank.in/easyemi/credit-card": {
+ "https://www.hdfc.bank.in/demat-account/fees-and-charges": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "52725115baa26ee7.json",
+  "final_url": "https://www.hdfc.bank.in/open-demat-account/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": "Open Demat Account Fees And Charges | Transparent Pricing | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/demat-account/fees-and-charges-for-existing-demat-and-trading-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2d607332fb58d9c1.json",
+  "final_url": "https://www.hdfc.bank.in/open-demat-account/fees-and-charges-for-existing-demat-and-trading-account",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": "Fees And Charges For Existing Demat And Trading Account | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/deposits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e98c0c7b4c5789e5.json",
+  "final_url": "https://www.hdfc.bank.in/deposits",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "FD / Deposits",
+  "title": "Deposits Account - Types of Bank Deposit in India | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/easyemi/credit-card": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "aede919b7234a233.json",
   "final_url": "https://www.hdfc.bank.in/easyemi/credit-card",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Credit Cards",
   "title": "Avail EMI on Credit Card on Consumer Durables \u2013 EasyEMI | HDFC Bank"
  },
- "https://www.hdfc.bank.in/fixed-deposit/fd-interest-rate": {
+ "https://www.hdfc.bank.in/emergency-credit-line-facility/interest-rates-and-charges": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "350da268b0985fa5.json",
+  "final_url": "https://www.hdfc.bank.in/emergency-credit-line-facility/interest-rates-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": "Check out Two Wheeler Loan Interest Rates & Charges offered by HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/ev-bike-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8b91aa32b8b788b3.json",
+  "final_url": "https://www.hdfc.bank.in/ev-bike-loan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Loans (other)",
+  "title": "Electric Bike Loans Online: Apply for Electric Two-Wheeler Loan | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/ev-car-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ff217d41e5db1616.json",
+  "final_url": "https://www.hdfc.bank.in/ev-car-loan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Car / Auto Loan",
+  "title": "Electric Vehicle Loans Online: Apply for Green Car Loan | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/fixed-deposit": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0045eb5776209e2f.json",
+  "final_url": "https://www.hdfc.bank.in/fixed-deposit",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "FD / Deposits",
+  "title": "Fixed Deposits - Open FD Online for Attractive Interest Rates | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/fixed-deposit/fd-interest-rate": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "019835f169e7e6aa.json",
   "final_url": "https://www.hdfc.bank.in/fixed-deposit/fd-interest-rate",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "FD / Deposits",
   "title": "FD Interest Rates (December 2026) - Check Fixed Deposit Interest Rates | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/forex-cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a2cb6b3d6b3ea438.json",
+  "final_url": "https://www.hdfc.bank.in/forex-cards",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Forex Card - Buy Forex Travel Card and Avail Offers | HDFC Bank."
+ },
+ "https://www.hdfc.bank.in/forex-cards/isic-student-forexplus-chip-forex-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f3f8f6448a3f85c0.json",
+  "final_url": "https://www.hdfc.bank.in/forex-cards/isic-student-forexplus-chip-forex-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "ISIC Student Forexplus Chip Card | HDFC Bank"
  },
  "https://www.hdfc.bank.in/health-and-accident-insurance/bajaj-allianz-critical-illness-cover": {
   "baseline": true,
@@ -1259,6 +1781,15 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Insurance",
   "title": "Aditya Birla Activ Secure Cancer Secure Plan"
+ },
+ "https://www.hdfc.bank.in/health-and-accident-insurance/extra-care-plus": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0fd93fdd51e4d35c.json",
+  "final_url": "https://www.hdfc.bank.in/health-and-accident-insurance/extra-care-plus",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Extra Care Plus"
  },
  "https://www.hdfc.bank.in/health-and-accident-insurance/mediclaim/aditya-birla-activ-assure-diamond": {
   "baseline": true,
@@ -1323,6 +1854,15 @@
   "page_type": "Insurance",
   "title": "Niva Bupa Health Recharge Super Top-Up Eligibility | HDFC Bank"
  },
+ "https://www.hdfc.bank.in/health-and-accident-insurance/personal-accident": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "78654807ade5d34e.json",
+  "final_url": "https://www.hdfc.bank.in/health-and-accident-insurance/personal-accident",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Personal Accident"
+ },
  "https://www.hdfc.bank.in/health-and-accident-insurance/top-up/hdfc-ergo-my-health-medisure": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1331,6 +1871,24 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Insurance",
   "title": "HDFC ERGO My Health Medisure Super Top Up Insurance Plan"
+ },
+ "https://www.hdfc.bank.in/home-insurance/hdfc-ergo-home-insurance": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "57ec95aac8c48e1d.json",
+  "final_url": "https://www.hdfc.bank.in/home-insurance/hdfc-ergo-home-insurance",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC ERGO Home Insurance"
+ },
+ "https://www.hdfc.bank.in/important-messages/cyber-insurance": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5948f95b22221328.json",
+  "final_url": "https://www.hdfc.bank.in/important-messages/cyber-insurance",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Cyber insurance"
  },
  "https://www.hdfc.bank.in/important-messages/load-time-library-injections-smartwealth-app": {
   "baseline": true,
@@ -1341,12 +1899,21 @@
   "page_type": "Investments / Mutual Funds",
   "title": "Load Time Library Injections Smartwealth App"
  },
+ "https://www.hdfc.bank.in/imps/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a0177f45f8887d87.json",
+  "final_url": "https://www.hdfc.bank.in/imps/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": "Check IMPS Charges & Fees applicable on Online Transfers at HDFC Bank"
+ },
  "https://www.hdfc.bank.in/interest-rates": {
   "baseline": false,
   "consecutive_failures": 0,
   "file": "c20acf04ea20dc80.json",
   "final_url": "https://www.hdfc.bank.in/interest-rates",
-  "last_checked_at": "2026-12-27T21:34:36.873423Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "FD Rates",
   "title": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank"
  },
@@ -1358,6 +1925,33 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Accounts (other)",
   "title": "Benefits of Capital Account Transactions | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ba171f3fbfa84cbb.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Life Insurance Policy - Types of Life Insurance Plans in India | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/absli-wealth-secure-plan-eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d1193572fc7d3599.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/absli-wealth-secure-plan-eligibility",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "ABSLI Wealth Secure Plan Eligibility | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/child-insurance-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "63473c998892f939.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/child-insurance-plan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Child Insurance Plan - Secure your Child's Future with HDFC Bank"
  },
  "https://www.hdfc.bank.in/life-insurance/child-insurance-plan/hdfc-life-click-2-par-advantage-smart-student-solution": {
   "baseline": true,
@@ -1376,6 +1970,33 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Insurance",
   "title": "HDFC SL YoungStar Super Premium - Fulfil your Child's Dreams"
+ },
+ "https://www.hdfc.bank.in/life-insurance/hdfc-life-click-2-protect-super": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6ff28970f1139103.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/hdfc-life-click-2-protect-super",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Click 2 Protect Super"
+ },
+ "https://www.hdfc.bank.in/life-insurance/hdfc-life-sampoorn-samridhi-plus-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8bc41b4e7e56a8dd.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/hdfc-life-sampoorn-samridhi-plus-plan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Sampoorn Samridhi Plus Plan - Endowment Policy"
+ },
+ "https://www.hdfc.bank.in/life-insurance/hdfc-sl-progrowth-maximiser": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b4b94a401b2171b3.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/hdfc-sl-progrowth-maximiser",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Bank SL ProGrowth Maximiser - Single Premium Plan"
  },
  "https://www.hdfc.bank.in/life-insurance/pension-plans/absli-empower-pension-sp-plan": {
   "baseline": true,
@@ -1422,6 +2043,15 @@
   "page_type": "Insurance",
   "title": "HDFC Life Systematic Income Plan"
  },
+ "https://www.hdfc.bank.in/life-insurance/protect-life": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8e7184b0ab3b2984.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Term Insurance Plans - Protect Yourself & Your family | HDFC Bank"
+ },
  "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-akshaya-plan": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1431,50 +2061,203 @@
   "page_type": "Insurance",
   "title": "ABSLI Akshaya Plan"
  },
- "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-vision-lifeincome-plus-plan": {
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-assured-income-plus": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4fda49da4a4264f2.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-assured-income-plus",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "ABSLI Assured Income Plus"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-assured-income-plus-eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b5ab4b17271e9a27.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-assured-income-plus-eligibility",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "ABSLI Assured Income Plus \u2013 Eligibility | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-vision-lifeincome-plus-plan": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "c552fadce6ea5203.json",
   "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-vision-lifeincome-plus-plan",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Insurance",
   "title": "ABSLI Vision LifeIncome Plus Plan"
  },
  "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-vision-lifeincome-plus-plan-eligibility": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "382ed54e8685ed41.json",
   "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-vision-lifeincome-plus-plan-eligibility",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Insurance",
   "title": "ABSLI Vision LifeIncome Plus \u2013 Eligibility | HDFC Bank"
  },
- "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-classic-one-eligibility": {
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-wealth-assure-plan": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5276113d9b5d4b32.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-wealth-assure-plan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Life Insurance - ABSLI Wealth Assure Plan | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-wealth-infinia": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e99c702d52bb737b.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-wealth-infinia",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "ABSLI Wealth Infinia"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-wealth-max-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "deb03d7cc59c098c.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/absli-wealth-max-plan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Life Insurance - Income Shield Plan | HDFC Bank duplicate duplicate duplicate duplicate duplicate duplicate"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-capital-shield": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "55e8119fe650bb2d.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-capital-shield",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Capital Shield - Investment & Insurance Plan | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-capital-shield-commission": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "dfbefdf4f2c72f9b.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-capital-shield-commission",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Explore HDFC Life Capital Shield Commission: Benefits, Features & Overview | HDFC BANK"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-capital-shield-eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8022a4fbc19d2aaa.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-capital-shield-eligibility",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Capital Shield Eligibility Criteria | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-capital-shield-features": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a1b60e4bf357d789.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-capital-shield-features",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Explore HDFC Life Capital Shield: Features, Benefits & Coverage | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-classic-one-eligibility": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "bdf051309c4954d7.json",
   "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-classic-one-eligibility",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Insurance",
   "title": "HDFC Life Classic One \u2013 Eligibility Criteria | HDFC Bank"
  },
- "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-guaranteed-income-insurance-plan-eligibility": {
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-click-2-wealth": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4b29bb06709009ab.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-click-2-wealth",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Life Insurance -HDFC Life Click 2 Wealth"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-guaranteed-income-insurance-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "49ed529e0fa83976.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-guaranteed-income-insurance-plan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Guaranteed Income Insurance Plan | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-guaranteed-income-insurance-plan-eligibility": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "eea79913bb85fa3e.json",
   "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-guaranteed-income-insurance-plan-eligibility",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Insurance",
   "title": "HDFC Life Guaranteed Income Insurance Plan Eligibility | HDFC Bank"
  },
  "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-guaranteed-savings-plan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "13dd93db83598401.json",
   "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-guaranteed-savings-plan",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Insurance",
   "title": "HDFC Life Guaranteed Savings Plan | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-guaranteed-savings-plan-eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d14c286db16cd1fe.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-guaranteed-savings-plan-eligibility",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Guaranteed Savings Plan Eligibility | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-fixed-maturity-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f7c724212ab7878e.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-fixed-maturity-plan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Sanchay Fixed Maturity Plan"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-fixed-maturity-plan-eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9d605e4d276234db.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-fixed-maturity-plan-eligibility",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Sanchay Fixed Maturity Plan Eligibility - HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-maximizer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "beddc19ae5ef2746.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-maximizer",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Sanchay Maximizer"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-par-advantage": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1b2333d080b01be3.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-par-advantage",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Sanchay Par Advantage: Plan Benefits & Features | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-par-advantage-special": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f48b6c35ab0dd8dc.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-par-advantage-special",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Sanchay Par Advantage (Special)"
  },
  "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-par-advantage/commission": {
   "baseline": true,
@@ -1485,6 +2268,24 @@
   "page_type": "Insurance",
   "title": "Maximize Returns with HDFC Life Sanchay Par Advantage | HDFC Bank"
  },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-plus": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6914c681601c9f6c.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-sanchay-plus",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Life Insurance - HDFC Life Sanchay Plus"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-smart-woman-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "a1f9de0aba472fff.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-smart-woman-plan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Smart Woman Plan - Award Winning Insurance Plan for Woman"
+ },
  "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-smart-woman-plan-eligibility": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1494,14 +2295,41 @@
   "page_type": "Insurance",
   "title": "Eligibility for HDFC Life Smart Woman Plan | HDFC Bank"
  },
- "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/tata-aia-guaranteed-return-insurance-plan": {
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-smart-woman-plan/features": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1e09bb8284770a23.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-smart-woman-plan/features",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Bank Life Smart Woman Plan"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-systematic-retirement-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d0786a5495cd8a78.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/hdfc-life-systematic-retirement-plan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "HDFC Life Systematic Retirement Plan | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/tata-aia-guaranteed-return-insurance-plan": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "fe77ce39d5279a2b.json",
   "final_url": "https://www.hdfc.bank.in/life-insurance/child-insurance-plan",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Insurance",
   "title": "Child Insurance Plan - Secure your Child's Future with HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/tata-aia-insurance-gold-income-growth-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e6591aaece658fe8.json",
+  "final_url": "https://www.hdfc.bank.in/life-insurance/protect-life-and-grow-wealth/tata-aia-insurance-gold-income-growth-plan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Tata AIA Life Insurance Gold Income Plan | HDFC Bank"
  },
  "https://www.hdfc.bank.in/life-insurance/protect-life-term/hdfc-life-quickprotect": {
   "baseline": true,
@@ -1548,6 +2376,24 @@
   "page_type": "Insurance",
   "title": "Tata AIA Life Insurance Fortune Guarantee"
  },
+ "https://www.hdfc.bank.in/loan-against-assets": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6c600b1083797d4f.json",
+  "final_url": "https://www.hdfc.bank.in/loan-against-assets",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "Loans against Assets - Get Loan Against Assets Online at HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/loan-against-property": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f1e224857da32cd1.json",
+  "final_url": "https://www.hdfc.bank.in/loan-against-property",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "Loan Against Property - Avail Mortgage Loans on Property | HDFC Bank"
+ },
  "https://www.hdfc.bank.in/loan-against-securities/interest-rates-and-charges": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1558,11 +2404,11 @@
   "title": "Check out Loan Against Securities Interest Rates & Charges offered by HDFC Bank"
  },
  "https://www.hdfc.bank.in/loan-on-credit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "9f292c124f6e6308.json",
   "final_url": "https://www.hdfc.bank.in/loan-on-credit-card",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Credit Cards",
   "title": "Loan on Credit Card - Instant Loan Against Credit Card Online | HDFC Bank"
  },
@@ -1584,6 +2430,15 @@
   "page_type": "Loans (other)",
   "title": "Loans - Apply for Bank Loans Online in India | HDFC Bank"
  },
+ "https://www.hdfc.bank.in/loans/services": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "abc3e0d485961f88.json",
+  "final_url": "https://www.hdfc.bank.in/loans/services",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Loans (other)",
+  "title": "Loan Services"
+ },
  "https://www.hdfc.bank.in/loans/services/manage-your-loan-account": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1601,6 +2456,15 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Forex / Remittance",
   "title": "Funds transfer to other bank"
+ },
+ "https://www.hdfc.bank.in/mutual-funds/commissions-on-mutual-funds": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2b1a80204e0b0a4a.json",
+  "final_url": "https://www.hdfc.bank.in/mutual-funds/commissions-on-mutual-funds",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Investments / Mutual Funds",
+  "title": "Commissions on Mutual Funds: Understanding Charges and Benefits | HDFC Bank"
  },
  "https://www.hdfc.bank.in/mutual-funds/knowledge-center": {
   "baseline": true,
@@ -1647,6 +2511,24 @@
   "page_type": "Credit Cards",
   "title": "HDFC Bank Credit Card Bill Payment Online Using BillDesk & App| HDFC Bank"
  },
+ "https://www.hdfc.bank.in/payments/services/foreign-currency-demand-draft/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8935feda03213ece.json",
+  "final_url": "https://www.hdfc.bank.in/payments/services/foreign-currency-demand-draft/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": "Check Foreign Currency Demand Draft Payment Fees & Charges on Offline Transactions at HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/personal-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b95af539a0bf7d58.json",
+  "final_url": "https://www.hdfc.bank.in/personal-loan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Personal Loan",
+  "title": "Apply for Instant Personal Loan up to \u20b91 Crore starting at 10.50%* | HDFC Bank"
+ },
  "https://www.hdfc.bank.in/personal-loan/chennai": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1674,6 +2556,15 @@
   "page_type": "Personal Loan",
   "title": "Apply for Personal Loan in Kochi | HDFC Back"
  },
+ "https://www.hdfc.bank.in/personal-loan/loan-for-salaried": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "113eff5c43d23483.json",
+  "final_url": "https://www.hdfc.bank.in/personal-loan/loan-for-salaried",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Personal Loan",
+  "title": "Loan for Salaried Employees - Apply Loan for Salaried Person | HDFC Bank"
+ },
  "https://www.hdfc.bank.in/personal-loan/mumbai": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1691,6 +2582,78 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Personal Loan",
   "title": "Top-Up Loan \u2013 Get Extra Funds on Your Existing Loan | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/prepaid-cards/corporate-expense-management-solution/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "4a883a1530978eff.json",
+  "final_url": "https://www.hdfc.bank.in/prepaid-cards/corporate-expense-management-solution/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Fees and Charges of Corporate Expense Management Solution | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/prepaid-cards/fleetxpress-prepaid-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6a31a39dfb5e5e3c.json",
+  "final_url": "https://www.hdfc.bank.in/prepaid-cards/fleetxpress-prepaid-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "FleetXpress"
+ },
+ "https://www.hdfc.bank.in/prepaid-cards/fleetxpress-prepaid-card/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e0a10fe3cff7fbb5.json",
+  "final_url": "https://www.hdfc.bank.in/prepaid-cards/fleetxpress-prepaid-card/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Fees & Charges of FleetXpress Prepaid Card Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/prepaid-cards/foodplus-prepaid-card/eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8335879bf82a0544.json",
+  "final_url": "https://www.hdfc.bank.in/prepaid-cards/foodplus-prepaid-card/eligibility",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Food Card Eligibility - Check Meal Card Eligibility - HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/prepaid-cards/moneyplus-prepaid-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bd1edff03669a907.json",
+  "final_url": "https://www.hdfc.bank.in/prepaid-cards/moneyplus-prepaid-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Moneyplus Card: - Best Corporate Money Card for Payments | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/prepaid-cards/one-pune-prepaid-card/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "d7a4fdfcdf26047d.json",
+  "final_url": "https://www.hdfc.bank.in/prepaid-cards/one-pune-prepaid-card/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "One Pune Prepaid Card \u2013 Fees and Charges | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/prepaid-cards/one-pune-transit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3a15fb44a41ffd20.json",
+  "final_url": "https://www.hdfc.bank.in/prepaid-cards/one-pune-transit-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "One Pune Transit Card: Apply for One Pune Transit Card | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/prepaid-cards/payroll-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c726a7265bef5e99.json",
+  "final_url": "https://www.hdfc.bank.in/prepaid-cards/payroll-card",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Payroll Card"
  },
  "https://www.hdfc.bank.in/remittance": {
   "baseline": true,
@@ -1719,6 +2682,15 @@
   "page_type": "Accounts (other)",
   "title": "Anmol Salary Account"
  },
+ "https://www.hdfc.bank.in/salary-account/government-premium-salary-account/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "63723c43f0c3e6cb.json",
+  "final_url": "https://www.hdfc.bank.in/salary-account/government-premium-salary-account/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": "Regular Salary Account Fees & Charges | HDFC Bank"
+ },
  "https://www.hdfc.bank.in/salary-account/government-salary-account": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1728,6 +2700,24 @@
   "page_type": "Accounts (other)",
   "title": "Open Salary Account for Government Employees | HDFC Bank"
  },
+ "https://www.hdfc.bank.in/salary-account/government-salary-account/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "028ea3b7ef496558.json",
+  "final_url": "https://www.hdfc.bank.in/salary-account/government-salary-account/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": "Government Salary Account Fees and Charges | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/salary-account/premium-salary-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f52a73c2958d78c8.json",
+  "final_url": "https://www.hdfc.bank.in/salary-account/premium-salary-account",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Accounts (other)",
+  "title": "Premium Salary Account | HDFC Bank"
+ },
  "https://www.hdfc.bank.in/salary-account/premium-salary-account/eligibility": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1736,6 +2726,15 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Accounts (other)",
   "title": "Premium Salary Account with Platinum Debit Card Eligibility | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/salary-account/regular-salary-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "31db47675b2db4f6.json",
+  "final_url": "https://www.hdfc.bank.in/salary-account/regular-salary-account",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Accounts (other)",
+  "title": "Regular Salary Account - Apply for Regular Salary Account Online | HDFC Bank"
  },
  "https://www.hdfc.bank.in/salary-account/reimbursement-account": {
   "baseline": true,
@@ -1764,12 +2763,39 @@
   "page_type": "Accounts (other)",
   "title": "Reimbursement Account Eligibility - Check Eligibility Criteria for Reimbursement Account | HDFC Bank"
  },
- "https://www.hdfc.bank.in/salary-account/speciale-salary-platinum-account": {
+ "https://www.hdfc.bank.in/salary-account/salary-family-account/fees-and-charges": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "cf55676243855d35.json",
+  "final_url": "https://www.hdfc.bank.in/salary-account/salary-family-account/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": "Salary Family Account Fees & Charges - Account Fees & Maintenance Charges | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/salary-account/savings-bank-deposit-account-salary/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "28a81e2b91f491aa.json",
+  "final_url": "https://www.hdfc.bank.in/salary-account/savings-bank-deposit-account-salary/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": "Savings Bank Deposit Account Fees & Charges | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/salary-account/speciale-salary-gold-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7e4f97d8faad7dd9.json",
+  "final_url": "https://www.hdfc.bank.in/salary-account/speciale-salary-gold-account",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Accounts (other)",
+  "title": "Special\u00e9 Salary Gold Account"
+ },
+ "https://www.hdfc.bank.in/salary-account/speciale-salary-platinum-account": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "ab7ed9cd0de2b367.json",
   "final_url": "https://www.hdfc.bank.in/salary-account/speciale-salary-platinum-account",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Accounts (other)",
   "title": "Special\u00e9 Salary Platinum Account"
  },
@@ -1799,6 +2825,42 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Savings Account",
   "title": "Common Fees and Charges for Savings Account | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/savings-account/garv-pension-saving-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bd2a2a4e30d7db3d.json",
+  "final_url": "https://www.hdfc.bank.in/savings-account/garv-pension-saving-account",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Savings Account",
+  "title": "Garv Pension Savings Account"
+ },
+ "https://www.hdfc.bank.in/savings-account/insta-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "16b1712d494fc9b0.json",
+  "final_url": "https://www.hdfc.bank.in/savings-account/insta-account",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Savings Account",
+  "title": "Instant Bank Account Opening Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/savings-account/regular-savings-account/eligibility": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8136986be17dd8d0.json",
+  "final_url": "https://www.hdfc.bank.in/savings-account/regular-savings-account/eligibility",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Savings Account",
+  "title": "Regular Savings Account Eligibility Criteria | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/savings-account/savings-farmers-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9462d7e72a639e1b.json",
+  "final_url": "https://www.hdfc.bank.in/savings-account/savings-farmers-account",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Savings Account",
+  "title": "Savings Farmers Account - Exclusive Savings Account | HDFC Bank"
  },
  "https://www.hdfc.bank.in/savings-account/senior-citizen-account": {
   "baseline": true,
@@ -1890,6 +2952,42 @@
   "page_type": "Savings Account",
   "title": "Update Signature in Bank Account Online | HDFC Bank"
  },
+ "https://www.hdfc.bank.in/savings-account/speciale-gold-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "31337be5aad10aa6.json",
+  "final_url": "https://www.hdfc.bank.in/savings-account/speciale-gold-account",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Savings Account",
+  "title": "Open Speciale Gold And Speciale Platinum Savings Account | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/savings-account/speciale-gold-account/comparison-chart-and-value-proposition": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e545ce9fb547d2b5.json",
+  "final_url": "https://www.hdfc.bank.in/savings-account/speciale-gold-account/comparison-chart-and-value-proposition",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Savings Account",
+  "title": "Speciale Savings Account Comparison | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/savings-account/speciale-platinum-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6d6bc3c0337f8321.json",
+  "final_url": "https://www.hdfc.bank.in/savings-account/speciale-platinum-account",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Savings Account",
+  "title": "Special\u00e9 Platinum Account"
+ },
+ "https://www.hdfc.bank.in/savings-account/speciale-platinum-account/value-proposition": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "9b4aa31eccc09400.json",
+  "final_url": "https://www.hdfc.bank.in/savings-account/speciale-platinum-account/value-proposition",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Savings Account",
+  "title": "Speciale Platinum Savings Account Value Proposition | HDFC Bank"
+ },
  "https://www.hdfc.bank.in/savings-account/speciale-senior-citizen-savings-account": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1909,11 +3007,11 @@
   "title": "Savings Account for Women - Apply for Women's Savings Account | HDFC Bank"
  },
  "https://www.hdfc.bank.in/super-bike-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "c39a4a0314f4e722.json",
   "final_url": "https://www.hdfc.bank.in/super-bike-loan",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
   "page_type": "Loans (other)",
   "title": "Superbike Loan - Apply for Super Bike Loan Online in India | HDFC Bank"
  },
@@ -1935,6 +3033,33 @@
   "page_type": "Rates & Charges",
   "title": "Interest Rates"
  },
+ "https://www.hdfc.bank.in/taxes/assam-tax-payment/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1abe0cc00212acfa.json",
+  "final_url": "https://www.hdfc.bank.in/taxes/assam-tax-payment/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": "Check Assam State Government Tax Payment Fees & Charges at HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/taxes/pune-municipal-corporation-tax-payment/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "35be1ecdb9136c78.json",
+  "final_url": "https://www.hdfc.bank.in/taxes/pune-municipal-corporation-tax-payment/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": null
+ },
+ "https://www.hdfc.bank.in/taxes/telangana-tax-payment/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "40be07f800d1a24b.json",
+  "final_url": "https://www.hdfc.bank.in/taxes/telangana-tax-payment/fees-and-charges",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Rates & Charges",
+  "title": "Check Telangana State Government Tax Payment Fees & Charges at HDFC Bank"
+ },
  "https://www.hdfc.bank.in/travel-insurance": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -1943,6 +3068,15 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Insurance",
   "title": "Travel Insurance - Buy Travel Insurance Plans Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/travel-insurance/bajaj-allianz-study-travel-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bbe1f2d84c6a6868.json",
+  "final_url": "https://www.hdfc.bank.in/travel-insurance/bajaj-allianz-study-travel-plan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Insurance",
+  "title": "Travel Insurance -Bajaj Aliianz Student Travel Plan | HDFC Bank"
  },
  "https://www.hdfc.bank.in/travel-insurance/bajaj-general-individual-travel-insurance": {
   "baseline": true,
@@ -1961,6 +3095,15 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Car / Auto Loan",
   "title": "Two Wheeler Loan - Apply for Bike Loan Online | HDFC Bank"
+ },
+ "https://www.hdfc.bank.in/two-wheeler-loan/top-up-loan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "92f53909fbd49845.json",
+  "final_url": "https://www.hdfc.bank.in/two-wheeler-loan/top-up-loan",
+  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "page_type": "Car / Auto Loan",
+  "title": "Two-Wheeler Loan Top Up Benefits, Eligibility & Process | HDFC Bank"
  },
  "https://www.hdfc.bank.in/xpressway/insta-services/minor-to-major-account-conversion": {
   "baseline": true,

@@ -1,30 +1,35 @@
 {
  "schema_version": 1,
- "last_run_at": "2026-12-27T21:34:36.873423Z",
- "last_run_ist": "2026-12-28 03:04 IST",
- "rotation_day": 0,
- "new_changes_this_run": 22,
- "total_changes_in_history": 189,
- "history_noise_records_cleaned": 6,
+ "last_run_at": "2026-12-29T01:14:48.642993Z",
+ "last_run_ist": "2026-12-29 06:44 IST",
+ "rotation_day": 1,
+ "new_changes_this_run": 44,
+ "total_changes_in_history": 233,
+ "history_noise_records_cleaned": 0,
  "companies": {
   "idfc-first": {
    "company": "IDFC FIRST Bank",
    "is_my_company": true,
-   "sitemap_urls": [],
-   "sitemap_entry_count": 0,
+   "sitemap_urls": [
+    "https://www.idfcfirst.bank.in/sitemap-index.xml",
+    "https://www.idfcfirst.bank.in/sitemap.xml",
+    "https://www.idfcfirst.bank.in/blog-sitemap.xml",
+    "https://www.idfcfirst.bank.in/webstories-sitemap.xml"
+   ],
+   "sitemap_entry_count": 3952,
    "priority_pages_configured": 3,
-   "priority_pages_checked": 0,
-   "priority_pages_failed": 3,
-   "rotation_pages_checked": 0,
-   "pdp_count": 0,
-   "pdp_checked": 0,
-   "pdp_attempted": 0,
-   "pdp_failed": 0,
+   "priority_pages_checked": 3,
+   "priority_pages_failed": 0,
+   "rotation_pages_checked": 93,
+   "pdp_count": 666,
+   "pdp_checked": 143,
+   "pdp_attempted": 146,
+   "pdp_failed": 3,
    "pdp_daily_cap": 150,
-   "pdp_rotation_cycle_days": null,
-   "changes_found": 0,
+   "pdp_rotation_cycle_days": 7,
+   "changes_found": 16,
    "baseline_run": false,
-   "sitemap_complete": false,
+   "sitemap_complete": true,
    "new_pages_silenced": 0,
    "removed_pages_silenced": 0,
    "bulk_sitemap_rebaseline": false,
@@ -37,21 +42,23 @@
   "hdfc": {
    "company": "HDFC Bank",
    "is_my_company": false,
-   "sitemap_urls": [],
-   "sitemap_entry_count": 0,
+   "sitemap_urls": [
+    "http://hdfc.bank.in/sitemap.xml"
+   ],
+   "sitemap_entry_count": 4015,
    "priority_pages_configured": 2,
    "priority_pages_checked": 2,
    "priority_pages_failed": 0,
-   "rotation_pages_checked": 0,
-   "pdp_count": 0,
-   "pdp_checked": 0,
-   "pdp_attempted": 0,
+   "rotation_pages_checked": 46,
+   "pdp_count": 1464,
+   "pdp_checked": 148,
+   "pdp_attempted": 148,
    "pdp_failed": 0,
    "pdp_daily_cap": 150,
-   "pdp_rotation_cycle_days": null,
-   "changes_found": 1,
+   "pdp_rotation_cycle_days": 14,
+   "changes_found": 2,
    "baseline_run": false,
-   "sitemap_complete": false,
+   "sitemap_complete": true,
    "new_pages_silenced": 0,
    "removed_pages_silenced": 0,
    "bulk_sitemap_rebaseline": false,
@@ -78,18 +85,18 @@
     "https://www.icici.bank.in/business-banking-sitemap.xml",
     "https://www.icici.bank.in/campus-power-sitemap.xml"
    ],
-   "sitemap_entry_count": 25308,
+   "sitemap_entry_count": 25312,
    "priority_pages_configured": 3,
    "priority_pages_checked": 3,
    "priority_pages_failed": 0,
-   "rotation_pages_checked": 135,
+   "rotation_pages_checked": 132,
    "pdp_count": 3112,
    "pdp_checked": 147,
    "pdp_attempted": 147,
    "pdp_failed": 0,
    "pdp_daily_cap": 150,
    "pdp_rotation_cycle_days": 28,
-   "changes_found": 2,
+   "changes_found": 7,
    "baseline_run": false,
    "sitemap_complete": true,
    "new_pages_silenced": 0,
@@ -151,7 +158,7 @@
    "pdp_failed": 0,
    "pdp_daily_cap": 150,
    "pdp_rotation_cycle_days": 7,
-   "changes_found": 19,
+   "changes_found": 17,
    "baseline_run": false,
    "sitemap_complete": true,
    "new_pages_silenced": 0,
@@ -205,7 +212,7 @@
    "pdp_failed": 0,
    "pdp_daily_cap": 150,
    "pdp_rotation_cycle_days": null,
-   "changes_found": 0,
+   "changes_found": 2,
    "baseline_run": false,
    "sitemap_complete": false,
    "new_pages_silenced": 0,
@@ -281,17 +288,17 @@
    "company": "Federal Bank",
    "is_my_company": false,
    "sitemap_urls": [
-    "https://www.federalbank.co.in/sitemap.xml"
+    "https://www.federal.bank.in/sitemap.xml"
    ],
    "sitemap_entry_count": 1408,
    "priority_pages_configured": 3,
    "priority_pages_checked": 3,
    "priority_pages_failed": 0,
-   "rotation_pages_checked": 6,
+   "rotation_pages_checked": 5,
    "pdp_count": 530,
-   "pdp_checked": 7,
-   "pdp_attempted": 146,
-   "pdp_failed": 139,
+   "pdp_checked": 6,
+   "pdp_attempted": 147,
+   "pdp_failed": 141,
    "pdp_daily_cap": 150,
    "pdp_rotation_cycle_days": 7,
    "changes_found": 0,
@@ -312,64 +319,32 @@
   {
    "company_id": "idfc-first",
    "company": "IDFC FIRST Bank",
-   "type": "sitemap_failure",
-   "url": "https://www.idfcfirst.bank.in/sitemap-index.xml",
-   "reason": "robots.txt disallows this URL",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
-  },
-  {
-   "company_id": "idfc-first",
-   "company": "IDFC FIRST Bank",
-   "type": "no_sitemap",
-   "url": "https://www.idfcfirst.bank.in/",
-   "reason": "No sitemap configured or discoverable; PDP discovery inactive for this bank (priority pages only)",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "type": "fetch_failure",
+   "url": "https://www.idfcfirst.bank.in/business-banking/current-account/zero-forex-markup-account/quantum-application",
+   "reason": "HTTP 403 Forbidden",
+   "http_status": 403,
+   "consecutive_failures": 1,
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "idfc-first",
    "company": "IDFC FIRST Bank",
    "type": "fetch_failure",
-   "url": "https://www.idfcfirst.bank.in/",
-   "reason": "robots.txt disallows this URL",
-   "http_status": null,
+   "url": "https://www.idfcfirst.bank.in/business-banking/loans/loan-against-property",
+   "reason": "HTTP 403 Forbidden",
+   "http_status": 403,
    "consecutive_failures": 1,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "idfc-first",
    "company": "IDFC FIRST Bank",
    "type": "fetch_failure",
-   "url": "https://www.idfcfirst.bank.in/credit-card",
-   "reason": "robots.txt disallows this URL",
-   "http_status": null,
+   "url": "https://www.idfcfirst.bank.in/credit-card/rupay-credit-card",
+   "reason": "HTTP 403 Forbidden",
+   "http_status": 403,
    "consecutive_failures": 1,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
-  },
-  {
-   "company_id": "idfc-first",
-   "company": "IDFC FIRST Bank",
-   "type": "fetch_failure",
-   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/higher-limit",
-   "reason": "robots.txt disallows this URL",
-   "http_status": null,
-   "consecutive_failures": 1,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
-  },
-  {
-   "company_id": "hdfc",
-   "company": "HDFC Bank",
-   "type": "sitemap_failure",
-   "url": "http://hdfc.bank.in/sitemap.xml",
-   "reason": "robots.txt disallows this URL",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
-  },
-  {
-   "company_id": "hdfc",
-   "company": "HDFC Bank",
-   "type": "no_sitemap",
-   "url": "https://www.hdfc.bank.in/",
-   "reason": "No sitemap configured or discoverable; PDP discovery inactive for this bank (priority pages only)",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "sbi",
@@ -377,7 +352,7 @@
    "type": "sitemap_failure",
    "url": "https://sbi.bank.in/webfiles/uploads/files_2526/sitemap.xml",
    "reason": "HTTP 404 Not Found",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "sbi",
@@ -385,7 +360,7 @@
    "type": "no_sitemap",
    "url": "https://sbi.bank.in/",
    "reason": "No sitemap configured or discoverable; PDP discovery inactive for this bank (priority pages only)",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "sbi",
@@ -394,8 +369,8 @@
    "url": "https://sbi.bank.in/",
    "reason": "HTTP 404 Not Found",
    "http_status": 404,
-   "consecutive_failures": 11,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "consecutive_failures": 12,
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "kotak",
@@ -403,7 +378,7 @@
    "type": "sitemap_failure",
    "url": "https://www.kotak.bank.in/sitemap-index.xml",
    "reason": "robots.txt disallows this URL",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "kotak",
@@ -411,7 +386,7 @@
    "type": "no_sitemap",
    "url": "https://www.kotak.bank.in/en/home.html",
    "reason": "No sitemap configured or discoverable; PDP discovery inactive for this bank (priority pages only)",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "kotak",
@@ -421,7 +396,7 @@
    "reason": "robots.txt disallows this URL",
    "http_status": null,
    "consecutive_failures": 1,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "kotak",
@@ -431,7 +406,7 @@
    "reason": "robots.txt disallows this URL",
    "http_status": null,
    "consecutive_failures": 1,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "kotak",
@@ -441,7 +416,7 @@
    "reason": "robots.txt disallows this URL",
    "http_status": null,
    "consecutive_failures": 1,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "indusind",
@@ -449,7 +424,7 @@
    "type": "sitemap_failure",
    "url": "https://www.indusind.com/sitemap.xml",
    "reason": "robots.txt disallows this URL",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "indusind",
@@ -457,7 +432,7 @@
    "type": "no_sitemap",
    "url": "https://www.indusind.bank.in/in/en/personal/product.html",
    "reason": "No sitemap configured or discoverable; PDP discovery inactive for this bank (priority pages only)",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "yes-bank",
@@ -465,7 +440,7 @@
    "type": "no_sitemap",
    "url": "https://www.yes.bank.in/",
    "reason": "No sitemap configured or discoverable; PDP discovery inactive for this bank (priority pages only)",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "au-small-finance",
@@ -473,7 +448,7 @@
    "type": "sitemap_failure",
    "url": "https://www.au.bank.in/sitemap-index.xml",
    "reason": "robots.txt disallows this URL",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "au-small-finance",
@@ -481,7 +456,7 @@
    "type": "sitemap_failure",
    "url": "https://www.au.bank.in/sitemap.xml",
    "reason": "robots.txt disallows this URL",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "au-small-finance",
@@ -489,7 +464,7 @@
    "type": "sitemap_failure",
    "url": "https://www.au.bank.in/blog-sitemap.xml",
    "reason": "robots.txt disallows this URL",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "au-small-finance",
@@ -497,7 +472,7 @@
    "type": "no_sitemap",
    "url": "https://www.au.bank.in/",
    "reason": "No sitemap configured or discoverable; PDP discovery inactive for this bank (priority pages only)",
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "au-small-finance",
@@ -507,68 +482,68 @@
    "reason": "robots.txt disallows this URL",
    "http_status": null,
    "consecutive_failures": 1,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "federal",
    "company": "Federal Bank",
    "type": "fetch_failure",
-   "url": "https://www.federal.bank.in/credit-card-voucher",
+   "url": "https://www.federal.bank.in/compare-credit-cards",
    "reason": "Bot wall / challenge page instead of content",
    "http_status": 200,
    "consecutive_failures": 1,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "federal",
    "company": "Federal Bank",
    "type": "fetch_failure",
-   "url": "https://www.federal.bank.in/credit-card-lead-form",
+   "url": "https://www.federal.bank.in/rupay-wave-credit-card-kfs",
    "reason": "Bot wall / challenge page instead of content",
    "http_status": 200,
    "consecutive_failures": 1,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "federal",
    "company": "Federal Bank",
    "type": "fetch_failure",
-   "url": "https://www.federal.bank.in/visa-signet-credit-card",
+   "url": "https://www.federal.bank.in/tokenisation-of-credit-cards",
    "reason": "Bot wall / challenge page instead of content",
    "http_status": 200,
    "consecutive_failures": 1,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "federal",
    "company": "Federal Bank",
    "type": "fetch_failure",
-   "url": "https://www.federal.bank.in/rupay-signet-credit-card",
+   "url": "https://www.federal.bank.in/secured-credit-cards-campaign",
    "reason": "Bot wall / challenge page instead of content",
    "http_status": 200,
    "consecutive_failures": 1,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "federal",
    "company": "Federal Bank",
    "type": "fetch_failure",
-   "url": "https://www.federal.bank.in/visa-celesta-credit-card",
+   "url": "https://www.federal.bank.in/decoding-your-credit-card-statement",
    "reason": "Bot wall / challenge page instead of content",
    "http_status": 200,
    "consecutive_failures": 1,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   },
   {
    "company_id": "federal",
    "company": "Federal Bank",
    "type": "fetch_failure",
    "url": "",
-   "reason": "134 more pages could not be fetched (alert list capped at 5 per bank)",
+   "reason": "136 more pages could not be fetched (alert list capped at 5 per bank)",
    "http_status": null,
-   "consecutive_failures": 5,
-   "suppressed_count": 134,
-   "detected_at": "2026-12-27T21:34:36.873423Z"
+   "consecutive_failures": 6,
+   "suppressed_count": 136,
+   "detected_at": "2026-12-29T01:14:48.642993Z"
   }
  ]
 }

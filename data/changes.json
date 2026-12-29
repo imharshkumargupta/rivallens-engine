@@ -1,9 +1,1206 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T21:34:36.873423Z",
+ "generated_at": "2026-12-29T01:14:48.642993Z",
  "history_days": 90,
- "change_count": 189,
+ "change_count": 233,
  "changes": [
+  {
+   "id": "38cb034a8cb6be9d",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/instant-personal-loan-app",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: [] -> ['100%', '9.99%']",
+   "before": [
+    "Before submitting your application, compare the loan amount, interest rate, repayment tenure and applicable charges. Reviewing these factors can help you understand the borrowing cost and select an appropriate loan offer.",
+    "Which is the best app for an instant personal loan?"
+   ],
+   "after": [
+    "With an online personal loan app, you can apply for a personal loan, complete verification, track your application, and manage repayments directly from your smartphone without visiting a bank branch. Whether you're dealing with an unexpected expense or planning a major purchase, an online loan app makes borrowing simple, secure, and accessible.",
+    "When comparing loan apps, review the loan amount, interest rate, repayment tenure and applicable charges before submitting your application. Understanding these factors can help you assess the overall borrowing cost and select an appropriate loan offer.",
+    "How do I choose the best personal loan app?",
+    "Choosing the best personal loan app depends on factors such as interest rates, loan eligibility, repayment flexibility and applicable charges. The FIRSTmoney personal loan facility by IDFC FIRST Bank offers a 100% digital application process, interest rates starting from 9.99% p.a. and zero foreclosure charges, subject to applicable terms and conditions."
+   ],
+   "status": "new",
+   "title_before": "Instant Loan App - Apply via Personal Loan App",
+   "title_after": "Instant Loan App - Apply via Personal Loan App"
+  },
+  {
+   "id": "e8312a275c539309",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/unsecured-loan",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Unsecured Loan - Apply for an unsecured Personal Loan Online | IDFC FIRST Bank",
+   "title_after": "Unsecured Loan - Apply for an unsecured Personal Loan Online | IDFC FIRST Bank"
+  },
+  {
+   "id": "5447eab846e24868",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/15-lakh-personal-loan",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Personal Loan for photography business: Turn your passion into a profession",
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?"
+   ],
+   "after": [
+    "Personal Loan vs Car Loan: What's the Better Choice?",
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates"
+   ],
+   "status": "new",
+   "title_before": "15 Lakh Loan - Apply for a \u20b915 Lakh Personal Loan Online @9.99% | IDFC FIRST Bank",
+   "title_after": "15 Lakh Loan - Apply for a \u20b915 Lakh Personal Loan Online @9.99% | IDFC FIRST Bank"
+  },
+  {
+   "id": "2137da506d18e086",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-in-delhi",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Personal Loan in Delhi NCR upto \u20b915 Lakh at 9.99% | IDFC FIRST Bank",
+   "title_after": "Personal Loan in Delhi NCR upto \u20b915 Lakh at 9.99% | IDFC FIRST Bank"
+  },
+  {
+   "id": "cee2de72355f1126",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-in-noida",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?"
+   ],
+   "after": [
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Personal Loan in Noida - Instant Loan up to \u20b915 Lakh | IDFC FIRST Bank",
+   "title_after": "Personal Loan in Noida - Instant Loan up to \u20b915 Lakh | IDFC FIRST Bank"
+  },
+  {
+   "id": "04f59a791e8d1678",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-in-jaipur",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Personal Loans in Jaipur at 9.99% upto Rs. \u20b915 Lakhs | IDFC FIRST Bank",
+   "title_after": "Personal Loans in Jaipur at 9.99% upto Rs. \u20b915 Lakhs | IDFC FIRST Bank"
+  },
+  {
+   "id": "5d7eb80fe804d41e",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/types-of-personal-loans",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?"
+   ],
+   "after": [
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Types of Personal Loans in India 2026 | IDFC FIRST Bank",
+   "title_after": "Types of Personal Loans in India 2026 | IDFC FIRST Bank"
+  },
+  {
+   "id": "6093823b5b6bbaaf",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-in-ahmedabad",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Personal Loans in Ahmedabad at 9.99% upto Rs. \u20b915 Lakhs | IDFC FIRST Bank",
+   "title_after": "Personal Loans in Ahmedabad at 9.99% upto Rs. \u20b915 Lakhs | IDFC FIRST Bank"
+  },
+  {
+   "id": "b2d7c1ab0a1878c3",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-in-trivandrum",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Instant Personal Loan in Trivandrum | IDFC FIRST Bank",
+   "title_after": "Instant Personal Loan in Trivandrum | IDFC FIRST Bank"
+  },
+  {
+   "id": "59d7f779d8f56a5d",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-for-self-employed",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Personal Loan for Self-Employed \u2013 Up to \u20b910 Lakh | IDFC FIRST Bank",
+   "title_after": "Personal Loan for Self-Employed \u2013 Up to \u20b910 Lakh | IDFC FIRST Bank"
+  },
+  {
+   "id": "1b2cc068d034742a",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-for-rs-40000-salary",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Get Personal Loan on Rs.40,000 Salary Online | IDFC FIRST Bank",
+   "title_after": "Get Personal Loan on Rs.40,000 Salary Online | IDFC FIRST Bank"
+  },
+  {
+   "id": "9ead7905f6eeb4f6",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Personal Loan",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/personal-loan-for-rs-60000-salary",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Things to Know Before Applying for a Personal Loan: Important Factors to Consider",
+    "How Does Repo Rate Affect the Interest Rate of a Personal Loan?",
+    "How RBI MPC repo rate decisions affect personal loan interest rates in India",
+    "Salary advance vs personal loan: Which one is better?",
+    "Bike loan vs personal loan: Which one should you choose?",
+    "Navigating a Financial Crunch: How to Overcome a Cash Crisis"
+   ],
+   "after": [
+    "FIRSTmoney vs. traditional personal loans",
+    "Planning a solo Leh-Ladakh trip? here's how to budget and fund it smartly",
+    "Planning a Foreign Trip? Here's How to Fund Your International Holiday Smartly",
+    "Should you take a personal loan for travel? Pros, cons and smart tips",
+    "Planning a trip? here's what to know about travel loan interest rates",
+    "Planning a Last-Minute Trip? Here's How an Instant Travel Loan Can Help"
+   ],
+   "status": "new",
+   "title_before": "Personal Loan For \u20b960000 Salary - Rate @9.99% | IDFC FIRST Bank",
+   "title_after": "Personal Loan For \u20b960000 Salary - Rate @9.99% | IDFC FIRST Bank"
+  },
+  {
+   "id": "e0caafcee320b507",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Savings Account",
+   "url": "https://www.idfcfirst.bank.in/nri-banking/nri-savings-account",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Getting the Most from Your GIFT City Account: Features Customers Miss",
+    "Common Myths About GIFT City Banking Explained",
+    "Understanding Key Differences Between GIFT City, NRE & NRO Accounts",
+    "Investing in Global Markets? Discover How GIFT City Banking Benefits NRIs",
+    "Living in the UK? Avoid These NRI Banking Mistakes",
+    "Got Paid in Foreign Currency? How to Choose the Right NRI Account in India"
+   ],
+   "after": [
+    "Residing in the US? Here's How NRIs Can Use UPI for Payments in India",
+    "Sold Property in India? Here's How NRE and NRO Accounts Differ",
+    "Have \u20b950 Lakhs+ to Park in India? Here's How NRIs Can Choose the Right Accounts",
+    "Managing Money from Abroad? How Mobile Banking Helps NRIs Save and Invest",
+    "Juggling NRE, NRO and FCNR Accounts? Here's How to Manage Them with Ease",
+    "Moving a Lump Sum Between NRE Accounts? Here's How It Works"
+   ],
+   "status": "new",
+   "title_before": "NRI Savings Account: Open NRI Account Online | IDFC FIRST Bank",
+   "title_after": "NRI Savings Account: Open NRI Account Online | IDFC FIRST Bank"
+  },
+  {
+   "id": "ef31aeb87ae3cee1",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Savings Account",
+   "url": "https://www.idfcfirst.bank.in/gift-city/non-resident-banking/global-savings-account",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Getting the Most from Your GIFT City Account: Features Customers Miss",
+    "Common Myths About GIFT City Banking Explained",
+    "Understanding Key Differences Between GIFT City, NRE & NRO Accounts",
+    "Investing in Global Markets? Discover How GIFT City Banking Benefits NRIs",
+    "Living in the UK? Avoid These NRI Banking Mistakes",
+    "Got Paid in Foreign Currency? How to Choose the Right NRI Account in India"
+   ],
+   "after": [
+    "Residing in the US? Here's How NRIs Can Use UPI for Payments in India",
+    "Sold Property in India? Here's How NRE and NRO Accounts Differ",
+    "Have \u20b950 Lakhs+ to Park in India? Here's How NRIs Can Choose the Right Accounts",
+    "Managing Money from Abroad? How Mobile Banking Helps NRIs Save and Invest",
+    "Juggling NRE, NRO and FCNR Accounts? Here's How to Manage Them with Ease",
+    "Moving a Lump Sum Between NRE Accounts? Here's How It Works"
+   ],
+   "status": "new",
+   "title_before": "Gift City Savings Account for NRIs | Free Repatriable | IDFC FIRST Bank",
+   "title_after": "Gift City Savings Account for NRIs | Free Repatriable | IDFC FIRST Bank"
+  },
+  {
+   "id": "002304af9fdf1e63",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Current Account",
+   "url": "https://www.idfcfirst.bank.in/gift-city/corporate-banking/current-account",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Getting the Most from Your GIFT City Account: Features Customers Miss",
+    "Common Myths About GIFT City Banking Explained",
+    "Understanding Key Differences Between GIFT City, NRE & NRO Accounts",
+    "Investing in Global Markets? Discover How GIFT City Banking Benefits NRIs",
+    "Living in the UK? Avoid These NRI Banking Mistakes",
+    "Got Paid in Foreign Currency? How to Choose the Right NRI Account in India"
+   ],
+   "after": [
+    "Residing in the US? Here's How NRIs Can Use UPI for Payments in India",
+    "Sold Property in India? Here's How NRE and NRO Accounts Differ",
+    "Have \u20b950 Lakhs+ to Park in India? Here's How NRIs Can Choose the Right Accounts",
+    "Managing Money from Abroad? How Mobile Banking Helps NRIs Save and Invest",
+    "Juggling NRE, NRO and FCNR Accounts? Here's How to Manage Them with Ease",
+    "Moving a Lump Sum Between NRE Accounts? Here's How It Works"
+   ],
+   "status": "new",
+   "title_before": "Open Gift City Current Account at IDFC FIRST Bank | IDFC FIRST Bank",
+   "title_after": "Open Gift City Current Account at IDFC FIRST Bank | IDFC FIRST Bank"
+  },
+  {
+   "id": "4aa224f509a5467f",
+   "company_id": "idfc-first",
+   "company": "IDFC FIRST Bank",
+   "is_my_company": true,
+   "page_type": "Accounts (other)",
+   "url": "https://www.idfcfirst.bank.in/personal-banking/accounts/honour-first-account",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "A special salary account for the Indian armed forces & veterans",
+    "Comprehensive Insurance Cover",
+    "Purchase Protection of up to \u20b91 Lakh",
+    "Defence Salary Account - Honour FIRST",
+    "Comprehensive Insurance Coverage",
+    "S.No."
+   ],
+   "after": [
+    "A special salary account for the Indian Armed Forces & Veterans",
+    "Comprehensive Personal Accident Insurance Cover *\u200b",
+    "Airport Lounge Visit one per quarter**",
+    "Lost Card liability of upto \u20b96 lakhs & Purchase Protection of upto 1akh\u200b",
+    "Honour FIRST Defence Account",
+    "Existing Insurance coverage (Valid Till 31st"
+   ],
+   "status": "new",
+   "title_before": "Defence Salary Account - Open Defence Salary Account Online | IDFC FIRST Bank",
+   "title_after": "Defence Salary Account - Open Defence Salary Account Online | IDFC FIRST Bank"
+  },
+  {
+   "id": "38e408e15608ecc1",
+   "company_id": "hdfc",
+   "company": "HDFC Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://www.hdfc.bank.in/interest-rates",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: [] -> ['7.52%', '7.55%', '7.60%', '7.71%', '8.15%']",
+   "before": [
+    "Term Deposit Rates for Non Financial Entities- DOMESTIC/NRE/NRO TERM DEPOSITS FOR AMOUNTS EQUAL & MORE THAN RS. 5 Cr (Withdrawable)",
+    "December 24, 2026 Conversion rate",
+    "92.03",
+    "98.19",
+    "116.99",
+    "59.34"
+   ],
+   "after": [
+    "Term Deposit Rates for Non-Financial Entities- DOMESTIC/NRE/NRO TERM DEPOSITS FOR AMOUNTS EQUAL & MORE THAN RS. 5 Cr (Withdrawable)",
+    "7.52%",
+    "7.55%",
+    "7.60%",
+    "7.71%",
+    "8.15%"
+   ],
+   "status": "new",
+   "title_before": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank",
+   "title_after": "Current Interest Rates - FD, RD, Forex & Savings Rates | HDFC Bank"
+  },
+  {
+   "id": "7f327eee6247b635",
+   "company_id": "hdfc",
+   "company": "HDFC Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.hdfc.bank.in/fixed-deposit/fd-interest-rate",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "sitemap-deep",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: ['6.95%', '7.56%', '7.75%', '8.01%', '8.02%'] -> ['7.45%', '7.52%', '7.55%', '7.71%', '8.15%']",
+   "before": [
+    "Term Deposit Rates for Non Financial Entities- DOMESTIC/NRE/NRO TERM DEPOSITS FOR AMOUNTS EQUAL & MORE THAN RS. 5 Cr (Withdrawable)",
+    "7.56%",
+    "7.75%",
+    "8.01%",
+    "8.02%",
+    "6.95%"
+   ],
+   "after": [
+    "Term Deposit Rates for Non-Financial Entities- DOMESTIC/NRE/NRO TERM DEPOSITS FOR AMOUNTS EQUAL & MORE THAN RS. 5 Cr (Withdrawable)",
+    "7.52%",
+    "7.55%",
+    "7.71%",
+    "7.45%",
+    "8.15%"
+   ],
+   "status": "new",
+   "title_before": "FD Interest Rates (December 2026) - Check Fixed Deposit Interest Rates | HDFC Bank",
+   "title_after": "FD Interest Rates (December 2026) - Check Fixed Deposit Interest Rates | HDFC Bank"
+  },
+  {
+   "id": "3e33871ec99e49f6",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Business / MSME Loan",
+   "url": "https://www.icici.bank.in/business-banking/business-loans/insta-od",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "sitemap-deep",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Get instant overdraft of up to Rs 50 lakh"
+   ],
+   "after": [
+    "Get instant overdraft of up to \u20b91 crore"
+   ],
+   "status": "new",
+   "title_before": "Insta OD ICICI Bank | Instant Overdraft for Business",
+   "title_after": "Insta OD ICICI Bank | Instant Overdraft for Business"
+  },
+  {
+   "id": "4b54db029ed86ce0",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "NRI Accounts",
+   "url": "https://www.icici.bank.in/nri-banking/money-transfer/money-transfer-rates",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "sitemap-deep",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "92.52",
+    "25.21",
+    "63.42",
+    "99.34*",
+    "71.15",
+    "118.10"
+   ],
+   "after": [
+    "92.14",
+    "25.08",
+    "64.07",
+    "100.40*",
+    "71.25",
+    "119.61"
+   ],
+   "status": "new",
+   "title_before": "Currency Exchange Rates - ICICI Bank NRI Services",
+   "title_after": "Currency Exchange Rates - ICICI Bank NRI Services"
+  },
+  {
+   "id": "7c0998a106128692",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "FD / Deposits",
+   "url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/monthly-payout-fd",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "sitemap-deep",
+   "category": "Fee / eligibility change",
+   "importance": "High",
+   "summary": "Fee or eligibility language changed",
+   "before": [
+    "Eligible applicants include residents, Hindu Undivided Families, sole proprietorships, partnerships, limited companies, trusts, Non-Resident Indians and minors with guardians. Ensure that your Savings Account is KYC verified. To open an FD above \u20b9 50,000, make sure your PAN is updated",
+    "Internet Banking: Login to Internet Banking > Select Deposits > Fixed Deposits",
+    "Resident Individuals",
+    "Hindu Undivided Families (HUFs)",
+    "Sole Proprietorship Firms",
+    "Partnership Firms"
+   ],
+   "after": [
+    "Resident individuals",
+    "Sole proprietorship firms",
+    "Partnership firms",
+    "Limited companies"
+   ],
+   "status": "new",
+   "title_before": "Monthly Payout Fixed Deposit",
+   "title_after": "Monthly Payout Fixed Deposit"
+  },
+  {
+   "id": "4907a0a58d3eabcd",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Forex / Remittance",
+   "url": "https://www.icici.bank.in/corporate/forex-treasury-ser/remittances",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1200 PEOPLE ARE INTERESTED"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Forex",
+   "title_after": "Forex"
+  },
+  {
+   "id": "9a509d365ad58325",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Loans (other)",
+   "url": "https://www.icici.bank.in/personal-banking/payments/loan-payment",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "Scan and Pay Loan Payments Online"
+   ],
+   "after": [
+    "Pay Your Loan EMI Online \u2013 Personal Loan and Other Loans"
+   ],
+   "status": "new",
+   "title_before": "Pay Personal Loan EMI Online: Scan & Pay by UPI | ICICI Bank",
+   "title_after": "Pay Personal Loan EMI Online: Scan & Pay by UPI | ICICI Bank"
+  },
+  {
+   "id": "f30d1d10bfe38eb2",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Loans (other)",
+   "url": "https://www.icici.bank.in/personal-banking/loans/agri-and-rural-loans",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "2 mins Read | 1 Year 5 Months Ago"
+   ],
+   "after": [
+    "2 mins Read | 1 Year 6 Months Ago"
+   ],
+   "status": "new",
+   "title_before": "Agri and Rural Loans",
+   "title_after": "Agri and Rural Loans"
+  },
+  {
+   "id": "e7919813f745c264",
+   "company_id": "icici",
+   "company": "ICICI Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.icici.bank.in/business-banking/cards/business-credit-card/ascent-business-advantage-card",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "CTA / journey change",
+   "importance": "Medium",
+   "summary": "CTA changed: [] -> ['APPLY NOW']",
+   "before": [],
+   "after": [],
+   "status": "new",
+   "title_before": "Business Ascent Credit Card",
+   "title_after": "Business Ascent Credit Card"
+  },
+  {
+   "id": "995625a1f1341c6f",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Savings Account",
+   "url": "https://www.axis.bank.in/nri/nri-accounts/priority-savings-account",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "2.6k Views",
+    "17.4k Views"
+   ],
+   "after": [
+    "2.7k Views",
+    "17.5k Views"
+   ],
+   "status": "new",
+   "title_before": "Open a NRI Priority Savings Account Online | Axis Bank",
+   "title_after": "Open a NRI Priority Savings Account Online | Axis Bank"
+  },
+  {
+   "id": "01b337f3572f2812",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Home Loan",
+   "url": "https://www.axis.bank.in/loans/loan-against-property/reverse-mortgage-loan/fees-and-charges",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "3.5k Views",
+    "8k Views"
+   ],
+   "after": [
+    "3.1k Views",
+    "8.3k Views"
+   ],
+   "status": "new",
+   "title_before": "Reverse Mortgage Loan - Fees and Charges | Axis Bank",
+   "title_after": "Reverse Mortgage Loan - Fees and Charges | Axis Bank"
+  },
+  {
+   "id": "4ed00d6105434618",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Car / Auto Loan",
+   "url": "https://www.axis.bank.in/loans/two-wheeler-loans/super-bike-loan",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "5.1k Views",
+    "4k Views"
+   ],
+   "after": [
+    "5.2k Views",
+    "4.1k Views"
+   ],
+   "status": "new",
+   "title_before": "Super Bike Loan - Apply Online For Bike Finance at Low Interest Rates | Axis Bank",
+   "title_after": "Super Bike Loan - Apply Online For Bike Finance at Low Interest Rates | Axis Bank"
+  },
+  {
+   "id": "6c3914f00693bf93",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Education Loan",
+   "url": "https://www.axis.bank.in/loans/education-loan",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Headline / positioning change",
+   "importance": "Medium",
+   "summary": "Page headline or title changed",
+   "before": [
+    "Pursue your dream career with an unsecured Education Loan of up to \u20b91.5 crore",
+    "Maximum without collateral \u2013 \u20b91.5 crore",
+    "Unsecured Loan upto \u20b91cr*",
+    "Unsecured Loan upto \u20b975 lakhs'",
+    "Unsecured loan upto \u20b950 lakh* based on co-applicant Income",
+    "Unsecured Loan upto \u20b940 lakh to working professionals"
+   ],
+   "after": [
+    "Pursue your dream career with an unsecured Education Loan of up to \u20b92 crore",
+    "Maximum without collateral \u2013 \u20b92 crore",
+    "Unsecured Loan upto \u20b92 cr*",
+    "Unsecured Loan upto \u20b91 cr",
+    "Unsecured loan upto \u20b91 cr* based on co-applicant Income",
+    "Unsecured Loan upto \u20b91 cr to working professionals"
+   ],
+   "status": "new",
+   "title_before": "Education Loan - Apply for Student Loan Online in India | Axis Bank",
+   "title_after": "Education Loan - Apply for Student Loan Online in India | Axis Bank"
+  },
+  {
+   "id": "9d4315ca89dc87da",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Prepaid / Forex Cards",
+   "url": "https://www.axis.bank.in/forex/forex-card/axis-bank-club-vistara-forex-card",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "2.1k Views",
+    "1.9k Views",
+    "2.4k Views"
+   ],
+   "after": [
+    "2.2k Views",
+    "2k Views",
+    "2.5k Views"
+   ],
+   "status": "new",
+   "title_before": "Axis Bank Club Vistara Forex Card - Apply Now for Smooth Travel Experience",
+   "title_after": "Axis Bank Club Vistara Forex Card - Apply Now for Smooth Travel Experience"
+  },
+  {
+   "id": "93b72d56ec2504a7",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Offers",
+   "url": "https://www.axis.bank.in/offers/visa-offers",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "Valid Till: 26th December 2026",
+    "Credit Card EMI | Electronics | Credit Card | Shopping",
+    "Get instant discount up to \u20b915,000* at Apple authorised reseller stores"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Exclusive Visa Card Offers & Discounts | Axis Bank",
+   "title_after": "Exclusive Visa Card Offers & Discounts | Axis Bank"
+  },
+  {
+   "id": "e5d58cac9784d370",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Offers",
+   "url": "https://www.axis.bank.in/offers/apple-offers",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "Valid Till: 26th December 2026",
+    "Credit Card EMI | Electronics | Credit Card | Shopping",
+    "Get instant discount up to \u20b915,000* at Apple authorised reseller stores"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Apple Product Offers for Axis Bank Card holders",
+   "title_after": "Apple Product Offers for Axis Bank Card holders"
+  },
+  {
+   "id": "b00f55e3ca978a6a",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Offers",
+   "url": "https://www.axis.bank.in/offers/bigbasket-offers",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "Valid Till: 26th December 2026",
+    "Credit Card EMI | Electronics | Credit Card | Shopping",
+    "Get instant discount up to \u20b915,000* at Apple authorised reseller stores",
+    "Not Available"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Bigbasket Grocery Shopping Offers | Axis Bank",
+   "title_after": "Bigbasket Grocery Shopping Offers | Axis Bank"
+  },
+  {
+   "id": "0e8bae78ee31bfd1",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Offers",
+   "url": "https://www.axis.bank.in/offers/electronics-offers",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "Valid Till: 26th December 2026",
+    "Credit Card EMI | Electronics | Credit Card | Shopping",
+    "Get instant discount up to \u20b915,000* at Apple authorised reseller stores"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Electronics Offers \u2013 Up to \u20b926,000 Cashback on Gadgets & Tech | Axis Bank",
+   "title_after": "Electronics Offers \u2013 Up to \u20b926,000 Cashback on Gadgets & Tech | Axis Bank"
+  },
+  {
+   "id": "bdce70935c018bda",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Offers",
+   "url": "https://www.axis.bank.in/offers/limited-period-offers",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "Valid Till: 26th December 2026",
+    "Credit Card EMI | Electronics | Credit Card | Shopping",
+    "Get instant discount up to \u20b915,000* at Apple authorised reseller stores"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Limited Period Bank Offers & Rewards | Axis Bank",
+   "title_after": "Limited Period Bank Offers & Rewards | Axis Bank"
+  },
+  {
+   "id": "52293e709b7dca9a",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Insurance",
+   "url": "https://www.axis.bank.in/insurance/life-insurance/bajaj-life-insurance-limited/bajaj-life-magnum-fortune-plus",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "Bajaj Life eTouch II (UIN: 116N198V10)",
+    "Bajaj Life Guaranteed Pension Goal (UIN: 116N187V07)",
+    "Bajaj Life Goal Suraksha (UIN: 116N155V20)"
+   ],
+   "after": [
+    "Bajaj Life eTouch II (UIN: 116N198V07)",
+    "Bajaj Life Guaranteed Pension Goal (UIN: 116N187V09)",
+    "Bajaj Life Goal Suraksha (UIN: 116N155V19)"
+   ],
+   "status": "new",
+   "title_before": "Bajaj Life Insurance Plans: Term, Savings, Pension | Axis Bank",
+   "title_after": "Bajaj Life Insurance Plans: Term, Savings, Pension | Axis Bank"
+  },
+  {
+   "id": "70cc9d3bbad4cc3d",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Investments / Mutual Funds",
+   "url": "https://www.axis.bank.in/investment/government-products",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1.1k Views"
+   ],
+   "after": [],
+   "status": "new",
+   "title_before": "Government Investment Schemes \u2013 PPF, NPS, Bonds | Axis Bank",
+   "title_after": "Government Investment Schemes \u2013 PPF, NPS, Bonds | Axis Bank"
+  },
+  {
+   "id": "f6d5d3f6fa50c82a",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Investments / Mutual Funds",
+   "url": "https://www.axis.bank.in/nri/nri-investments/mutual-fund",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "3k Views"
+   ],
+   "after": [
+    "2.7k Views"
+   ],
+   "status": "new",
+   "title_before": "NRI Investments- Mutual Funds India - SIP Investments | Axis Bank",
+   "title_after": "NRI Investments- Mutual Funds India - SIP Investments | Axis Bank"
+  },
+  {
+   "id": "3864fef9cab55dd7",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Investments / Mutual Funds",
+   "url": "https://www.axis.bank.in/investment/government-products/national-pension-scheme-nps",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1k Views"
+   ],
+   "after": [
+    "1.1k Views"
+   ],
+   "status": "new",
+   "title_before": "NPS Scheme - Open National Pension System Account Online | Axis Bank",
+   "title_after": "NPS Scheme - Open National Pension System Account Online | Axis Bank"
+  },
+  {
+   "id": "38f3157979fe589d",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Forex / Remittance",
+   "url": "https://www.axis.bank.in/forex/send-money-abroad/send-money-to-usa",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "2.1k Views",
+    "1.9k Views",
+    "2.4k Views"
+   ],
+   "after": [
+    "2.2k Views",
+    "2k Views",
+    "2.5k Views"
+   ],
+   "status": "new",
+   "title_before": "Send Money to the USA From India Online | Axis Bank",
+   "title_after": "Send Money to the USA From India Online | Axis Bank"
+  },
+  {
+   "id": "76839bf12cea0c24",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Forex / Remittance",
+   "url": "https://www.axis.bank.in/forex/send-money-abroad/send-money-to-europe",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "1.9k Views",
+    "1k Views",
+    "2.4k Views"
+   ],
+   "after": [
+    "2.2k Views",
+    "2k Views",
+    "2.5k Views"
+   ],
+   "status": "new",
+   "title_before": "Send Money to Europe From India Online | Axis Bank",
+   "title_after": "Send Money to Europe From India Online | Axis Bank"
+  },
+  {
+   "id": "4b251f8c2b0fe45a",
+   "company_id": "axis",
+   "company": "Axis Bank",
+   "is_my_company": false,
+   "page_type": "Forex / Remittance",
+   "url": "https://www.axis.bank.in/forex/send-money-abroad/send-money-to-singapore",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "rotation",
+   "category": "Content change",
+   "importance": "Low",
+   "summary": "Page content changed",
+   "before": [
+    "2.1k Views"
+   ],
+   "after": [
+    "1.1k Views"
+   ],
+   "status": "new",
+   "title_before": "Send Money to Singapore From India Online | Axis Bank",
+   "title_after": "Send Money to Singapore From India Online | Axis Bank"
+  },
+  {
+   "id": "8d676f30b11936e3",
+   "company_id": "indusind",
+   "company": "IndusInd Bank",
+   "is_my_company": false,
+   "page_type": "Credit Cards",
+   "url": "https://www.indusind.bank.in/in/en/personal/cards/credit-card.html",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: [] -> ['5%']",
+   "before": [
+    "A credit card is a financial tool provided by banks that allows cardholders to borrow funds within a predefined credit limit. It offers the convenience of cashless transactions, both online and offline.",
+    "Cardholders need to pay back the borrowed amount, either in full or through monthly instalments, along with any applicable interest and fees. Credit cards also come with various benefits such as, reward points, travel privileges, access to exclusive deals, and brand-specific benefits.",
+    "IndusInd Bank offers a range of credit cards tailored to your unique needs. Our Credit Cards come with exciting reward programs, cashback offers, complimentary experiences, exclusive privileges like airport lounge access, travel insurance coverage, and more.",
+    "We send regular alerts to you on your registered mobile number regarding your application status."
+   ],
+   "after": [
+    "Earn accelerated rewards on every UPI payment, enjoy seamless RuPay acceptance, and unlock exclusive Kiwi benefits with the IndusInd Bank Kiwi Credit Card.",
+    "Up to 5% Kiwi Rewards on eligible UPI spends",
+    "Credit Card on UPI",
+    "Exclusive Kiwi Cashback & Milestone Benefits"
+   ],
+   "status": "new",
+   "title_before": "Credit Card - Apply for a Credit Card Online & Get Instant Approval",
+   "title_after": "Credit Card - Apply for a Credit Card Online & Get Instant Approval"
+  },
+  {
+   "id": "b905a0dd6a7719d3",
+   "company_id": "indusind",
+   "company": "IndusInd Bank",
+   "is_my_company": false,
+   "page_type": "FD Rates",
+   "url": "https://bank.indusind.bank.in/in/en/personal/rates.html",
+   "detected_at": "2026-12-29T01:14:48.642993Z",
+   "source_layer": "priority",
+   "category": "Rate change",
+   "importance": "High",
+   "summary": "Rate changed: ['9.60%'] -> ['10.15%']",
+   "before": [
+    "9.60% p.a. with effect from Oct 02, 2026",
+    "25.98",
+    "24.36",
+    "26.13",
+    "24.3",
+    "24.45"
+   ],
+   "after": [
+    "10.15% p.a. with effect from Dec 29, 2026",
+    "24.72",
+    "24.57",
+    "26.34",
+    "26.4",
+    "24.66"
+   ],
+   "status": "new",
+   "title_before": "IndusInd Bank Interest Rates | FCNR / RFC Deposits Rates | Recurring Deposits Rates",
+   "title_after": "IndusInd Bank Interest Rates | FCNR / RFC Deposits Rates | Recurring Deposits Rates"
+  },
   {
    "id": "497492603d67402d",
    "company_id": "hdfc",
