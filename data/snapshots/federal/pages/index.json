@@ -686,10 +686,10 @@
  },
  "https://www.federal.bank.in/deposit-rate": {
   "baseline": false,
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "file": "c9a746475e659c85.json",
   "final_url": "https://www.federal.bank.in/deposit-rate",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2026-12-29T22:49:39.883948Z",
   "page_type": "FD Rates",
   "title": "Radware Page"
  },
@@ -722,10 +722,10 @@
  },
  "https://www.federal.bank.in/digital-personal-loans": {
   "baseline": false,
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "file": "7935b36a7aab1cd1.json",
   "final_url": "https://www.federal.bank.in/digital-personal-loans",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2026-12-29T22:49:39.883948Z",
   "page_type": "Personal Loan",
   "title": "Radware Page"
  },
@@ -2190,10 +2190,10 @@
  },
  "https://www.federal.bank.in/savings-rate": {
   "baseline": false,
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "file": "641820b12a95acee.json",
   "final_url": "https://www.federal.bank.in/savings-rate",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2026-12-29T22:49:39.883948Z",
   "page_type": "Savings Account",
   "title": "Radware Page"
  },

@@ -1,0 +1,23 @@
+{
+ "ctas": [],
+ "hash": "d040b7614fde0d6a",
+ "headings": [
+  "Disclaimer"
+ ],
+ "lines": [
+  "Accounts",
+  "Savings Account",
+  "Outstation cheque deposited",
+  "Outstation cheque deposited in Bank Account but not credited",
+  "We will revert on the credit of the cheque amount in your account in 2 working days.",
+  "Before placing this request, please check your mini or detailed statement at 'Account Summary' option and see whether the cheque amount is already credited to your account.",
+  "If it is an outstation cheque drawn at a place where ICICI Bank has a branch, it will take 7 working days for clearance.",
+  "If it is an outstation cheque drawn at a place where ICICI Bank does not have a branch, it will take 25 working days for clearance.",
+  "If you have provided your mobile number or email, we will inform you about the closure of your request by SMS or email respectively. Providing the mobile number or email here will not result in an update of your mobile number or email as recorded with us.",
+  "ICICI Bank does not take any responsibility and will also not be liable, for your claims if the details provided by you are incorrect or incomplete.",
+  "close disclaimer modal",
+  "Disclaimer"
+ ],
+ "meta_description": "Name Change Terms and Conditions",
+ "title": "Outstation cheque deposited"
+}
