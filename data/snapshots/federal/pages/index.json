@@ -261,10 +261,10 @@
  },
  "https://www.federal.bank.in/celesta-credit-card": {
   "baseline": true,
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "file": "147333ae5a007837.json",
   "final_url": "https://www.federal.bank.in/celesta-credit-card",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Credit Cards",
   "title": "Federal Bank Celesta Credit Card"
  },
@@ -421,10 +421,10 @@
  },
  "https://www.federal.bank.in/credit-card-emi": {
   "baseline": true,
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "file": "9747bce6770a143c.json",
   "final_url": "https://www.federal.bank.in/credit-card-emi",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Credit Cards",
   "title": "Credit Card EMI \u2013 Flexible Tenure & Cashback Offers | Federal Bank"
  },
@@ -456,10 +456,10 @@
  },
  "https://www.federal.bank.in/credit-card-emi-tnc": {
   "baseline": true,
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "file": "d17fdf22e7ba8914.json",
   "final_url": "https://www.federal.bank.in/credit-card-emi-tnc",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Credit Cards",
   "title": "Credit Card EMI - Terms and Conditions"
  },
@@ -491,11 +491,11 @@
   "title": "Radware Block Page"
  },
  "https://www.federal.bank.in/credit-card-offers": {
-  "baseline": true,
-  "consecutive_failures": 5,
+  "baseline": false,
+  "consecutive_failures": 0,
   "file": "3b2ef0b0110f9ac5.json",
   "final_url": "https://www.federal.bank.in/credit-card-offers",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Credit Cards",
   "title": "Credit card offers"
  },
@@ -549,7 +549,7 @@
   "consecutive_failures": 0,
   "file": "a599f7524bc04232.json",
   "final_url": "https://www.federal.bank.in/credit-cards",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Credit Cards",
   "title": "Radware Page"
  },
@@ -615,11 +615,11 @@
   "title": "Radware Block Page"
  },
  "https://www.federal.bank.in/debit-cards": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "f0d407ea4db68e8b.json",
   "final_url": "https://www.federal.bank.in/debit-cards",
-  "last_checked_at": "2026-12-23T22:07:30.046460Z",
+  "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Debit Cards",
   "title": "Radware Page"
  },
@@ -686,10 +686,10 @@
  },
  "https://www.federal.bank.in/deposit-rate": {
   "baseline": false,
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "file": "c9a746475e659c85.json",
   "final_url": "https://www.federal.bank.in/deposit-rate",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "FD Rates",
   "title": "Radware Page"
  },
@@ -722,10 +722,10 @@
  },
  "https://www.federal.bank.in/digital-personal-loans": {
   "baseline": false,
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "file": "7935b36a7aab1cd1.json",
   "final_url": "https://www.federal.bank.in/digital-personal-loans",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Personal Loan",
   "title": "Radware Page"
  },
@@ -1152,11 +1152,11 @@
   "page_type": "Offers"
  },
  "https://www.federal.bank.in/fixed-deposits": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "8eae725f92a8e4ab.json",
   "final_url": "https://www.federal.bank.in/fixed-deposits",
-  "last_checked_at": "2026-12-23T22:07:30.046460Z",
+  "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "FD / Deposits",
   "title": "Radware Page"
  },
@@ -2032,10 +2032,10 @@
  },
  "https://www.federal.bank.in/rupay-credit-card-upi": {
   "baseline": true,
-  "consecutive_failures": 6,
+  "consecutive_failures": 7,
   "file": "34883e5489d26ad7.json",
   "final_url": "https://www.federal.bank.in/rupay-credit-card-upi",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Credit Cards",
   "title": "RuPay Credit Card UPI"
  },
@@ -2190,10 +2190,10 @@
  },
  "https://www.federal.bank.in/savings-rate": {
   "baseline": false,
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "file": "641820b12a95acee.json",
   "final_url": "https://www.federal.bank.in/savings-rate",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Savings Account",
   "title": "Radware Page"
  },
@@ -2253,10 +2253,10 @@
  },
  "https://www.federal.bank.in/signet-credit-card": {
   "baseline": true,
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "file": "3f49d4357c6041c2.json",
   "final_url": "https://www.federal.bank.in/signet-credit-card",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Credit Cards",
   "title": "Federal Bank Signet Credit Card"
  },
