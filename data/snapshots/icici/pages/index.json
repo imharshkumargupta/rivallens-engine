@@ -4,7 +4,7 @@
   "consecutive_failures": 0,
   "file": "00cb4bd94788ce2f.json",
   "final_url": "https://www.icici.bank.in/",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Homepage",
   "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
  },
@@ -301,6 +301,15 @@
   "page_type": "Current Account",
   "title": "ICICI Bank Current Account KYC Document List"
  },
+ "https://www.icici.bank.in/business-banking/accounts/current-account/documentation/list-of-documents-table-a": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "368cc3f43b569def.json",
+  "final_url": "https://www.icici.bank.in/business-banking/accounts/current-account/documentation/list-of-documents-table-a",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Current Account",
+  "title": "Business Banking - Documents for First Entity Proof - ICICI Bank"
+ },
  "https://www.icici.bank.in/business-banking/accounts/current-account/documentation/list-of-documents-table-a2": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -315,16 +324,16 @@
   "consecutive_failures": 0,
   "file": "edeaa83656928fc1.json",
   "final_url": "https://www.icici.bank.in/business-banking/accounts/current-account/documentation/list-of-documents-table-b",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Current Account",
   "title": "List of Documents for Current Account (KYC Documents) | ICICI Bank"
  },
  "https://www.icici.bank.in/business-banking/accounts/current-account/gem-current-account": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "165eff01f7d259f0.json",
   "final_url": "https://www.icici.bank.in/business-banking/accounts/current-account/gem-current-account",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Current Account",
   "title": "GEM Current Account - ICICI Bank Business Banking"
  },
@@ -396,7 +405,7 @@
   "consecutive_failures": 0,
   "file": "151b3ce88c99dfa1.json",
   "final_url": "https://www.icici.bank.in/business-banking/business-loans/commercial-business-loans/construction-equipment-loans",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Business / MSME Loan",
   "title": "Construction Equipment Loans - Finance for Machinery - ICICI Bank"
  },
@@ -477,7 +486,7 @@
   "consecutive_failures": 0,
   "file": "a78ad9decee31338.json",
   "final_url": "https://www.icici.bank.in/business-banking/business-loans/insta-od",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Business / MSME Loan",
   "title": "Insta OD ICICI Bank | Instant Overdraft for Business"
  },
@@ -513,16 +522,16 @@
   "consecutive_failures": 0,
   "file": "42278a2e782dd91b.json",
   "final_url": "https://www.icici.bank.in/business-banking/business-loans/term-loan",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Business / MSME Loan",
   "title": "Term Loan- ICICI Bank Business loans"
  },
  "https://www.icici.bank.in/business-banking/business-loans/warehouse-receipt-finance": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "eac40e1b4f9511ba.json",
   "final_url": "https://www.icici.bank.in/business-banking/business-loans/warehouse-receipt-finance",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Business / MSME Loan",
   "title": "Warehouse Receipt Finance"
  },
@@ -540,7 +549,7 @@
   "consecutive_failures": 0,
   "file": "3029b0d129ea06c9.json",
   "final_url": "https://www.icici.bank.in/business-banking/business-loans/working-capital-basis-gst-returns",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Business / MSME Loan",
   "title": "GST Business Loan: Loan against GST Returns | ICICI Bank"
  },
@@ -572,11 +581,11 @@
   "title": "Electronic Fixed Deposits Receipts"
  },
  "https://www.icici.bank.in/business-banking/cards/business-credit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "c0c1e14638de60cf.json",
   "final_url": "https://www.icici.bank.in/business-banking/cards/business-credit-card",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Apply for Business Credit Cards Online | ICICI Bank"
  },
@@ -637,7 +646,7 @@
   "consecutive_failures": 0,
   "file": "a5a4d64cdabff73c.json",
   "final_url": "https://www.icici.bank.in/business-banking/cards/business-credit-card/offers",
-  "last_checked_at": "2026-12-26T21:03:20.884235Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "ICICI Bank Business Credit Card Offers | Save & Earn Rewards"
  },
@@ -731,11 +740,11 @@
   "title": "ICICI Bank Corporate Credit Card Documents"
  },
  "https://www.icici.bank.in/business-banking/cards/corporate-card/fees-and-charges": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "b6a6056605b32614.json",
   "final_url": "https://www.icici.bank.in/business-banking/cards/corporate-card/fees-and-charges",
-  "last_checked_at": "2026-12-23T22:07:30.046460Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Rates & Charges",
   "title": "Corporate Credit Card Fees & Charges - ICICI Bank"
  },
@@ -767,11 +776,11 @@
   "title": "Purchase card fees and charges - ICICI Bank"
  },
  "https://www.icici.bank.in/business-banking/cards/corporate-card/rewards-programme": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "74ff4b17566471b8.json",
   "final_url": "https://www.icici.bank.in/business-banking/cards/corporate-card/rewards-programme",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Cards (other)",
   "title": "ICICI Bank Rewards Programme: Earn points on every transaction"
  },
@@ -888,7 +897,7 @@
   "consecutive_failures": 0,
   "file": "9614022325a50b17.json",
   "final_url": "https://www.icici.bank.in/business-banking/fixed-deposit/overdraft-against-fd",
-  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "FD / Deposits",
   "title": "Corporate FDOD: Avail Overdraft Against Fixed Deposit"
  },
@@ -902,11 +911,11 @@
   "title": "Forex"
  },
  "https://www.icici.bank.in/business-banking/iplay/approve-foreign-inward-remittances": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "85475f88e04ba232.json",
   "final_url": "https://www.icici.bank.in/business-banking/iplay/approve-foreign-inward-remittances",
-  "last_checked_at": "2026-12-26T21:03:20.884235Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Forex / Remittance",
   "title": "Learn how to approve foreign inward remittances using ICICI Bank Corporate Internet Banking"
  },
@@ -915,7 +924,7 @@
   "consecutive_failures": 0,
   "file": "8b6fc175c02a8b18.json",
   "final_url": "https://www.icici.bank.in/business-banking/iplay/block-unblock-debit-card",
-  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Debit Cards",
   "title": "Manage all your Debit Card related needs seamlessly."
  },
@@ -998,6 +1007,15 @@
   "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Forex / Remittance",
   "title": "Resolve all your trade related queries using ICICI Bank Corporate Internet Banking"
+ },
+ "https://www.icici.bank.in/business-banking/service-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "fc3d8319262028ad.json",
+  "final_url": "https://www.icici.bank.in/business-banking/service-charges",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Rates & Charges",
+  "title": "Business and Corporate Banking Service Charges - ICICI Bank"
  },
  "https://www.icici.bank.in/business-banking/trade-solutions/capital-account-solutions": {
   "baseline": true,
@@ -1513,11 +1531,11 @@
   "title": "7 Factors Affecting your Top-Up Loan Interest Rates | ICICI Bank"
  },
  "https://www.icici.bank.in/nri-banking": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "94d179a2e235c72d.json",
   "final_url": "https://www.icici.bank.in/nri-banking",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "NRI Accounts",
   "title": "NRI Banking & Seamless NRI Account Services | ICICI Bank"
  },
@@ -1580,7 +1598,7 @@
   "consecutive_failures": 0,
   "file": "c59aa9d4bffe1abc.json",
   "final_url": "https://www.icici.bank.in/nri-banking/accounts/nri-premium-banking",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "NRI Accounts",
   "title": "NRI Premium Programme by ICICI Bank \u2013 Key Concierge, Lounge Access & Benefits"
  },
@@ -1666,11 +1684,11 @@
   "title": "ICICI Bank iPal Virtual Assistant Demo for Smart NRI Banking"
  },
  "https://www.icici.bank.in/nri-banking/cards/credit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "4672738e4f6988b3.json",
   "final_url": "https://www.icici.bank.in/nri-banking/cards/credit-card",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Apply for NRI Credit Card | Global Benefits & Rewards | ICICI Bank"
  },
@@ -1784,7 +1802,7 @@
   "consecutive_failures": 0,
   "file": "0ace5ad3f87e9175.json",
   "final_url": "https://www.icici.bank.in/nri-banking/deposits/recurring-deposits",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "FD / Deposits",
   "title": "Recurring Deposit for NRI (NRE/NRO RD) | ICICI Bank"
  },
@@ -1802,7 +1820,7 @@
   "consecutive_failures": 0,
   "file": "cc7cdf93ef15d3c7.json",
   "final_url": "https://www.icici.bank.in/nri-banking/deposits/rfc",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "FD / Deposits",
   "title": "RFC Deposits for NRI Customers | ICICI Bank"
  },
@@ -1816,11 +1834,11 @@
   "title": "RFC Deposit Interest Rates \u2013 RFC Account | ICICI Bank"
  },
  "https://www.icici.bank.in/nri-banking/digital-banking/tnc": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "f6d228c4ffb402a0.json",
   "final_url": "https://www.icici.bank.in/nri-banking/digital-banking/tnc",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "NRI Accounts",
   "title": "Digital Banking Terms and Conditions | ICICI Bank"
  },
@@ -1847,7 +1865,7 @@
   "consecutive_failures": 0,
   "file": "d772f6f784ac7acb.json",
   "final_url": "https://www.icici.bank.in/nri-banking/holiday-list",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "NRI Accounts",
   "title": "ICICI Bank NRI Branch Holiday List 2026 | National & State Holidays"
  },
@@ -2025,7 +2043,7 @@
   "consecutive_failures": 0,
   "file": "4fdfe5d9d5101427.json",
   "final_url": "https://www.icici.bank.in/nri-banking/money-transfer/money-transfer-rates",
-  "last_checked_at": "2026-12-30T22:54:41.598804Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "NRI Accounts",
   "title": "Currency Exchange Rates - ICICI Bank NRI Services"
  },
@@ -2056,6 +2074,15 @@
   "page_type": "NRI Accounts",
   "title": "Send Money Abroad | Outward Remittance for NRIs \u2013 ICICI Bank"
  },
+ "https://www.icici.bank.in/nri-banking/money-transfer/singapore-remittance": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "dc377b2533a06e86.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/money-transfer/singapore-remittance",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "NRI Accounts",
+  "title": "Send Money from Singapore to India | ICICI Money2India"
+ },
  "https://www.icici.bank.in/nri-banking/money-transfer/uae-remittance": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2082,6 +2109,15 @@
   "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "NRI Accounts",
   "title": "Send Money from UK to India | ICICI Bank"
+ },
+ "https://www.icici.bank.in/nri-banking/money-transfer/upi": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "53bf7abe0b252e4b.json",
+  "final_url": "https://www.icici.bank.in/nri-banking/money-transfer/upi",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "NRI Accounts",
+  "title": "UPI for NRIs: Secure UPI App \u2013 iMobile | ICICI Bank"
  },
  "https://www.icici.bank.in/nri-banking/money-transfer/usa-remittance": {
   "baseline": true,
@@ -2203,9 +2239,9 @@
   "consecutive_failures": 0,
   "file": "6bf26262525aac2e.json",
   "final_url": "https://www.icici.bank.in/nri-banking/po-box",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "NRI Accounts",
-  "title": "ICICI Bank NRI PO Box Services | Manage Easily"
+  "title": "NRI PO Box Services | Manage Easily | ICICI Bank"
  },
  "https://www.icici.bank.in/nri-banking/ri-to-nri-conversion": {
   "baseline": false,
@@ -2248,7 +2284,7 @@
   "consecutive_failures": 0,
   "file": "92ae338baab76499.json",
   "final_url": "https://www.icici.bank.in/nri-banking/update-kyc",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "NRI Accounts",
   "title": "Update KYC Online \u2013 Easy NRI KYC Update | ICICI Bank"
  },
@@ -2565,12 +2601,21 @@
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Offers"
  },
- "https://www.icici.bank.in/offers/brands/cleartax": {
+ "https://www.icici.bank.in/offers/brands/awfis": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "1f0b66af19d2f19e.json",
+  "final_url": "https://www.icici.bank.in/offers/brands/awfis",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Offers",
+  "title": "Awfis | Offers, Coupons, Promo codes \u2013 ICICI Bank"
+ },
+ "https://www.icici.bank.in/offers/brands/cleartax": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "d429456eb208be43.json",
   "final_url": "https://www.icici.bank.in/offers/brands/cleartax",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Offers",
   "title": "Cleartax | Offers, Coupons, Promo codes \u2013 ICICI Bank"
  },
@@ -2602,11 +2647,11 @@
   "title": "Ezeego | Offers, Coupons, Promo codes \u2013 ICICI Bank"
  },
  "https://www.icici.bank.in/offers/brands/igp": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "8fe06720f9660ab5.json",
   "final_url": "https://www.icici.bank.in/offers/brands/igp",
-  "last_checked_at": "2026-12-21T23:47:29.379054Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Offers",
   "title": "IGP | Offers, Coupons, Promo codes \u2013 ICICI Bank"
  },
@@ -2628,11 +2673,11 @@
   "page_type": "Offers"
  },
  "https://www.icici.bank.in/offers/brands/paytm": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "cf0e9ff4ac5397f5.json",
   "final_url": "https://www.icici.bank.in/offers/brands/paytm",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Offers",
   "title": "Paytm Promo Code, Cashback, Offers, & Deals - ICIC Bank | Offers, Coupons, Promo codes \u2013 ICICI Bank"
  },
@@ -2643,6 +2688,15 @@
   "final_url": "https://www.icici.bank.in/offers/brands/realme",
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/brands/sony-liv": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "af1c62b16b201c11.json",
+  "final_url": "https://www.icici.bank.in/offers/brands/sony-liv",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Offers",
+  "title": "SonyLiv Coupon Codes, Deals & Offers : Upto 40% Discount"
  },
  "https://www.icici.bank.in/offers/brands/ticket-new-test": {
   "baseline": true,
@@ -2662,11 +2716,11 @@
   "title": "VOLTAS | Offers, Coupons, Promo codes \u2013 ICICI Bank"
  },
  "https://www.icici.bank.in/offers/brands/wonderchef": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "0821558c67a909a6.json",
   "final_url": "https://www.icici.bank.in/offers/brands/wonderchef",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Offers",
   "title": "Wonderchef | Offers, Coupons, Promo codes \u2013 ICICI Bank"
  },
@@ -2846,6 +2900,15 @@
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Offers"
  },
+ "https://www.icici.bank.in/offers/categories/business-compliments": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "ab0025ec19d675a1.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/business-compliments",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Offers",
+  "title": "Business Compliments | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
+ },
  "https://www.icici.bank.in/offers/categories/category-listing/bill-pay-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2880,6 +2943,15 @@
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Offers"
  },
+ "https://www.icici.bank.in/offers/categories/category-listing/cards": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e6efcb680bd38d08.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/cards",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Offers",
+  "title": "Cards | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
+ },
  "https://www.icici.bank.in/offers/categories/category-listing/celebratory-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -2899,11 +2971,11 @@
   "title": "Debit Card | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
  },
  "https://www.icici.bank.in/offers/categories/category-listing/debit-card-emi-offers": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "f1514850bf022985.json",
   "final_url": "https://www.icici.bank.in/offers/categories/category-listing/debit-card-emi-offers",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Debit Cards",
   "title": "Debit Card EMI | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
  },
@@ -2934,12 +3006,13 @@
   "title": "Electronics | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
  },
  "https://www.icici.bank.in/offers/categories/category-listing/festive-delights": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "78d17e0b9dd35ddb.json",
   "final_url": "https://www.icici.bank.in/offers/categories/category-listing/festive-delights",
-  "last_checked_at": "2026-12-17T03:22:38.284562Z",
-  "page_type": "Offers"
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Offers",
+  "title": "Festive Delights | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
  },
  "https://www.icici.bank.in/offers/categories/category-listing/forex": {
   "baseline": true,
@@ -2978,12 +3051,13 @@
   "title": "Independence Day Special Offers - ICICI Bank | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
  },
  "https://www.icici.bank.in/offers/categories/category-listing/international-flight": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "277465154b05863d.json",
   "final_url": "https://www.icici.bank.in/offers/categories/category-listing/international-flight",
-  "last_checked_at": "2026-12-17T03:22:38.284562Z",
-  "page_type": "Offers"
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Offers",
+  "title": "International Flight Offers & Discounts | ICICI Bank"
  },
  "https://www.icici.bank.in/offers/categories/category-listing/iwish": {
   "baseline": true,
@@ -2992,6 +3066,15 @@
   "final_url": "https://www.icici.bank.in/offers/categories/category-listing/iwish",
   "last_checked_at": "2026-12-17T03:22:38.284562Z",
   "page_type": "Offers"
+ },
+ "https://www.icici.bank.in/offers/categories/category-listing/medicine": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "248ece0fafc7b307.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/medicine",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Offers",
+  "title": "Medicine | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
  },
  "https://www.icici.bank.in/offers/categories/category-listing/mobile-device": {
   "baseline": true,
@@ -3019,6 +3102,15 @@
   "last_checked_at": "2026-12-24T22:10:17.691099Z",
   "page_type": "Offers",
   "title": "Prepaid Mobile Recharge | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
+ },
+ "https://www.icici.bank.in/offers/categories/category-listing/shopping-fest-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "99f112af5c6b8f86.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/category-listing/shopping-fest-offers",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Offers",
+  "title": "Shopping Fest | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
  },
  "https://www.icici.bank.in/offers/categories/category-listing/train-ticket": {
   "baseline": true,
@@ -3051,7 +3143,7 @@
   "consecutive_failures": 0,
   "file": "6e9f32661357a983.json",
   "final_url": "https://www.icici.bank.in/offers/categories/credit-card",
-  "last_checked_at": "2026-12-30T22:54:41.598804Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Best Credit Card Offers and Online Deals 2026 | ICICI Bank"
  },
@@ -3065,20 +3157,20 @@
   "title": "Dining Offers | Offers & Deals on Top Restaurants | ICICI Card Offers - ICICI Bank | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
  },
  "https://www.icici.bank.in/offers/categories/emi-fest1": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "f2168835d843754a.json",
   "final_url": "https://www.icici.bank.in/offers/categories/emi-fest1",
-  "last_checked_at": "2026-12-21T23:47:29.379054Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Offers",
   "title": "Credit Card EMI | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
  },
  "https://www.icici.bank.in/offers/categories/everyday-delights": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "0e9d9fd626d25587.json",
   "final_url": "https://www.icici.bank.in/offers/categories/everyday-delights",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Offers",
   "title": "Everyday Delights | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
  },
@@ -3117,6 +3209,15 @@
   "page_type": "Offers",
   "title": "Independence Day Special Offers | ICICI Bank | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
  },
+ "https://www.icici.bank.in/offers/categories/online-food-delivery": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3f30ab040393c31d.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/online-food-delivery",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Offers",
+  "title": "Online Food Delivery Offers | ICICI Bank | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
+ },
  "https://www.icici.bank.in/offers/categories/saving-account": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -3125,6 +3226,24 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Savings Account",
   "title": "Savings Account Offers & Deals | ICICI Bank"
+ },
+ "https://www.icici.bank.in/offers/categories/shopping-offers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e975a93fbcfa17e5.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/shopping-offers",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Offers",
+  "title": "Shopping Offers | ICICI Bank | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
+ },
+ "https://www.icici.bank.in/offers/categories/travel": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "eee91b2c4ca06b00.json",
+  "final_url": "https://www.icici.bank.in/offers/categories/travel",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Offers",
+  "title": "Travel Offers | ICICI Bank | Offers, Deals & Coupon Codes \u2013 ICICI Bank"
  },
  "https://www.icici.bank.in/offers/cleartax": {
   "baseline": true,
@@ -3260,6 +3379,15 @@
   "last_checked_at": "2026-12-20T04:15:21.127708Z",
   "page_type": "Credit Cards",
   "title": "Credit Cards Woodland Offer"
+ },
+ "https://www.icici.bank.in/offers/credit-card/credit-card-cashback-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8f7626ed293175ff.json",
+  "final_url": "https://www.icici.bank.in/offers/credit-card/credit-card-cashback-offer",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Credit Cards",
+  "title": "Credit Card Cashback Offer and More | ICICI Bank"
  },
  "https://www.icici.bank.in/offers/credit-card/dell-laptops-offer": {
   "baseline": true,
@@ -7411,11 +7539,11 @@
   "title": "Grab the brand"
  },
  "https://www.icici.bank.in/offers/greythr-discount-offer": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "ce379be887e101f7.json",
   "final_url": "https://www.icici.bank.in/offers/greythr-discount-offer",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Offers",
   "title": "GreytHR Offer - Get discount on payroll software"
  },
@@ -7640,7 +7768,7 @@
   "consecutive_failures": 0,
   "file": "11e44cda39c4fe09.json",
   "final_url": "https://www.icici.bank.in/offers/iphone-credit-card-offer",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "iPhone Credit Card Offer \u2013 ICICI Bank No-Cost EMI Deal"
  },
@@ -7733,6 +7861,15 @@
   "last_checked_at": "2026-12-27T21:34:36.873423Z",
   "page_type": "Offers",
   "title": "KitchenOre"
+ },
+ "https://www.icici.bank.in/offers/kredily-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "32cd07420a9c3d51.json",
+  "final_url": "https://www.icici.bank.in/offers/kredily-offer",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Offers",
+  "title": "Get free 6 months of Kredily Professional Plan"
  },
  "https://www.icici.bank.in/offers/licious-offer": {
   "baseline": true,
@@ -8041,11 +8178,11 @@
   "title": "Postcard Hotels"
  },
  "https://www.icici.bank.in/offers/product-offers/product-offers": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "9ba3e195d73926c4.json",
   "final_url": "https://www.icici.bank.in/offers/product-offers/product-offers",
-  "last_checked_at": "2026-12-21T23:47:29.379054Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Offers",
   "title": "Personalised Product Offers - Exciting Bank Offers | ICICI Bank"
  },
@@ -9210,6 +9347,15 @@
   "page_type": "Accounts (other)",
   "title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online"
  },
+ "https://www.icici.bank.in/personal-banking/accounts/15gh": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f86d7a2a0e185e78.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/15gh",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Accounts (other)",
+  "title": "Form 15G and Form 15H online submission at ICICI Bank"
+ },
  "https://www.icici.bank.in/personal-banking/accounts/account-balance-build-up-tnc": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -9233,7 +9379,7 @@
   "consecutive_failures": 0,
   "file": "e61883db1ffe46dc.json",
   "final_url": "https://www.icici.bank.in/personal-banking/accounts/ba-request-to-update-employer-name",
-  "last_checked_at": "2026-12-26T21:03:20.884235Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Accounts (other)",
   "title": "Update Employer Name in ICICI Bank Salary Account \u2013 Online Request"
  },
@@ -9264,12 +9410,21 @@
   "page_type": "Accounts (other)",
   "title": "Reactivate Inactive or Dormant ICICI Bank Account \u2013 Process & KYC Requirements"
  },
- "https://www.icici.bank.in/personal-banking/accounts/lpg-id-updation-for-dbtl": {
+ "https://www.icici.bank.in/personal-banking/accounts/link-your-aadhaar": {
   "baseline": true,
+  "consecutive_failures": 0,
+  "file": "29e2b2f8ca0c573d.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/link-your-aadhaar",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Accounts (other)",
+  "title": "Link Aadhaar Number with Bank Account Online | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/accounts/lpg-id-updation-for-dbtl": {
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "d33a78c38be4be2e.json",
   "final_url": "https://www.icici.bank.in/personal-banking/accounts/lpg-id-updation-for-dbtl",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Accounts (other)",
   "title": "LPG ID updation for DBTL"
  },
@@ -9278,16 +9433,16 @@
   "consecutive_failures": 0,
   "file": "ec65017c1eeac616.json",
   "final_url": "https://www.icici.bank.in/personal-banking/accounts/salary-account",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Accounts (other)",
   "title": "Open a Salary Account Online with Zero Balance - Fast & Simple | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/accounts/salary-account/add-on-debit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "b2790ee4ab5f11cb.json",
   "final_url": "https://www.icici.bank.in/personal-banking/accounts/salary-account/add-on-debit-card",
-  "last_checked_at": "2026-12-27T21:34:36.873423Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Debit Cards",
   "title": "add-on-debit-card | Corporate Salary Account - ICICI Bank"
  },
@@ -9310,11 +9465,11 @@
   "title": "Apply for Power Pay Salary Account - Exclusive Benefits | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/accounts/salary-account/private-salary-account": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "f3a5af9b116656ba.json",
   "final_url": "https://www.icici.bank.in/personal-banking/accounts/salary-account/private-salary-account",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Accounts (other)",
   "title": "ICICI Bank Private Banking Salary Account \u2013 For Corporate Leaders"
  },
@@ -9332,7 +9487,7 @@
   "consecutive_failures": 0,
   "file": "0c516e5ce300ad62.json",
   "final_url": "https://www.icici.bank.in/personal-banking/accounts/salary-account/resident-foreign-currency-account",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Accounts (other)",
   "title": "Open Resident Foreign Currency Current Account | ICICI Bank | ICICI Bank"
  },
@@ -9471,6 +9626,15 @@
   "page_type": "Savings Account",
   "title": "How to Claim Insurance Cover on ICICI Bank Savings Account via ICICI Lombard"
  },
+ "https://www.icici.bank.in/personal-banking/accounts/savings-account/kids": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "bc365f45f1e7b243.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/kids",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Savings Account",
+  "title": "Open Minor Saving Account \u2013 Apply Online | ICICI Bank"
+ },
  "https://www.icici.bank.in/personal-banking/accounts/savings-account/large-value-cash-transactions-tnc": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -9516,6 +9680,15 @@
   "page_type": "Savings Account",
   "title": "Pension Savings Account from ICICI Bank - Secure Your Retirement"
  },
+ "https://www.icici.bank.in/personal-banking/accounts/savings-account/private-savings-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "82000180439adc1b.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/private-savings-account",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Savings Account",
+  "title": "ICICI Bank Private Banking \u2013 Premium Services & Personalized Wealth Solutions"
+ },
  "https://www.icici.bank.in/personal-banking/accounts/savings-account/redispatch-refund-cheque-request": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -9542,6 +9715,24 @@
   "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Savings Account",
   "title": "Request for Addition or Deletion of Joint Holder(s) not processed"
+ },
+ "https://www.icici.bank.in/personal-banking/accounts/savings-account/request-dd-at-communication-address": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c49f71b6776e75f8.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/request-dd-at-communication-address",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Savings Account",
+  "title": "Request a demand draft at communication address"
+ },
+ "https://www.icici.bank.in/personal-banking/accounts/savings-account/select-savings-account": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "e40493c2824b3f4d.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/select-savings-account",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Savings Account",
+  "title": "ICICI Bank Select Banking Savings Account \u2013 Premium Banking Privileges"
  },
  "https://www.icici.bank.in/personal-banking/accounts/savings-account/senior-citizens": {
   "baseline": false,
@@ -9580,11 +9771,11 @@
   "title": "ICICI Bank Wealth Management Savings Account \u2013 Personalized Banking and Investment Solutions"
  },
  "https://www.icici.bank.in/personal-banking/accounts/standalone-address-change-c360": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "3c5f7b183f5aacf7.json",
   "final_url": "https://www.icici.bank.in/personal-banking/accounts/standalone-address-change-c360",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Accounts (other)",
   "title": "ICICI Bank Standalone Address Change \u2013 Terms & Aadhaar-Based Update Consent"
  },
@@ -9611,7 +9802,7 @@
   "consecutive_failures": 0,
   "file": "86e0eb80e4133e3c.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Credit Card - Apply Credit Card Online & Get Instant Approval"
  },
@@ -9625,11 +9816,11 @@
   "title": "1838 Reserve ICICI Bank Credit Card | Benefits & Charges"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/adani-icici-credit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "2b5142e72830f85e.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/adani-icici-credit-card",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Apply for Adani One ICICI Bank Credit Card Online"
  },
@@ -9665,16 +9856,16 @@
   "consecutive_failures": 0,
   "file": "4450b8c4211d6938.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/alumni-credit-card",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Alumni Credit Card"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "bf0456c6cdff9b12.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Amazon Pay ICICI Bank Credit Card \u2013 Apply Online"
  },
@@ -9701,7 +9892,7 @@
   "consecutive_failures": 0,
   "file": "a667a77a42df6049.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/cancellation",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Request ICICI Bank Credit Card Cancellation Online"
  },
@@ -9791,7 +9982,7 @@
   "consecutive_failures": 0,
   "file": "48fc4dc29e7b247c.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/credit-card-services/rewards/rewards-points",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "ICICI Bank Credit Card Rewards Program: Get points and Rewards"
  },
@@ -9841,11 +10032,11 @@
   "title": "ICICI Bank Emeralde Credit Card - Experience Premium Privileges"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "05f88c326b21300a.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emi-products",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "EMI Products - Shop Smart with Low EMI Options | ICICI Bank"
  },
@@ -9881,16 +10072,16 @@
   "consecutive_failures": 0,
   "file": "d6008f070bac69da.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-emeralde",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Emirates Skywards ICICI Bank Emeralde Credit Card \u2013 Apply Online"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-rubyx": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "1a6468139268797b.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-rubyx",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Apply for Emirates Skywards Rubyx Credit Card | ICICI Bank"
  },
@@ -9899,7 +10090,7 @@
   "consecutive_failures": 0,
   "file": "f012e09186615834.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-sapphiro",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Emirates Sapphiro credit Cards - Apply Online | ICICI Bank"
  },
@@ -9949,11 +10140,11 @@
   "title": "Dreamfolks Lounge Access Terms & Conditions | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/experience/inox-tnc": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "100f8443cd0651a3.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/experience/inox-tnc",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "INOX Credit Card Offer Terms and Conditions | ICICI Bank"
  },
@@ -9976,11 +10167,11 @@
   "title": "Priority Pass Lounge Access Terms & Conditions | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/expressions-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "7736dfa00ea02d04.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/expressions-card",
-  "last_checked_at": "2026-12-26T21:03:20.884235Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Expressions Credit Card - Personalise Your Card"
  },
@@ -10075,11 +10266,11 @@
   "title": "MakeMyTrip ICICI Bank Platinum Credit Card Terms & Conditions"
  },
  "https://www.icici.bank.in/personal-banking/cards/credit-card/membership-kits": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "a940f6e0919adc7f.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/membership-kits",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "ICICI Bank Credit Card Welcome Kit: Unveiling Exclusive Benefits"
  },
@@ -10133,7 +10324,7 @@
   "consecutive_failures": 0,
   "file": "badd19036fddd332.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/plus-cards",
-  "last_checked_at": "2026-12-26T21:03:20.884235Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "ICICI Bank Plus (Add-on) Card - Add-on Credit Card for your Family"
  },
@@ -10160,7 +10351,7 @@
   "consecutive_failures": 0,
   "file": "65136579d22841a6.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/referral-programme",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Refer a Friend, Earn 2,000 Reward Points!"
  },
@@ -10268,7 +10459,7 @@
   "consecutive_failures": 0,
   "file": "da9f455452b28880.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-3d-secure",
-  "last_checked_at": "2026-12-23T22:07:30.046460Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Debit Cards",
   "title": "Add a 3D Secure Layer to Your Debit Card Payments | ICICI Bank"
  },
@@ -10281,6 +10472,15 @@
   "page_type": "Debit Cards",
   "title": "ATM security"
  },
+ "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-blocking-tnc": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b8b8934c1792defe.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-blocking-tnc",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Debit Cards",
+  "title": "Blocking of ATM or Debit card Terms and Conditions | ICICI Bank"
+ },
  "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-first-time-usage": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -10289,6 +10489,15 @@
   "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Debit Cards",
   "title": "How to Activate a Debit Card - Pin Generation Steps"
+ },
+ "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-liabiltiy": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "2d019bdcb6d32667.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-liabiltiy",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Debit Cards",
+  "title": "Worried about card misuse"
  },
  "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-online-security": {
   "baseline": true,
@@ -10300,11 +10509,11 @@
   "title": "Online Security - ICICI Bank Debit Card"
  },
  "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-reward-points": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "030ff73f54ce2bca.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-reward-points",
-  "last_checked_at": "2026-12-27T21:34:36.873423Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Debit Cards",
   "title": "Make Every Swipe Rewarding with ICICI Bank Debit Card!"
  },
@@ -10326,6 +10535,15 @@
   "page_type": "Debit Cards",
   "title": "Using Your Card Abroad - ICICI Bank Debit Card"
  },
+ "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-your-offer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "57103368d9358ff6.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-your-offer",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Debit Cards",
+  "title": "Debit Card First Time Welcome Offer - Debit Card Offers"
+ },
  "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-online": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -10336,11 +10554,11 @@
   "title": "ICICI Bank Debit Card for Online Transactions | Instant & Secure"
  },
  "https://www.icici.bank.in/personal-banking/cards/debit-card/expressions-card/icici-bank-expressions-image-guidelines": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "b08e84385445279a.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/expressions-card/icici-bank-expressions-image-guidelines",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Debit Cards",
   "title": "ICICI Bank Expressions Image Guidelines"
  },
@@ -10412,7 +10630,7 @@
   "consecutive_failures": 0,
   "file": "0daf3e1790c2e039.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/liberalised-remittance-scheme",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Debit Cards",
   "title": "Liberalised remittance scheme (LRS) - ICICI Bank"
  },
@@ -10433,6 +10651,24 @@
   "last_checked_at": "2026-12-31T22:49:28.696437Z",
   "page_type": "Debit Cards",
   "title": "OTP Authentication: How It Works and Its Benefits - ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "97d8cc5b5552642f.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Debit Cards",
+  "title": "Platinum Debit Card | Online Apply for Platinum Debit Card | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/cards/debit-card/private-banking-visa-infinite-debit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "8993bc593a8e1249.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/debit-card/private-banking-visa-infinite-debit-card",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Debit Cards",
+  "title": "Private Banking Debit Card"
  },
  "https://www.icici.bank.in/personal-banking/cards/debit-card/re-issue-of-lost-atm": {
   "baseline": true,
@@ -10619,16 +10855,16 @@
   "consecutive_failures": 0,
   "file": "10d64bab5311b7de.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/forex-cards/schedule-of-charges",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Prepaid / Forex Cards",
   "title": "Forex Prepaid Card Fees & Charges - ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/cards/forex-cards/student-sapphiro-forex-prepaid-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "b53b002bff9e0e42.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/forex-cards/student-sapphiro-forex-prepaid-card",
-  "last_checked_at": "2026-12-21T23:47:29.379054Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Prepaid / Forex Cards",
   "title": "Student Sapphiro Forex Prepaid Card | ICICI Bank"
  },
@@ -10673,7 +10909,7 @@
   "consecutive_failures": 0,
   "file": "a04a6fb8f12f9b61.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/prepaid-card/bizpay-card",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Prepaid / Forex Cards",
   "title": "About ICICI Bank BizPay Direct Card - ICICI Bank"
  },
@@ -10785,6 +11021,15 @@
   "page_type": "Prepaid / Forex Cards",
   "title": "Features of Multi Wallet Prepaid Card - ICICI Bank"
  },
+ "https://www.icici.bank.in/personal-banking/cards/prepaid-card/multi-wallet-card/fees-and-charges": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "3847b009f6f6b050.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/prepaid-card/multi-wallet-card/fees-and-charges",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Multi Wallet Prepaid Card - Fees & Charges - ICICI Bank"
+ },
  "https://www.icici.bank.in/personal-banking/cards/prepaid-card/paydirect-card": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -10844,9 +11089,18 @@
   "consecutive_failures": 0,
   "file": "397b6323a3956b6f.json",
   "final_url": "https://www.icici.bank.in/personal-banking/cards/prepaid-card/student-prepaid-card/benefits",
-  "last_checked_at": "2026-12-27T21:34:36.873423Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Prepaid / Forex Cards",
   "title": "Pre-paid Student Card Benefits | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/cards/prepaid-card/student-prepaid-card/features": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "60c07f54e588d577.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/prepaid-card/student-prepaid-card/features",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Student Prepaid Card Feature | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/cards/prepaid-card/student-prepaid-card/services-and-fees": {
   "baseline": true,
@@ -10902,6 +11156,15 @@
   "page_type": "Cards (other)",
   "title": "Cards | Safety Tips | ICICI Bank"
  },
+ "https://www.icici.bank.in/personal-banking/cards/travel-card/sapphiro-travel-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "593e5225d7cbd69a.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/cards/travel-card/sapphiro-travel-card",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Prepaid / Forex Cards",
+  "title": "Apply for Sapphiro Forex Prepaid Card Online | ICICI Bank"
+ },
  "https://www.icici.bank.in/personal-banking/cards/travel-card/travel-card-offers": {
   "baseline": true,
   "consecutive_failures": 0,
@@ -10920,6 +11183,15 @@
   "page_type": "Investments / Mutual Funds",
   "title": "ICICI Bank Demat Account Service Request Forms Online India"
  },
+ "https://www.icici.bank.in/personal-banking/demat/decalaration-online-demat-customers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "020d02a3bd54093a.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/demat/decalaration-online-demat-customers",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Investments / Mutual Funds",
+  "title": "Open Basic Services Demat Account Details and declaration - ICICI Bank"
+ },
  "https://www.icici.bank.in/personal-banking/demat/explore-digital-services": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -10937,6 +11209,15 @@
   "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Investments / Mutual Funds",
   "title": "Request for Status of TIFD / IDT / Pledge Instruction"
+ },
+ "https://www.icici.bank.in/personal-banking/demat/important-notices-to-demat-customers": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "66c4918ffc4e93ee.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/demat/important-notices-to-demat-customers",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Investments / Mutual Funds",
+  "title": "Important Notices for ICICI Bank Demat Account Holders"
  },
  "https://www.icici.bank.in/personal-banking/demat/link-demat-user-to-existing-user-id": {
   "baseline": true,
@@ -10961,7 +11242,7 @@
   "consecutive_failures": 0,
   "file": "141ab09b65765eb6.json",
   "final_url": "https://www.icici.bank.in/personal-banking/deposits",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "FD / Deposits",
   "title": "Deposits Account - Invest in Various Types of Deposit Scheme"
  },
@@ -10988,7 +11269,7 @@
   "consecutive_failures": 0,
   "file": "cb52cd0f4cf32c48.json",
   "final_url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "FD Rates",
   "title": "FD Interest Rates - Check Latest Fixed Deposit Rates | ICICI Bank"
  },
@@ -11006,7 +11287,7 @@
   "consecutive_failures": 0,
   "file": "86d1fdde4a64ab12.json",
   "final_url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/overdraft-against-fd",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "FD / Deposits",
   "title": "Avail Overdraft Against FD - Eligibility, Low Interest Rate | ICICI Bank"
  },
@@ -11038,11 +11319,11 @@
   "title": "iWish Goal Based Savings - Open Goal Based Savings Account"
  },
  "https://www.icici.bank.in/personal-banking/deposits/iwish/interest-rates": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "e125367faa793682.json",
   "final_url": "https://www.icici.bank.in/personal-banking/deposits/iwish/interest-rates",
-  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "FD / Deposits",
   "title": "ICICI Bank iWish Flexible RD Interest Rates \u2013 RD Savings Plan"
  },
@@ -11117,6 +11398,15 @@
   "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Insurance",
   "title": "ICICI Bank Health Insurance Renewal: Renew Policy Online ICICI Bank Health Insurance Renewal: Renew Policy Online"
+ },
+ "https://www.icici.bank.in/personal-banking/insurance/general-insurance/motor-insurance": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6a8ab2f69f257a91.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/insurance/general-insurance/motor-insurance",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Insurance",
+  "title": "ICICI Bank Motor Insurance - Buy/Renew Vehicle Insurance Online"
  },
  "https://www.icici.bank.in/personal-banking/insurance/general-insurance/motor-insurance/car-insurance": {
   "baseline": true,
@@ -11261,6 +11551,15 @@
   "last_checked_at": "2026-12-25T22:09:07.642662Z",
   "page_type": "Insurance",
   "title": "Life Insurance Quotes - Get Life & Term Insurance Quotes Online - ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/insurance/life-insurance/service-my-plan": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b7adad86ae59f0cd.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/insurance/life-insurance/service-my-plan",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Insurance",
+  "title": "ICICI Bank Life Insurance Services: Policy Renewals & E-Statements"
  },
  "https://www.icici.bank.in/personal-banking/insurance/mobile-insurance-plan-tnc": {
   "baseline": true,
@@ -11609,7 +11908,7 @@
   "consecutive_failures": 0,
   "file": "ff4426046411faa2.json",
   "final_url": "https://www.icici.bank.in/personal-banking/investments/senior-citizens/features",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Investments / Mutual Funds",
   "title": "Senior citizens savings scheme - features | ICICI Bank"
  },
@@ -11695,11 +11994,11 @@
   "title": "iMobile:Account Services"
  },
  "https://www.icici.bank.in/personal-banking/iplay/block-credit-card": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "8daf0ac9b11664d6.json",
   "final_url": "https://www.icici.bank.in/personal-banking/iplay/block-credit-card",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "How to block your Credit Card with iMobile app"
  },
@@ -11838,6 +12137,15 @@
   "page_type": "FASTag",
   "title": "How to Buy a New FASTag for Your Vehicle using ICICI Bank iMobile app | Complete Tutorial"
  },
+ "https://www.icici.bank.in/personal-banking/iplay/international-usage-credit-card": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c12ec42535df5c14.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/iplay/international-usage-credit-card",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Credit Cards",
+  "title": "Block International Usage of Credit Card using iMobile"
+ },
  "https://www.icici.bank.in/personal-banking/iplay/link-all-bank-accounts-icici-bank-introducing-ifinance-imobile-pay-app": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -11893,11 +12201,11 @@
   "title": "National Pension System (NPS) on Net Banking"
  },
  "https://www.icici.bank.in/personal-banking/iplay/nps-imobile": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "6351525c85c13c95.json",
   "final_url": "https://www.icici.bank.in/personal-banking/iplay/nps-imobile",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Investments / Mutual Funds",
   "title": "ICICI Bank iMobile: Your Digital Gateway to NPS"
  },
@@ -12046,11 +12354,11 @@
   "title": "Eligibility Criteria for Agri Term Loan, Farmer Finance - Rural Banking"
  },
  "https://www.icici.bank.in/personal-banking/loans/car-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "685115d053a089a7.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/car-loan",
-  "last_checked_at": "2026-12-18T07:01:38.067691Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Car / Auto Loan",
   "title": "Apply for Car Loan Online - Get up to 100% Funding | ICICI Bank"
  },
@@ -12059,7 +12367,7 @@
   "consecutive_failures": 0,
   "file": "21cd1a0a461bfa04.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/car-loan/car-loan-pa",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Car / Auto Loan",
   "title": "Apply for Pre-Approved Car Loan Online | ICICI Bank"
  },
@@ -12131,7 +12439,7 @@
   "consecutive_failures": 0,
   "file": "41059792f57dde62.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/cardless-emi",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Loans (other)",
   "title": "Cardless EMI - ICICI Bank"
  },
@@ -12158,7 +12466,7 @@
   "consecutive_failures": 0,
   "file": "464493c936761abc.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/commercial-vehicle/application-process",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Loans (other)",
   "title": "Commercial Vehicle Loan Application Process - ICICI Bank"
  },
@@ -12208,11 +12516,11 @@
   "title": "ICICI Bank Consumer EMI"
  },
  "https://www.icici.bank.in/personal-banking/loans/consumer-finance/partners": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "73d976e20f1a34f6.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/consumer-finance/partners",
-  "last_checked_at": "2026-12-26T21:03:20.884235Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Loans (other)",
   "title": "Consumer Finance Partners | ICICI Bank"
  },
@@ -12257,7 +12565,7 @@
   "consecutive_failures": 0,
   "file": "70d7ca57dd8d142a.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/education-loan/important-notice",
-  "last_checked_at": "2026-12-26T21:03:20.884235Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Education Loan",
   "title": "Important notices for Education Loan | ICICI Bank"
  },
@@ -12271,11 +12579,11 @@
   "title": "Education Loan Interest Rates & Charges (2025) | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/education-loan/interest-rates": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "1fa7e88b6b24ce32.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/education-loan/interest-rates",
-  "last_checked_at": "2026-12-20T06:08:43.897229Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Education Loan",
   "title": "Education Loan Interest Rates & Charges Online 2026 | ICICI Bank"
  },
@@ -12311,7 +12619,7 @@
   "consecutive_failures": 0,
   "file": "1d2c4efea26c132f.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/gold-loan/lead-form",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Gold Loan",
   "title": "Gold Loan Lead Form - Apply Online for Gold Loan Against your Gold in India | ICICI Bank"
  },
@@ -12320,7 +12628,7 @@
   "consecutive_failures": 0,
   "file": "cab8310a20f1b70e.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/government-sponsored-loans",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Loans (other)",
   "title": "Government Sponsored Schemes"
  },
@@ -12343,11 +12651,11 @@
   "title": "Apply for Commercial Property Purchase Loan | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/home-loan/construction-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "a2a0714f492eee59.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/construction-loan",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Home Loan",
   "title": "Apply for Home Construction Loans Online | ICICI Bank"
  },
@@ -12397,11 +12705,11 @@
   "title": "ICICI Bank Home Loan Sanction Disbursement Process & Time"
  },
  "https://www.icici.bank.in/personal-banking/loans/home-loan/home-improvement-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "9e253429c42ea153.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/home-improvement-loan",
-  "last_checked_at": "2026-12-24T22:10:17.691099Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Home Loan",
   "title": "Home Renovation Loan: Interest Rates, Eligibility & EMI Calculator"
  },
@@ -12410,7 +12718,7 @@
   "consecutive_failures": 0,
   "file": "dd58fc60e62e6c84.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/home-loan-top-up/instant-top-up",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Home Loan",
   "title": "Instant Top Up Loan: Instant Funds with ICICI Bank"
  },
@@ -12422,6 +12730,15 @@
   "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Home Loan",
   "title": "Home Loan With Overdraft Facility @ ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/home-loan/instant-balance-transfer": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "b4e14a5ee10fc1a8.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/instant-balance-transfer",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Home Loan",
+  "title": "Instant Home Loan Balance Transfer | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/home-loan/instant-loan-against-property": {
   "baseline": false,
@@ -12460,11 +12777,11 @@
   "title": "Land Loan for Plot Purchase | Loan to Buy a Plot | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/home-loan/land-loan/confirming-construction-of-house": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "db6da3af235c3ed0.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/land-loan/confirming-construction-of-house",
-  "last_checked_at": "2026-12-22T22:23:28.212187Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Home Loan",
   "title": "Confirming Construction of the House | ICICI Bank"
  },
@@ -12476,6 +12793,15 @@
   "last_checked_at": "2026-12-18T07:01:38.067691Z",
   "page_type": "Home Loan",
   "title": "Lease Rental Discounting (LRD) - Get Loan Against Rental Property | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/home-loan/loan-against-property": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "df1d959c43ba9c70.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/loan-against-property",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Home Loan",
+  "title": "Mortgage Loan - Apply Loan Against Property Up to | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/home-loan/loan-against-property/eligibility": {
   "baseline": true,
@@ -12491,7 +12817,7 @@
   "consecutive_failures": 0,
   "file": "c6e542059d33fe59.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/loan-against-property/interest-rates",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Home Loan",
   "title": "Loan against Property Interest Rate - Mortgage Loan Interest Rates | ICICI Bank"
  },
@@ -12518,9 +12844,18 @@
   "consecutive_failures": 0,
   "file": "c8c3466fa8b83354.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/penal-and-service-charges",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Home Loan",
   "title": "Home Loan Penal And Service Charges | ICICI Bank"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/home-loan/pmay": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "f520694011e8c071.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/pmay",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Home Loan",
+  "title": "Pradhan Mantri Awas Yojana (PMAY) 2.0 - Urban | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/home-loan/pratham-home-loan": {
   "baseline": false,
@@ -12545,7 +12880,7 @@
   "consecutive_failures": 0,
   "file": "33fbc417b477ac31.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/home-loan/repayment",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Home Loan",
   "title": "Home Loan Repayment Options in India"
  },
@@ -12590,7 +12925,7 @@
   "consecutive_failures": 0,
   "file": "7ecfa9043e6bf87f.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/kisan-credit-card",
-  "last_checked_at": "2026-12-26T21:03:20.884235Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Credit Cards",
   "title": "Kisan Credit Card - Agri & Rural banking"
  },
@@ -12613,11 +12948,11 @@
   "title": "My Loan Accounts"
  },
  "https://www.icici.bank.in/personal-banking/loans/loan-against-securities": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "4ca27c8c10fc7c79.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/loan-against-securities",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Loan Against Property / Securities",
   "title": "Loan Against Securities: Get Loan on Share, Bonds up to 1 Crore | ICICI Bank"
  },
@@ -12629,6 +12964,15 @@
   "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "Loan Against Property / Securities",
   "title": "Gold Loan Referral Programme Terms and Conditions"
+ },
+ "https://www.icici.bank.in/personal-banking/loans/loan-against-securities/approved-list": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "6d3001c10aaf7095.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/loan-against-securities/approved-list",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Loan Against Property / Securities",
+  "title": "List of Approved Mutual Funds for Loan Against Securities | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/loan-against-securities/approved-scrips": {
   "baseline": true,
@@ -12721,11 +13065,11 @@
   "title": "\u20b91 Lakh Loan - Apply for \u20b91 Lakh Personal Loan Online | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/10-lakh-personal-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "232b4c39e752453d.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/10-lakh-personal-loan",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Personal Loan",
   "title": "\u20b910 Lakh Loan - Apply for \u20b910 Lakh Personal Loan Online | ICICI Bank"
  },
@@ -12752,7 +13096,7 @@
   "consecutive_failures": 0,
   "file": "16fc46c4f1443a3e.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/2-lakh-personal-loan",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Personal Loan",
   "title": "\u20b92 Lakh Loan - Apply for \u20b92 Lakh Personal Loan Online | ICICI Bank"
  },
@@ -12775,11 +13119,11 @@
   "title": "\u20b925Lakh Loan - Apply for \u20b925 Lakh Personal Loan Online | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/3-lakh-personal-loan": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "04c97ea26f5e8d2a.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/3-lakh-personal-loan",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Personal Loan",
   "title": "\u20b93 Lakh Loan - Apply for \u20b93 Lakh Personal Loan Online | ICICI Bank"
  },
@@ -12856,11 +13200,11 @@
   "title": "Apply for a Instant Personal Loan in Agra | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/ahmedabad": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "12dae0a63fa8cd02.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/ahmedabad",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Personal Loan",
   "title": "Apply for Instant Personal Loan in Ahmedabad | ICICI Bank"
  },
@@ -12878,16 +13222,16 @@
   "consecutive_failures": 0,
   "file": "800c7117b80c4d25.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/business-instalment-loan",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Personal Loan",
   "title": "Business Instalment Loan"
  },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/business-instalment-loan/interest-rate": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "f9687275bb4aee38.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/business-instalment-loan/interest-rate",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Personal Loan",
   "title": "Business Instalment Loan: Interest Rates"
  },
@@ -12946,11 +13290,11 @@
   "title": "Apply for a Personal Loan Online via iMobile App | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/jaipur": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "42db338a2fea4b73.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/jaipur",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Personal Loan",
   "title": "Apply for a Instant Personal Loan in Jaipur | ICICI Bank"
  },
@@ -13017,6 +13361,15 @@
   "page_type": "Personal Loan",
   "title": "Apply Personal Loan for Home Appliances & Gadgets Online - ICICI Bank"
  },
+ "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-for-home-renovation": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "7cf52dd01bea150e.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-for-home-renovation",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Personal Loan",
+  "title": "Personal Loan for Home Renovation: Rates & Eligibility | ICICI Bank"
+ },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-for-medical-emergency": {
   "baseline": false,
   "consecutive_failures": 0,
@@ -13049,16 +13402,16 @@
   "consecutive_failures": 0,
   "file": "87357b53855b2c8e.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-for-teachers",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Personal Loan",
   "title": "Apply Personal Loan for Teachers up to \u20b950 Lakh | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-for-women": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "3da5ec889f11e5ea.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-for-women",
-  "last_checked_at": "2026-12-20T04:15:21.127708Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Personal Loan",
   "title": "Apply Personal Loan for Women Online Up to \u20b950 Lakh | ICICI Bank"
  },
@@ -13067,9 +13420,9 @@
   "consecutive_failures": 0,
   "file": "de102b6116fa66f4.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loan-interest-rates",
-  "last_checked_at": "2026-12-31T22:49:28.696437Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Personal Loan",
-  "title": "Personal Loan Interest Rate (Dec'26) - Starts @ 10.25% | ICICI Bank"
+  "title": "Personal Loan Interest Rate (Jan'27) - Starts @ 10.25% | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/loans/personal-loan/pre-approved-personal-loan": {
   "baseline": false,
@@ -13202,7 +13555,7 @@
   "consecutive_failures": 0,
   "file": "6f926a353f49556a.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/two-wheeler-loan",
-  "last_checked_at": "2026-12-25T22:09:07.642662Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Car / Auto Loan",
   "title": "Two Wheeler Loan | ICICI Bank Loans"
  },
@@ -13220,7 +13573,7 @@
   "consecutive_failures": 0,
   "file": "ae06288e52911a14.json",
   "final_url": "https://www.icici.bank.in/personal-banking/loans/two-wheeler-loan/ev-bike-loan",
-  "last_checked_at": "2026-12-29T22:49:39.883948Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Car / Auto Loan",
   "title": "Electric Bike Loan: Apply for Electric Two Wheeler Loan"
  },
@@ -13234,22 +13587,40 @@
   "title": "Two-Wheeler Loan Interest Rates, Fees and Charges (January 2026) | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/open-demat-account/digitallysigned": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "51dff7788515d94d.json",
   "final_url": "https://www.icici.bank.in/personal-banking/open-demat-account/digitallysigned",
-  "last_checked_at": "2026-12-26T21:03:20.884235Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Investments / Mutual Funds",
   "title": "ICICI Bank.com: Personal Banking | Demat | Digitally Signed Statement"
+ },
+ "https://www.icici.bank.in/personal-banking/payments/credit-card-bill-payment": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "0bc2be0a0de67ab4.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/credit-card-bill-payment",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "Credit Cards",
+  "title": "Credit Card Bill Payment Online | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/payments/fastag": {
   "baseline": false,
   "consecutive_failures": 0,
   "file": "7b4fee48ff074a79.json",
   "final_url": "https://www.icici.bank.in/personal-banking/payments/fastag",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "FASTag",
   "title": "Buy FASTag Online \u2013 Apply for New NETC FASTag & Pay Cashless"
+ },
+ "https://www.icici.bank.in/personal-banking/payments/fastag/fastag-benefits": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "5e0c7b935a47cb1d.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/fastag/fastag-benefits",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "FASTag",
+  "title": "Benefits of FASTag for Vehicles | ICICI Bank FASTag"
  },
  "https://www.icici.bank.in/personal-banking/payments/fastag/fastag-portability-one-tag-overview": {
   "baseline": false,
@@ -13259,6 +13630,15 @@
   "last_checked_at": "2026-12-30T22:54:41.598804Z",
   "page_type": "FASTag",
   "title": "FASTag Portability (One Tag): Overview"
+ },
+ "https://www.icici.bank.in/personal-banking/payments/fastag/fastag-pos-location": {
+  "baseline": true,
+  "consecutive_failures": 0,
+  "file": "c26d5a20f192d209.json",
+  "final_url": "https://www.icici.bank.in/personal-banking/payments/fastag/fastag-pos-location",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
+  "page_type": "FASTag",
+  "title": "Fastag POS - Check Point of Sale (POS) FASTag Locations | ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/payments/fastag/fees-and-charges": {
   "baseline": false,
@@ -13369,11 +13749,11 @@
   "title": "NEFT Transfer - National Electronic Funds Transfer - ICICI Bank"
  },
  "https://www.icici.bank.in/personal-banking/payments/money-transfer/outward-remittance/money2world": {
-  "baseline": true,
+  "baseline": false,
   "consecutive_failures": 0,
   "file": "5c66306cf77b07c1.json",
   "final_url": "https://www.icici.bank.in/personal-banking/payments/money-transfer/outward-remittance/money2world",
-  "last_checked_at": "2026-12-29T01:14:48.642993Z",
+  "last_checked_at": "2027-01-01T22:51:51.678313Z",
   "page_type": "Forex / Remittance",
   "title": "Outward Remittance - Send Money from India to Overseas | ICICI Bank"
  },
